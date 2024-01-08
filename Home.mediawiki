@@ -1,5 +1,5 @@
 Welcome to the SemanticRSM wiki!
 
-<categorytree mode="pages" class="categories">All</categorytree>
+<categorytree mode="pages" class="categories">package</categorytree>
 
 
