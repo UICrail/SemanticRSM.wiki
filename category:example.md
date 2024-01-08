@@ -1,0 +1,1 @@
+wiki category for pages with examples
