@@ -20,3 +20,5 @@ Following RDF practice, class names (identifiers or labels) have an initial capi
 For the sake of readability, property names should end with the range name whenever the range is a single class (not a union). This is consistent with the recommendation of defining superclasses whenever they are conceptually clear, rather than using union classes.
 ### Plurals
 Following RDF practice, but opposite current UML models of RSM, property names always use the singular even if the range multiplicity exceeds 1.
+
+The same holds true for attributes (UML) expressed as data properties (RDF).
