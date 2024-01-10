@@ -1,5 +1,7 @@
 # Foreword
-The conventions and rules below are expected to serve the development of the revised RSM vocabulary underpinning a possible version of the ERA (RINF) vocabulary. They cannot be considered final. Primary goal is to obtain vocabularies following RDF conventions and best practice. Secondary goal is to ease the illustration of the vocabulary elements by UML class diagrams.
+The conventions and rules below are expected to serve the development of the revised RSM vocabulary underpinning a possible version of the ERA (RINF) vocabulary. They cannot be considered final.
+* Primary goal is to obtain vocabularies following RDF conventions and best practice.
+* Secondary goal is to ease the illustration of the vocabulary elements by UML class diagrams.
 
 # Model structure (UML) / Vocabulary contents (RDF)
 ## Abstract classes (UML) / Taxonomies (RDF)
