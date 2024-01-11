@@ -11,7 +11,7 @@ In the present proposal, a more intuitive mechanism is set up for that purpose, 
 In the context of Infrastructure Managers, we may quote here INFRABEL: "any of our attempts to simplify RSM implementation resulted in going back to the original".
 
 In the narrower context of RINF, there may be room for simplification.
-## Topology simpolification
+## Topology simplification
 
 * considering intrinsic coordinates as "normalized distance along" (this is one possible interpretation) and considering that the coordinate values are immutable, we could give up the reification of intrinsic coordinates and replace them by a data property. This would result in a minor simplification of the topology terminology, but a significant shrinking of assertions.
 
