@@ -25,6 +25,11 @@ As in RSM 1.2 and its evolution, connexity and navigability are distinct concept
 
 See [[Connexity and Navigability]] for full explanations.
 
+# Link with geometry
+Most classes are subclasses of era:Feature, itself subclass of geo:Feature, and can therefore be associated with geo:Geometry instances. Geometries can be expressed in various reference systems.
+
+Handling geometry data as observable properties, RSM 1.2-style, will require additional work, possibly using geo:GeometryCollection, or (preferably) SOSA/SSN-style extensions that would be applicable to any other property.
+
 # Possible topology simplification
 ## Intrinsic coordinates
 
