@@ -16,7 +16,7 @@ In the present proposal, a more intuitive mechanism is set up for that purpose, 
 ## Purpose
 The composition mechanism in RSM 1.x allows to assemble net elements into higher-level net elements, such as station tracks (all linear elements) into a single (nonlinear) net element abstracting the station.
 
-Using element parts allows to compose net elements in a way that would better match railway practice:
+Using element parts allows to compose net elements in a way that may better match railway practice:
 
 ![schematic representation of a station, at various detail levels](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/230112%20RINF%20analysis-Levels.png)
 
@@ -43,6 +43,7 @@ Handling geometry data as observable properties, RSM 1.2-style, will require add
 
 # Possible topology simplification
 For reference, "possible" does not mean "useful", let alone "recommended": this is for the reader to assess.
+
 ## Element parts
 Station areas can be defined in multiple ways, e.g. related to signalling (RBC area?) or operations (station master responsibility area?). In a strict topological sense, station areas or similar can be defined as compositions of entire net elements, which is a loss of expressiveness. Whether this loss would be acceptable or not is a matter for debate.
 
