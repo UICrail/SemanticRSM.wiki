@@ -8,6 +8,8 @@ Understood (in the RDF context) as possible sub-vocabularies
 * [[RinfBase]]
 * [[Topology]]
 
+# Examples
+
 
 <categorytree mode="pages" class="categories">package</categorytree>
 
