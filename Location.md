@@ -17,4 +17,4 @@ The location introduces an indirection, yet another piece of anecdotal evidence 
 Note: there is something looking like a magnificent "diamond-style multiple inheritance" case, which would cause UML modellers to shudder, but is perfectly natural in the RDF/OWL world. Except that inheritance does not exist in RDF/RDFS/OWL. There are subclasses, that's all.
 
 # Room for simplification?
-Maybe removing the "abstract" class "BaseLocation". It will be used for expressing the general relationship between infrastructure objects (a.k.a. RSM Net Entities) and locations though, so I cannot recommend pruning it away.
+Maybe removing the "abstract" class "BaseLocation". It will be used for expressing the general relationship between infrastructure objects (a.k.a. RSM Net Entities) and locations though, so we cannot recommend pruning it away.
