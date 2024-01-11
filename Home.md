@@ -6,7 +6,7 @@ Please note that this Wiki is NOT an introduction to RSM for beginners: it only 
 See [[Modelling rules and conventions]].
 
 # Packages
-Understood (in the RDF context) as possible sub-vocabularies
+Understood (in the RDF context) as possible linked vocabularies
 * [[RinfBase]]
 * [[Topology]]
 * [[Location]]
