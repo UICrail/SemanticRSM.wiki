@@ -1,1 +1,4 @@
-[under preparation]
+# Connexity
+
+# Navigability
+
