@@ -18,7 +18,7 @@ The composition mechanism in RSM 1.x allows to assemble net elements into higher
 
 Using element parts allows to compose net elements in a way that would better match railway practice:
 
-
+![schematic representation of a station, at various detail levels](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/230112%20RINF%20analysis-Levels.png)
 
 ## Implementation
 This feature, restored from RTM 1.0 RC3, only applies to linear elements, where the parts are defined by bounds.
