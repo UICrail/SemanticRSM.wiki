@@ -31,7 +31,7 @@ However, quantitative reductions should be balanced with the loss of expressiven
 # Toolsets
 Most used toolsets are open source or shareware.
 
-See [[Toolsets]] for details.
+See [[About the toolsets]] for details.
 
 <categorytree mode="pages" class="categories">package</categorytree>
 
