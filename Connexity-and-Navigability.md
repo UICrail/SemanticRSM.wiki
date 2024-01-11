@@ -14,5 +14,5 @@ Such representation allows to declare the navigability property as transitive (w
 The following example uses a fictitious network; all integer numbers are port numbers:
 ![using navigability: test case, in Protégé](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/Slide11_using_navigability.png)
 
-As shown, internal navigabilities "inside" non-linear element are _**not**_ described by pairing ports of the non-linear elements: this would not work. The reader is invited to sketch a counterexample ;)
+As shown, internal navigabilities "inside" non-linear element are _**not**_ described by pairing ports of the non-linear elements: this would not work in general. The reader is invited to sketch out a counterexample ;)
 
