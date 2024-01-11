@@ -12,6 +12,15 @@ In addition, INFRABEL set up an elegant and sophisticated way to represent "inte
 
 In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports (their extremities). Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). Now, nonlinear elements have an outer structure (a numbered list of ports) and an inner structure (the relations between the ports).
 
+# Using element parts
+## Implementation
+This feature, restored from RTM 1.0 RC3, only applies to linear elements, where the parts are defined by bounds.
+
+## Purpose
+The composition mechanism in RSM 1.x allows to assemble net elements into higher-level net elements, such as station tracks (all linear elements) into a single (nonlinear) net element abstracting the station.
+
+Using element parts allows to compose net elements in a way that would better match railway practice
+
 # Expressing connexity and navigability
 As in RSM 1.2 and its evolution, connexity and navigability are distinct concepts. However, both are expressed in a new way.
 
@@ -31,6 +40,11 @@ Most classes are subclasses of era:Feature, itself subclass of geo:Feature, and 
 Handling geometry data as observable properties, RSM 1.2-style, will require additional work, possibly using geo:GeometryCollection, or (preferably) SOSA/SSN-style extensions that would be applicable to any other property.
 
 # Possible topology simplification
+## Element parts
+Station areas can be defined in multiple ways, e.g. related to signalling (RBC area?) or operations (station master responsibility area?). In a strict topological sense, station areas or similar can be defined as compositions of entire net elements, which is a loss of expressiveness. Whether this loss would be acceptable or not is a matter for debate.
+
+In any case, the **class LinearElementPart would remain**, as it is needed for defining linear locations (it could move to the location package). The composite pattern involving NetElement and TopologyElement would no longer involve LinearElementPart: this is hardly a "simplification"...
+
 ## Intrinsic coordinates
 
 In RSM 1.2, intrinsic coordinates are objects essentially expressing an **order relation** along a linear element. There is no mandated link with any kind of metrics.
