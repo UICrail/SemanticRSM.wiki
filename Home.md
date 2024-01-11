@@ -28,6 +28,10 @@ However, quantitative reductions should be balanced with the loss of expressiven
 
 # Examples
 
+# Toolsets
+Most used toolsets are open source or shareware.
+
+See [[Toolsets]] for details.
 
 <categorytree mode="pages" class="categories">package</categorytree>
 
