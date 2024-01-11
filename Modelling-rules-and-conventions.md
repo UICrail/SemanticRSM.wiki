@@ -8,8 +8,11 @@ The conventions and rules below are expected to serve the development of the rev
 There are no abstract classes in RDF, as any individual of a subclass is also an individual of the "abstract" superclass.
 
 The model uses "abstract" classes to set up a taxonomy of concepts, contributing to maintainability.
+
 ## Packaging (UML) / Linked vocabularies (RDF)
-Packaging is a commodity in UML, but not part of RDF primitives. RDF would rather use linked vocabularies. In the present case, in order to simplify the experimental development of the model, we prefer to keep all classes in a single vocabulary, and postpone any decision of packaging (vocabulary split). The split should however be documented in some way, and reflected in the UML representation in order to prepare decision-making.
+Packaging is a commodity in UML, but not part of RDF primitives. The equivalent to packaging in RDF would be the use linked vocabularies. The purpose would be the same as in UML modelling: high coherence (a vocabulary should have a narrow purpose); low dependency on other vocabularies. As is the case with taxonomies, the aim is to ease the understanding and usage of the vocabularies, and to facilitate their maintenance (versioning, expansion...).
+
+In the present case, which is the experimental development of the model, we prefer to keep all classes in a single vocabulary, and postpone any packaging decision (vocabulary split). The emvisaged split should however be documented in some way, and reflected in the UML representation in order to prepare decision-making.
 
 As we cannot generally assume that subclasses will be contained in the same package as their superclass (from UML modelling experience), we will abstain from having packages as superclasses (in RDF). Instead, we use an annotation property, subproperty of rdfs:comment.
 
