@@ -27,7 +27,9 @@ See [[Connexity and Navigability]] for full explanations.
 
 # Topology simplification
 
-* considering intrinsic coordinates as "normalized distance along" (this is one possible interpretation) and considering that the coordinate values are immutable, we could give up the reification of intrinsic coordinates and replace them by a data property. This would result in a minor simplification of the topology terminology, but a significant shrinking of assertions.
+In RSM 1.2, intrinsic coordinates are objects essentially expressing an **order relation** along a linear element. There is no mandated link with any kind of metrics.
+
+Assuming that intrinsic coordinates are "normalized distance along" (this is one possible interpretation) and considering that the coordinate values are immutable, we could give up the reification of intrinsic coordinates and replace them by a data property. This would result in a minor simplification of the topology terminology, but a significant shrinking of assertions.
 
 
 [[category:package]]
