@@ -1,2 +1,14 @@
+# Purpose
+The ERA Vocabulary 3.0 links Infrastructure Objects with Net Elements using properties hasAbstraction and hasImplementation. Unfortunately, infrastructure objects cannot generally be matched with one or more entire net element (think of tunnels, signals, ...).
+
+The solution provided by RSM is, conceptually, to define locations referring to the topology, and net entities referring to locations. Locations can be spot (signal case), linear (track case, speed limit case) or areas (operational point case).
+
+The RSM 1.x model is transposed here in RDF/OWL by making use, inter alia, of the LinearElementPart class.
+
 # Diagram
 ![Location package overview](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/2401111650_Location.png)
+
+Note: there is a magnificent "diamond-style multiple inheritance" case, which would cause UML modellers to shudder, but is perfectly natural in the RDF/OWL world.
+
+# Room for simplification?
+Maybe removing the "abstract" class "BaseLocation". It will be used for expressing the general relationship between infrastructure objects (a.k.a. RSM Net Entities) and locations though, so I cannot recommend pruning it away.
