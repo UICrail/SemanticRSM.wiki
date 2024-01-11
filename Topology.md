@@ -12,14 +12,16 @@ In addition, INFRABEL set up an elegant and sophisticated way to represent "inte
 
 In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports (their extremities). Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). Now, nonlinear elements have an outer structure (a numbered list of ports) and an inner structure (the relations between the ports).
 
-# Using element parts
-## Implementation
-This feature, restored from RTM 1.0 RC3, only applies to linear elements, where the parts are defined by bounds.
-
+# Element parts
 ## Purpose
 The composition mechanism in RSM 1.x allows to assemble net elements into higher-level net elements, such as station tracks (all linear elements) into a single (nonlinear) net element abstracting the station.
 
-Using element parts allows to compose net elements in a way that would better match railway practice
+Using element parts allows to compose net elements in a way that would better match railway practice:
+
+
+
+## Implementation
+This feature, restored from RTM 1.0 RC3, only applies to linear elements, where the parts are defined by bounds.
 
 # Expressing connexity and navigability
 As in RSM 1.2 and its evolution, connexity and navigability are distinct concepts. However, both are expressed in a new way.
