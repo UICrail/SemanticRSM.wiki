@@ -7,7 +7,7 @@ The RSM 1.x model is transposed here in RDF/OWL by making use, inter alia, of th
 
 The proposed semantics are:
 
-"An Infrastructure object is located at a spot/linear/area location associated with topology elements or parts thereof".
+"An Infrastructure object is located at a spot/linear/area location associated with net elements or parts thereof".
 
 The location introduces an indirection, yet another piece of anecdotal evidence supporting the Fundamental Theorem of Software Engineering (see [wikipedia](https://en.wikipedia.org/wiki/Fundamental_theorem_of_software_engineering)).
 
