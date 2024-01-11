@@ -18,5 +18,7 @@ The following example uses a fictitious network; all integer numbers are port nu
 As shown, internal navigabilities "inside" non-linear element are _**not**_ described by pairing ports of the non-linear elements: this would not work in general. The reader is invited to sketch out a counterexample ;)
 
 ## Expressing non-navigability?
-RSM 1.2 expressed directional (non-)navigability by using a 4-valued attribute (None, AB, BA, Both). Here we use 0..2 property instances to express these four cases. In RSM 1.x, "None" explicitly documents that navigability is not given in any direction, something we do not have in the proposed vocabulary. But that is a minor shortcoming: "AB" does not imply "not BA" (and conversely, "BA" does not imply "not AB"), so even the original RSM retained some epistemic uncertainty.
+RSM 1.2 expressed directional (non-)navigability by using a 4-valued attribute (None, AB, BA, Both). Here we use 0..2 property instances to express these four cases. In RSM 1.x, "None" explicitly documents that navigability is not given in any direction, something we do not have in the proposed vocabulary: the navigabilities might be undocumented, which does not mean negated (open world assumption). In UML, "AB" implies "not BA" (and conversely, "BA" implies "not AB"): closed world assumption.
+
+Whether this is a significant issue is open for debate.
 
