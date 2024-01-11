@@ -21,7 +21,7 @@ Using element parts allows to compose net elements in a way that may better matc
 ![schematic representation of a station, at various detail levels](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/230112%20RINF%20analysis-Levels.png)
 
 ## Implementation
-This feature, restored from RTM 1.0 RC3, only applies to linear elements, where the parts are defined by bounds.
+This feature, restored from RTM 1.0 RC3, only applies to linear elements, where the parts are defined by bounds. The bounds are defined using intrinsic coordinates.
 
 # Expressing connexity and navigability
 As in RSM 1.2 and its evolution, connexity and navigability are distinct concepts. However, both are expressed in a new way.
