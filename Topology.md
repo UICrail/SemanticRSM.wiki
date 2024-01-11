@@ -26,6 +26,7 @@ As in RSM 1.2 and its evolution, connexity and navigability are distinct concept
 See [[Connexity and Navigability]] for full explanations.
 
 # Topology simplification
+## Intrinsic coordinates
 
 In RSM 1.2, intrinsic coordinates are objects essentially expressing an **order relation** along a linear element. There is no mandated link with any kind of metrics.
 
