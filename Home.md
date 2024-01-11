@@ -9,6 +9,7 @@ See [[Modelling rules and conventions]].
 Understood (in the RDF context) as possible sub-vocabularies
 * [[RinfBase]]
 * [[Topology]]
+* [[Location]]
 
 # Room for simplification?
 ## Rationale... and caveats
