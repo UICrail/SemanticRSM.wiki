@@ -17,7 +17,7 @@ In the narrower context of RINF, there may be room for simplification. The packa
 ## Understanding "simplification"
 Simplification has two quantitative aspects:
 * limiting the size of terminology files (number of classes, properties, individuals)
-* limiting the size of assertion files (typically by avoiding indirections)
+* limiting the size of assertion files (number of assertions)
 
 However, quantitative reductions should be balanced with the loss of expressiveness.
 
