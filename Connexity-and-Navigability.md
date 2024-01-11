@@ -10,5 +10,9 @@ The content of this page is copied from a presentation, lacking time, and may ne
 A navigability is expressed from exit port to exit port, in the intended travel direction. It materializes as an object property, the domain and range of it being Port.
 ![expressing navigability](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/Slide10_expressing_navigability.png)
 Such representation allows to declare the navigability property as transitive (which was not possible in RSM 1.x).
+
+The following example uses a fictitious network; all integer numbers are port numbers:
 ![using navigability: test case, in Protégé](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/Slide11_using_navigability.png)
+
+As shown, internal navigabilities "inside" non-linear element are _**not**_ described by pairing ports of the non-linear elements: this would not work. The reader is invited to sketch a counterexample ;)
 
