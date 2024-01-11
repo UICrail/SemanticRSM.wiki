@@ -40,6 +40,7 @@ Most classes are subclasses of era:Feature, itself subclass of geo:Feature, and 
 Handling geometry data as observable properties, RSM 1.2-style, will require additional work, possibly using geo:GeometryCollection, or (preferably) SOSA/SSN-style extensions that would be applicable to any other property.
 
 # Possible topology simplification
+For reference, "possible" does not mean "useful", let alone "recommended": this is for the reader to assess.
 ## Element parts
 Station areas can be defined in multiple ways, e.g. related to signalling (RBC area?) or operations (station master responsibility area?). In a strict topological sense, station areas or similar can be defined as compositions of entire net elements, which is a loss of expressiveness. Whether this loss would be acceptable or not is a matter for debate.
 
