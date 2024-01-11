@@ -4,6 +4,7 @@ Welcome to the SemanticRSM wiki!
 See [[Modelling rules and conventions]].
 
 # Packages
+Understood (in the RDF context) as possible sub-vocabularies
 * [[RinfBase]]
 * [[Topology]]
 
