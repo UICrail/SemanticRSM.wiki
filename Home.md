@@ -1,6 +1,7 @@
 Welcome to the SemanticRSM wiki!
 
 # Packages
+* [[RinfBase]]
 * [[Topology]]
 
 
