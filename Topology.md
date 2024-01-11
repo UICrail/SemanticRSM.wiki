@@ -13,6 +13,16 @@ In addition, INFRABEL set up an elegant and sophisticated way to represent "inte
 In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports (their extremities). Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). Now, nonlinear elements have an outer structure (a numbered list of ports) and an inner structure (the relations between the ports).
 
 # Expressing connexity and navigability
+As in RSM 1.2 and its evolution, connexity and navigability are distinct concepts. However, both are expressed in a new way.
+
+**Connexity**
+* in RSM 1.2, connexity was expressed by positioned relations between net elements;
+* here, it is expressed by relation between net element ports. The ports convey the information that was expressed by extremities with values 0 and 1) in RSM.
+
+**Navigability**
+* in RSM 1.2, navigability was expressed by an attribute of the positioned relation. It was oriented (not symmetric), but not transitive.
+* here, navigability is again expressed by a relation between ports, and by convention: from exit port on a net element to exit port on the connected net element. Again, navigability is oriented (not symmetric), but is now transitive: standard reasoners can now perform path finding.
+
 
 See [[Connexity and Navigability]] for full explanations.
 
