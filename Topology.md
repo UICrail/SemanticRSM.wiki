@@ -1,7 +1,7 @@
 # Disambiguation
 In the context of RSM and RINF, "topology" should not be confused with:
 * topology as defined in IFC (itself resting on connections between node ports)
-* topology as defined in OGC GeoSPARQL requirements, 2012: see [OGC publication](https://www.ogc.org/standard/geosparql/)
+* topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see [OGC publication](https://www.ogc.org/standard/geosparql/)
 
 # General
 The topology package re-formulates the concepts already expressed in RTM 1.0, 1.1, and RSM 1.2 and its evolutions.
