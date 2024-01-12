@@ -16,7 +16,10 @@ Understood (in the RDF context) as possible linked vocabularies
 ## Not yet there
 * [[RinfBase]]
 * [[Network]] (incl. network levels)
-* Linear referencing (the former "Positioning" package covered both geographic referencing and linear referencing)
+* Linear referencing (the former "Positioning" package covered both geographic referencing and linear referencing) - does RINF need the result or the "raw data" (allowing to reconstruct KPs)?
+
+## To be developed
+* extend geosparql classes for taking into account vertical coordinates etc.
 
 # Room for simplification?
 ## Rationale... and caveats
