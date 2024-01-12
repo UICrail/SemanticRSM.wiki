@@ -58,5 +58,6 @@ In RSM 1.2, intrinsic coordinates are objects essentially expressing an **order 
 
 Assuming that intrinsic coordinates are "normalized distance along" (this is one possible interpretation) and considering that the coordinate values are immutable, we could give up the reification of intrinsic coordinates and replace them by a data property. This would result in a minor simplification of the topology terminology, but a significant shrinking of assertions.
 
-
+# To do
+* orientation (sides)
 [[category:package]]
