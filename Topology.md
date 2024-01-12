@@ -1,6 +1,6 @@
 # Disambiguation
 In the context of RSM and RINF, "topology" should not be confused with:
-* topology as defined in IFC (itself resting on ports)
+* topology as defined in IFC (itself resting on connections between node ports)
 * topology as defined in OGC GeoSPARQL requirements, 2012: see [OGC publication](https://www.ogc.org/standard/geosparql/)
 
 # General
