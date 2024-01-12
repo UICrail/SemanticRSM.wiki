@@ -2,6 +2,8 @@ Welcome to the SemanticRSM wiki!
 
 Please note that this Wiki is NOT an introduction to RSM for beginners: it only supports the current developments. Some previous knowledge about network representation and RTM or RSM is expected.
 
+**Quick start: [[Topology]]**
+
 # Modelling rules and conventions
 See [[Modelling rules and conventions]].
 
