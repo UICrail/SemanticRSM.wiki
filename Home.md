@@ -15,7 +15,7 @@ Understood (in the RDF context) as possible linked vocabularies
 
 ## Not yet there
 * [[RinfBase]]
-* Network (incl. network levels)
+* [[Network]] (incl. network levels)
 * Linear referencing (the former "Positioning" package covered both geographic referencing and linear referencing)
 
 # Room for simplification?
