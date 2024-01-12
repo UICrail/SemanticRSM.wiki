@@ -21,7 +21,7 @@ Understood (in the RDF context) as possible linked vocabularies
 ## To be developed
 * extend geosparql classes for taking into account vertical coordinates etc.
 * time dependency, validity dates
-* time axis package (W3C recommendations are evolving... RSM 1.x is based on 2020 update)
+* time axis package (W3C recommendations are evolving... RSM 1.x is based on 2020 update). See [W3C page](https://www.w3.org/TR/owl-time/)
 
 # Room for simplification?
 ## Rationale... and caveats
