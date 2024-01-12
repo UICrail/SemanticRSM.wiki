@@ -18,3 +18,6 @@ Note: there is something looking like a magnificent "diamond-style multiple inhe
 
 # Room for simplification?
 Maybe removing the "abstract" class "BaseLocation". It will be used for expressing the general relationship between infrastructure objects (a.k.a. RSM Net Entities) and locations though, so we cannot recommend pruning it away.
+
+# To do
+* offsets
