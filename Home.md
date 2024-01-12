@@ -10,11 +10,11 @@ See [[Modelling rules and conventions]].
 # Packages
 ## Available
 Understood (in the RDF context) as possible linked vocabularies
-* [[RinfBase]]
 * [[Topology]]
 * [[Location]]
 
 ## Not yet there
+* [[RinfBase]]
 * Network (incl. network levels)
 * Linear referencing (the former "Positioning" package covered both geographic referencing and linear referencing)
 
