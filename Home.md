@@ -28,6 +28,7 @@ However, quantitative reductions should be balanced with the loss of expressiven
 * clear concepts and concept hierarchy
 * proper use of existing vocabularies (geosparql, ...)
 * proper "packaging"
+
 all of which is not expressed in "numbers of".
 
 # Examples
