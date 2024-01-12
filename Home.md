@@ -14,12 +14,13 @@ Understood (in the RDF context) as possible linked vocabularies
 * [[Location]]
 
 ## Not yet there
-* [[RinfBase]]
+* [[RinfBase]] - all the linkage to external vocabularies (currently, only geosparql)
 * [[Network]] (incl. network levels)
 * Linear referencing (the former "Positioning" package covered both geographic referencing and linear referencing) - does RINF need the result or the "raw data" (allowing to reconstruct KPs)?
 
 ## To be developed
 * extend geosparql classes for taking into account vertical coordinates etc.
+* time dependency, validity dates
 
 # Room for simplification?
 ## Rationale... and caveats
