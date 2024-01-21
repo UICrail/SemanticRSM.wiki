@@ -8,15 +8,16 @@ Please note that this Wiki is NOT an introduction to [RSM](https://rsm.uic.org) 
 See [[Modelling rules and conventions]].
 
 # Packages
+"Packages" are understood,in the RDF context, as possible linked vocabularies. For the time being, all vocabulary items are in a single file.
+
 ## Available
-Understood (in the RDF context) as possible linked vocabularies
 * [[Topology]]
 * [[Location]]
 
 ## Not yet there
 * [[RinfBase]] - all the linkage to external vocabularies (currently, only geosparql)
 * [[Network]] (incl. network levels)
-* Linear referencing (the former "Positioning" package covered both geographic referencing and linear referencing) - does RINF need the result or the "raw data" (allowing to reconstruct KPs)?
+* [[Linear referencing]] (the former RSM "Positioning" package covered both geographic referencing and linear referencing)
 
 ## To be developed
 * extend geosparql classes for taking into account vertical coordinates etc.
