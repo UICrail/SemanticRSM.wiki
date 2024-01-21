@@ -2,7 +2,7 @@
 The content of this page is copied from a presentation, lacking time, and may need to be adjusted.
 
 # Definitions
-relationToPort is the top OWL object property that related a port to another (distinct) port.
+**relationToPort** is the top OWL object property that related a port to another (distinct) port.
 
 This property is by itself meaningless, other than its two subproperties:
 * connectedToPort: expresses coincidence of two ports, but for possible geometric tolerances. Symmetric, transitive.
