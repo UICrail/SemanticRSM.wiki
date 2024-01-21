@@ -8,7 +8,7 @@ This property is by itself meaningless, other than its two subproperties:
 * **connectedToPort**: expresses geometric coincidence of two ports, but for possible geometric tolerances. Symmetric, transitive. Used to express that rails are connected, or that lines are connected to yards.
 * **navigableToPort**: expresses that a vehicle may run (possibly under technical or operational conditions) form one port to another port without reversal (but possibly with external intervention, such as the rotation of a turntable). Not symmetric, transitive.
 
-The transitivity of navigableToPort is a major change, compared to RSM 1.2, where transitivity was only available to the MICRO level. Transitivity makes path search immediately accessible to reasoners at all representation levels. How this was achieved is detailed below.
+The transitivity of navigableToPort is a major change, compared to RSM 1.2, where transitivity was only available to the MICRO level. Transitivity makes path search immediately accessible to reasoners at all representation levels: MICRO (track level) knowledge is not required. How this was achieved is detailed below.
 
 ![Ports, connexity, navigability](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/Slide09_connexity_navigability.png)
 
