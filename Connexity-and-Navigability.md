@@ -2,6 +2,14 @@
 The content of this page is copied from a presentation, lacking time, and may need to be adjusted.
 
 # Definitions
+relationToPort is the top OWL object property that related a port to another (distinct) port.
+
+This property is by itself meaningless, other than its two subproperties:
+* connectedToPort: expresses coincidence of two ports, but for possible geometric tolerances. Symmetric, transitive.
+* navigableToPort: expresses that a vehicle may run (under unspecified technical or operational conditions) form one port to another port without reversal. Not symmetric, transitive.
+
+The transitivity of navigableToPort is a major change, compared to RSM 1.2, where transitivity was only available to the MICRO level. Transitivity makes path search immediately accessible to reasoners at all representation levels. How this was achieved is detailed below.
+
 ![Ports, connexity, navigability](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/Slide09_connexity_navigability.png)
 
 # Connexity
