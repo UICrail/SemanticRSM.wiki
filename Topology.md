@@ -13,6 +13,8 @@ In addition, INFRABEL set up an elegant and sophisticated way to represent "inte
 In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports (their extremities). Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). Now, nonlinear elements have an outer structure (a numbered list of ports) and an inner structure (the relations between the ports).
 
 # Diagram
+This diagram approximates the ontology by using UML. Subproperties are indicated by diagram notes.
+
 ![topology package overview](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/2401111650_Topology.png)
 
 # Element parts
