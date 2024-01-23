@@ -19,6 +19,9 @@ See [[Modelling rules and conventions]].
 * [[Network]] (incl. network levels)
 * [[Linear referencing]] (the former RSM "Positioning" package covered both geographic referencing and linear referencing)
 
+## Linked vocabularies
+* quantities and units: to be decided. See [[Quantities and units]].
+
 ## To be developed
 * extend geosparql classes for taking into account vertical coordinates etc.
 * time dependency, validity dates
