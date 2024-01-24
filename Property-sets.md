@@ -11,5 +11,7 @@ Properties length, height, width are defined with domain = the property set, ran
 
 In such way, any class that has "spatial dimensions..." as its superclass will be in the domain of length, height, and width properties.
 
+Note: in UML, multiple inheritance would most likely result from using this approach to the definition of property sets - enough to make it impopular. In the context of RDF, and despite apparent similarities, there is no such thing as inheritance - only memberships of elements in sets (classes are, basically, sets). A blue box-shaped container is, at the same time, a member of the set of "blue objects", a member of the set of "box-shaped objects", etc. Riccardo Santoro once said (in substance) "multiple inheritance is perfectly natural and happens all the time" and that is what he meant.
+
 ## IfcOwl
 <to be completed>
