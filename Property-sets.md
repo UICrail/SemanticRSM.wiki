@@ -5,7 +5,7 @@ Property sets are commonly used in IFC. A property set is a set of properties th
 ## Ontorail
 Following the above example:
 
-The property set "spatial dimensions..." is defined as an owl:class, superclass to anything that is box-shaped: shoebox class, maritime container class, rubikube class...
+The property set "spatial dimensions..." is defined as an owl:class, superclass to any class of box-shaped things: shoebox class, maritime container class, rubikube class...
 
 Properties length, height, width are defined with domain = the property set, range = a class for numeric values with units (to be defined).
 
