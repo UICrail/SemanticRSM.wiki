@@ -1,7 +1,9 @@
 # Purpose
 Property sets are commonly used in IFC. A property set is a set of properties that are usually expressed together, and may apply to very different objects. Example: property set "spatial dimensions of box-like objects", that may comprize length, height, width.
 
-# Implementations
+Such property sets are best defined in UML by attaching attributes to some abstract ancestor class. Avoidance of multiple inheritance (a widespread syndrome) however spoils the brooth.
+
+# Current implementations in RDF
 ## Ontorail
 Following the above example:
 
