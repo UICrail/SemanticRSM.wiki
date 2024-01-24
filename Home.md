@@ -7,6 +7,8 @@ Please note that this Wiki is NOT an introduction to [RSM](https://rsm.uic.org) 
 # Modelling rules and conventions
 See [[Modelling rules and conventions]].
 
+A transversal feature is "property set". Such property sets are sometimes used (see for instance IFC) and can be defined cleanly using basic RDFS. See [[Property sets]].
+
 # Packages
 "Packages" are understood,in the RDF context, as possible linked vocabularies. For the time being, all vocabulary items are in a single file.
 
