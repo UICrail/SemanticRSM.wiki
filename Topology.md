@@ -62,4 +62,5 @@ Assuming that intrinsic coordinates are "normalized distance along" (this is one
 
 # To do
 * orientation (sides)
+* proposed types (for intrinsic coordinate values or port numbering) are very much provisional and might be dispensed of: maybe SHACL constraints on numeric values would do the job.
 [[category:package]]
