@@ -1,4 +1,6 @@
 # Problem statement
+About the **need** to explicitly deal with units in data exchange, see "Unclear units stymie science", by Hanisch et al., in Nature, vol. 605, 12 May 2022.
+
 Quantities and units used to be part of RSM Base package:
 * quantity classes (length, mass...)
 * a single unit class (SimpleRSM, the Python version of RSM, defined instances for common units)
