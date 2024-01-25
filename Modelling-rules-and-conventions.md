@@ -21,6 +21,11 @@ Annotation properties are disregarded by reasoners, so packaging will not be "in
 ## Property sets
 See dedicated page: [[Property sets]]
 
+## Constraints (UML RDF/OWL/SHACL)
+In UML, the source models are in general unconstrained: multiplicity constraints are present, but others not or at least not formally, OCL seldom being used.
+
+On the RDF side, we expect SHACL to be used for any contingent (e.g. project-specific, context-specific, or implementation-specific) constraint. In particular, multiplicities should be expressed using OWL restrictions if semantically relevant, or on the SHACL side if not.
+
 # Class and association role (UML) / property (RDF) naming
 ## Capitals
 Following RDF practice, class names (identifiers or labels) have an initial capital, while property names start with lower case.
