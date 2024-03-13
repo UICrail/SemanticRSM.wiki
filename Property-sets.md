@@ -9,7 +9,7 @@ We use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Loc
 Set theory, ontologies (and the RDF framework), and object-oriented programming use different terms for nearly identical concepts, as you see above, but also identical terms (class...) for different concepts. The reader will be warned only when confusions can be misleading.
 
 # The most common situation: property sets characterizing an abstraction
-Let us define PHYSICAL_OBJECT, the class of all physical objects: anything tangible that exists in the real world, that can be manipulated as a whole, on which a force can be exerted, that you can dump into a pond wondering whether it's gonna float, etc. Any physical object has a mass and a volume. Mass and volume can be defined as properties, the domain of which is the class of physical objects.
+Let us define PHYSICAL_OBJECT, the class of all physical objects: anything tangible that exists in the real world, that can be manipulated as a whole, on which a force can be exerted, that you can dump into a pond wondering whether it's gonna float, etc. Any physical object has a mass and a volume. Mass and volume can be defined as properties applying to all physical objects.
 
 More precisely, mass and volume are datatype properties. Each physical object x has a property "mass" that associates object x with the _value_ of its mass. "The" value may depend on time, on observers, may be fraught with uncertainties, etc. but that is another story. For any property, the set of possible values is called "range", and the set of objects for which the property is defined is called "domain", in RDF parlance.
 
@@ -25,6 +25,16 @@ Sorry for the pedantic note, but the confusion between OOP and ontologies is _so
 
 # Classes do not necessarily embody concepts
 Classes are often used to embody higher-level concepts (höhere Begriffe, as the German mathematician and logician Gottlob Frege wrote). "Felix is a cat" defines Felix as being an instance of a class of animals called CAT, while Kitty, another CAT, may look very different from Felix. An ontologist will then pompously assert that CAT is a class, and Felix and Kitty are individuals (or: elements) of class (or: set) CAT. Zoologists will immediately object that the class is not a class but a species, and that the name of the species is felis catus, under class mammalia, but that's another interesting debate.
+
+Classes are sets. Sets can be composed arbitrarily, such as "the set of artifacts that I collected yesterday on the beach", but such a set hardly qualifies as a concept and it will be difficult to find a short name for it.
+
+Property sets (PSets) are exactly that kind of set: for instance, the "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility.
+
+Still, a class PSET_COMP can be defined as "track property set relative to rolling stock compatibility" that will be the domain of all  evoked properties. More precisely, it will be defined as the intersection of the domains of each particular, listed property.
+
+If class TRACK is defined as a subclass of PSET_COMP, all properties applying to COMP will immediately apply to track. Of course, if there would be only one subclass TRACK, COMP would not appear very useful and both classes could be merged. In reality, PSET_COMP would also have LINE or NETWORK as subsets, because all rolling stock compatibility criteria applying to tracks can also be applied to lines or networks. Rather than stating, for each individual property, that its domain is the union of TRACK, LINE, and NETWORK, it is much more elegant to define those three classes as subclasses of PSET_COMP.
+
+Several property sets may apply to a track. As a track is a physical object, we can also state that TRACK is a subclass of PHYSICAL_OBJECT, which we can characterize with a mass and a volume (that does not sound very interesting, maybe I should choose a better example). This is also to show that "multiple inheritance", a taboo to many programmers, is perfectly natural and occurs all the time, to quote Riccardo Santoro. Multiple supersets occur all the time. The class of red physical objects is the subclass of (intersection of) the class of physical objects and the class of red objects, simply.
 
 
 
