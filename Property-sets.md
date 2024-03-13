@@ -1,7 +1,30 @@
 # Purpose
-Property sets are commonly used in IFC. A property set is a set of properties that are usually expressed together, and may apply to very different objects. Example: property set "spatial dimensions of box-like objects", that may comprize length, height, width.
+Property sets are commonly used in IFC (Industry Foundation Classes, by buildingSMART International). As the name suggests, a property set is a set of properties that are usually expressed together, and may apply to very different objects. Example: property set "spatial dimensions of box-like objects", that may comprize length, height, width.
 
-Such property sets are best defined in UML by attaching attributes to some abstract ancestor class. Avoidance of multiple inheritance (a widespread syndrome) however spoils the brooth.
+Property sets can be represented, in UML, by attributes grouped into a class. In RDF, the "natural" is counter-intuitive, but extremely efficient.
+
+# For legibility and understandability
+We use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Locomotive, or "a locomotive", or "a particular locomotive", in lower case, all mean the same, namely an individual (RDF term) or element (set theoretical term) or instance (OOP term) of class LOCOMOTIVE.
+
+Set theory, ontologies (and the RDF framework), and object-oriented programming use different terms for nearly identical concepts, as you see above, but also identical terms (class...) for different concepts. The reader will be warned only when confusions can be misleading.
+
+# The most common situation: property sets characterize an abstraction
+Let us define PHYSICAL_OBJECT, the class of all physical objects: anything tangible that exists in the real world, that can be manipulated as a whole, on which a force can be exerted, that you can dump into a pond wondering whether it's gonna float, etc. Any physical object has a mass and a volume. Mass and volume can be defined as properties, the domain of which is the class of physical object.
+
+More precisely, mass and volume are datatype properties. Each physical object x has a property "mass" that associates object x with the value of its mass. This value may depend on time, on observers, may be fraught with uncertainties, etc. but that is another story.
+
+By defining the class "physical object", you have simultaneously defined the property set "properties of physical objects", namely all properties, the domain of which is "physical object". Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is a matter of use cases.
+
+# Abstractions are useful
+Defining "physical object" as a superclass of, say, locomotive, axle, rail, door, container, may seem superfluous: these things have little in common. They are managed by different companies. They serve different purposes. However, what they have in common is their physical properties, all being physical objects. So it makes sense to define "mass" and "volume" once, regarding physical objects. Any particular locomotive is a member of class "locomotive" (the set of all locomotives); "locomotive" is a subclass of "physical object", so any particular locomotive is also a member of class "physical object" and has the properties "mass" and "volume".
+
+# Pedantic note to Object-Oriented Programmers
+Ontologies are based on set theory: a class is a set. So any particular locomotive is member of two classes at least, the subclass of all locomotives and the superclass of all physical objects. In OOP, this is not the case: classes are types rather than sets, and a locomotive is an instance of the class "locomotive", period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 1st principle of object-oriented programming. In the context of ontologies (set theory!), a locomotive is also a physical object and has (not: inherits) the same properties as any other physical object, such as trash can or cupcake. Sorry for the pedantic note, but the confusion between OOP and ontologies is sometimes harmful. So please forget "inheritance" that does not exist in RDF, and think of RDF classes being "sets and subsets".
+
+# Classes do not necessarily embody concepts
+Classes are often used to embody higher-level concepts (höhere Begriffe, as the German mathematician and logician Gottlob Frege wrote). "Felix is a cat" defines Felix as being an instance of a class of animals called CAT, while Kitty, another CAT, may look very different from Felix. An ontologist will then pompously assert that CAT is a class, and Felix and Kitty are individuals (or: elements) of class (or: set) CAT. Zoologists will immediately object that the class is not a class but a species, and that the name of the species is felis catus, under class mammalia, but that's another interesting debate.
+
+
 
 # Current implementations in RDF
 ## Ontorail
