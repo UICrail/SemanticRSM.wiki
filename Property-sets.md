@@ -30,8 +30,8 @@ In RDF/OWL formalism, mass and volume are datatype properties. Each physical obj
 title: Physical_object (RDF/OWL)
 ---
 flowchart LR
-    Physical_object-- mass -->[float]
-    Physical_object-- volume -->[float]
+    Physical_object-- mass -->float
+    Physical_object-- volume -->float
 ```
 
 By defining the class PHYSICAL_OBJECT, you have simultaneously defined the property set "properties of physical objects", namely all properties, the domain of which is PHYSICAL_OBJECT. Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is conventional.
