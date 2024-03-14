@@ -96,11 +96,29 @@ Classes (in RDF) are sets. Sets can be composed arbitrarily, such as "the set of
 
 In RDF and more generally in logic, it is equally valid to define a class by its _extension_ or its _intension_ (spelled with a "s"). The extension of a class is the exhaustive list of its individual elements. The intension of a class is the list of necessary and sufficient conditions for being an element of the class. See [wikipedia](https://en.wikipedia.org/wiki/Extensional_and_intensional_definitions) for more details.
 
-Property sets (PSets) are exactly that kind of set: for instance, the "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility. The things that these properties have in common are, they all apply to TRACK and are documented in RINF.
+# Property sets as classes described by their intension
+
+The "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility. The things that these properties have in common are, they all apply to TRACK and are documented in RINF.
 
 Still, a class PSET_COMP can be defined as "track property set relative to rolling stock compatibility" that will be the domain of all evoked properties. More precisely, PSET_COMP will be defined as the intersection of the domains of each particular, listed property.
 
 If class TRACK is defined as a subclass of PSET_COMP, all properties applying to COMP will immediately apply to track. Of course, if there would be only one subclass TRACK, COMP would not appear very useful and both classes could be merged. In reality, PSET_COMP would also have LINE or NETWORK as subsets, because all rolling stock compatibility criteria applying to tracks can also be applied to lines or networks. Rather than stating, for each individual property, that its domain is the union of TRACK, LINE, and NETWORK, it is much more elegant to define those three classes as subclasses of PSET_COMP.
+
+```mermaid
+---
+title: Property set "track properties relevant to rolling stock compatibility"
+---
+classDiagram
+    class PSet_Comp
+    class Track
+    class Line
+    class Network
+    Track --|> PSet_Comp
+    Line  --|> PSet_Comp
+    Network  --|> PSet_Comp
+    Line --> Track: aggregates
+    Network --> Line: aggregates
+```
 
 Several property sets may apply to a track. As a track is a physical object, we can also state that TRACK is a subclass of PHYSICAL_OBJECT, which we can characterize with a mass and a volume (that does not sound very interesting, maybe I should choose a better example). This is also to show that "multiple inheritance", a taboo to many programmers, is perfectly natural and occurs all the time, to quote Riccardo Santoro. Multiple supersets occur all the time. The class of red physical objects is the subclass of (intersection of) the class of physical objects and the class of red objects, simply.
 
