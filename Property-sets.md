@@ -64,7 +64,23 @@ classDiagram
 ```
 
 # Pedantic note to Object-Oriented Programmers
-Ontologies are based on set theory: a class is a set. So any particular locomotive is member of two classes at least, the subclass of all locomotives and the superclass of all physical objects. In OOP, this is not the case: classes are types rather than sets, and a locomotive is an instance of the class LOCOMOTIVE, period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 2nd principle of object-oriented programming. In the context of ontologies (hence first-order logic, hence set theory!), a locomotive is also a PHYSICAL_OBJECT and has (not: inherits) the same properties as any other physical object, such as trash can or cupcake.
+Ontologies are based on set theory: a class is a set. So any particular locomotive is member of two classes at least, the subclass of all locomotives and the superclass of all physical objects.
+
+```mermaid
+---
+title:
+---
+classDiagram
+    class Locomotive
+    class Physical_object
+    class a_locomotive
+    Locomotive --> Physical_object: subClass of
+    a_locomotive ..> Locomotive: instance of (asserted)
+    a_locomotive ..> Physical_object: instance of (inferred)
+
+```
+
+In OOP, this is not the case: classes are types rather than sets, and a locomotive is an instance of the class LOCOMOTIVE, period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 2nd principle of object-oriented programming. In the context of ontologies (hence first-order logic, hence set theory!), a locomotive is also a PHYSICAL_OBJECT and has (not: inherits) the same properties as any other physical object, such as trash can or cupcake.
 
 For reference, the UML representation of the above is optically very similar:
 ```mermaid
