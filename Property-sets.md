@@ -3,6 +3,8 @@ Property sets are commonly used in IFC (Industry Foundation Classes, by building
 
 Property sets can be represented, in UML, by attributes grouped into a class. In RDF, the "natural" is counter-intuitive, but extremely efficient.
 
+_Warning: a Property Set should not be confused with a set of _values_ (of the same property), which is usually called a "sample set". In loose speech, "value" is not used, e.g. "what is the length of that locomotive" is actually "what is the value of the length of the locomotive". At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values._
+
 # For legibility and understandability
 We use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Locomotive, or "a locomotive", or "a particular locomotive", in lower case, all mean the same, namely an individual (RDF term) or element (set theoretical term) or instance (OOP term) of class LOCOMOTIVE.
 
