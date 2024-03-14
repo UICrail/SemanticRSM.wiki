@@ -1,9 +1,11 @@
-# Foreword
+# No rules! no rules?
 First thing: there are no modelling rules. To a large extent, modelling (i.e. representing reality using some formal language) is and remains an art. Art rests on techniques and, significantly, the greek word for "art" is "τέχνη". Using a formal language in a proper way is one technique in our case. Art also rests on conventions or traditions so as to remain accessible to some public, and of course inspiration.
 
 Many tasks can be automated using models, e.g. data conversion or system simulation. But setting up a model is not easily automated; even IA does not go that far, as of today. Even if it went there, "elegance" is and remain important, so is "understandability". All these are human criteria that are hard to express formally.
 
 Of course, the syntax and semantics of the formal language must be observed. These however are language rules, not modelling rules.
+
+If you need to take a break after this sententious introduction, look up ["no guru, no teacher, no method"](https://www.youtube.com/watch?v=E8Cnh7uD0b4), Van Morrison's best studio album, maybe. At least you should enjoy the title.
 
 # Purpose of guidelines and conventions
 We can express some guidelines (for easier production) and conventions (for easier consumption).
