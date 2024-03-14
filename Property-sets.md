@@ -23,7 +23,9 @@ classDiagram
     Physical_object : +float volume
 ```
 
-In RDF/OWL formalism, mass and volume are datatype properties. Each physical object x has a property "mass" that associates object x with the _value_ of its mass. "The" value may depend on time, on observers, may be fraught with uncertainties, etc. but that is another story. For any property, the set of possible values is called "range", and the set of objects for which the property is defined is called "domain", in RDF parlance.
+In RDF/OWL formalism, mass and volume are datatype properties: they associate an individual with a value of the property, expressed as a number, or a string, or a boolean, etc. Each physical object x has a property "mass" that associates object x with the _value_ of its mass. "The" value may depend on time, on observers, may be fraught with uncertainties, etc. but that is another story.
+
+For any property, the set of possible values is called "range", and the set of objects on which the property is defined is called "domain", in RDF parlance.
 
 ```mermaid
 ---
