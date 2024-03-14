@@ -36,7 +36,7 @@ classDiagram
     Physical_object --> float: volume
 ```
 
-By defining the class PHYSICAL_OBJECT, you have implicitly defined a property set "properties of physical objects", namely the set of properties, the domain of which is PHYSICAL_OBJECT. Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is conventional.
+By defining the class PHYSICAL_OBJECT, you have implicitly defined a property set "properties of physical objects", namely the set of properties, the domain of which is PHYSICAL_OBJECT. Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is a matter of convention.
 
 # Abstractions are useful
 
