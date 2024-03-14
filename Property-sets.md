@@ -29,7 +29,7 @@ In RDF/OWL formalism, mass and volume are datatype properties. Each physical obj
 ---
 title: Physical_object (RDF/OWL)
 ---
-flowchart PO1
+flowchart LR
     Physical_object-- mass -->[float]
     Physical_object-- volume -->[float]
 ```
