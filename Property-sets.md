@@ -13,6 +13,20 @@ Set theory, ontologies (and the RDF framework), and object-oriented programming 
 # The most common situation: property sets characterizing an abstraction
 Let us define PHYSICAL_OBJECT, the class of all physical objects: anything tangible that exists in the real world, that can be manipulated as a whole, on which a force can be exerted, that you can dump into a pond wondering whether it's gonna float, etc. Any physical object has a mass and a volume. Mass and volume can be defined as properties applying to all physical objects.
 
+```mermaid
+---
+title: Bank example
+---
+classDiagram
+    class BankAccount
+    BankAccount : +String owner
+    BankAccount : +Bigdecimal balance
+    BankAccount : +deposit(amount)
+    BankAccount : +withdrawal(amount)
+
+
+```
+
 More precisely, mass and volume are datatype properties. Each physical object x has a property "mass" that associates object x with the _value_ of its mass. "The" value may depend on time, on observers, may be fraught with uncertainties, etc. but that is another story. For any property, the set of possible values is called "range", and the set of objects for which the property is defined is called "domain", in RDF parlance.
 
 By defining the class PHYSICAL_OBJECT, you have simultaneously defined the property set "properties of physical objects", namely all properties, the domain of which is PHYSICAL_OBJECT. Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is conventional.
