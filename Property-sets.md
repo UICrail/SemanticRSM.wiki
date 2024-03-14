@@ -30,9 +30,9 @@ Classes are often used to embody higher-level concepts (höhere Begriffe, as the
 
 Classes are sets. Sets can be composed arbitrarily, such as "the set of artifacts that I collected yesterday on the beach", but such a set hardly qualifies as a concept and it will be difficult to find a short name for it.
 
-Property sets (PSets) are exactly that kind of set: for instance, the "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility.
+Property sets (PSets) are exactly that kind of set: for instance, the "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility. The things that these properties have in common are, they all apply to TRACK and are documented in RINF.
 
-Still, a class PSET_COMP can be defined as "track property set relative to rolling stock compatibility" that will be the domain of all  evoked properties. More precisely, it will be defined as the intersection of the domains of each particular, listed property.
+Still, a class PSET_COMP can be defined as "track property set relative to rolling stock compatibility" that will be the domain of all evoked properties. More precisely, PSET_COMP will be defined as the intersection of the domains of each particular, listed property.
 
 If class TRACK is defined as a subclass of PSET_COMP, all properties applying to COMP will immediately apply to track. Of course, if there would be only one subclass TRACK, COMP would not appear very useful and both classes could be merged. In reality, PSET_COMP would also have LINE or NETWORK as subsets, because all rolling stock compatibility criteria applying to tracks can also be applied to lines or networks. Rather than stating, for each individual property, that its domain is the union of TRACK, LINE, and NETWORK, it is much more elegant to define those three classes as subclasses of PSET_COMP.
 
