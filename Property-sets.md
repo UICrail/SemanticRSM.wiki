@@ -108,14 +108,14 @@ classDiagram
     Container --|> Physical_object
 ```
 
-Sorry for the pedantic note, but the confusion between OOP and ontologies is _sometimes_ harmful. So please forget "inheritance" that does not exist in RDF, and think of RDF classes being "sets and subsets". As soon as you say inheritance, an error is looming.
+Sorry for the pedantic note, but the assimilation of OOP with ontologies is _sometimes_ harmful. So please forget "inheritance" that does not exist in RDF, and think of RDF classes as being "sets and subsets". As soon as you say "inheritance", an error is looming.
 
 # Classes do not necessarily embody concepts
 Classes are often used to embody higher-level concepts (höhere Begriffe, as the German mathematician and logician Gottlob Frege wrote). "Felix is a cat" defines Felix as being an instance of a class of animals called CAT, while Kitty, another CAT, may look very different from Felix. An ontologist will then pompously assert that CAT is a class, and Felix and Kitty are individuals (or: elements) of class (or: set) CAT. Zoologists will immediately object that the class is not a class but a species, and that the name of the species is felis catus, under class mammalia, but that's another interesting debate.
 
-Classes (in RDF) are sets. Sets can be composed arbitrarily, such as "the set of artifacts that I collected yesterday on the beach", but such a set hardly qualifies as a concept and it will be difficult to find a short name for it.
+Classes, in RDF, are sets. Sets can be composed arbitrarily, such as "the set of artifacts I collected yesterday on the beach", but such a set hardly qualifies as a concept and it will be difficult to find a short, expressive name for it.
 
-In RDF and more generally in logic, it is equally valid to define a class by its _extension_ or its _intension_ (spelled with a "s"). The extension of a class is the exhaustive list of its individual elements. The intension of a class is the list of necessary and sufficient conditions for being an element of the class. See [wikipedia](https://en.wikipedia.org/wiki/Extensional_and_intensional_definitions) for more details.
+In RDF and more generally in logic, it is equally valid to define a class by its _extension_ or its _intension_ (spelled with a "s"). The extension of a class is the exhaustive list of its individual elements. The intension of a class is the list of necessary and sufficient properties for being an element of the class. See [wikipedia](https://en.wikipedia.org/wiki/Extensional_and_intensional_definitions) for more details. Properties that define the intension can be called essential properties, while all others are accidental, to speak like the old Greek philosophers. For instance, color is an accidental property of locomotives.
 
 # Property sets as classes described by their intension
 
