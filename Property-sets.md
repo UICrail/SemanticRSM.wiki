@@ -42,6 +42,27 @@ By defining the class PHYSICAL_OBJECT, you have implicitly defined a property se
 
 Defining PHYSICAL_OBJECT as a superclass (superset) of, say, LOCOMOTIVE, AXLE, RAIL, DOOR, CONTAINER, ... may seem superfluous: these things have little in common. They are managed by different companies. They serve different purposes. However, what they have in common is their physical properties, all being physical objects. So it makes sense to define "mass" and "volume" once, applicable to physical objects. Any particular locomotive is a member of class LOCOMOTIVE (the set of all locomotives); if we assert that LOCOMOTIVE is a subclass of PHYSICAL_OBJECT, any particular locomotive becomes an element of superclass PHYSICAL_OBJECT too, and therefore has the properties "mass" and "volume".
 
+```mermaid
+---
+title: Physical object and subclasses (RDF/OWL)
+---
+classDiagram
+    class Physical_object
+    class float
+    Physical_object --> float: mass
+    Physical_object --> float: volume
+    class Locomotive
+    class Axle
+    class Rail
+    class Door
+    class Container
+    Locomotive --> Physical_object: subClass of
+    Axle --> Physical_object: subClass of
+    Rail --> Physical_object: subClass of
+    Door --> Physical_object: subClass of
+    Container --> Physical_object: subClass of
+```
+
 # Pedantic note to Object-Oriented Programmers
 Ontologies are based on set theory: a class is a set. So any particular locomotive is member of two classes at least, the subclass of all locomotives and the superclass of all physical objects. In OOP, this is not the case: classes are types rather than sets, and a locomotive is an instance of the class LOCOMOTIVE, period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 2nd principle of object-oriented programming. In the context of ontologies (hence first-order logic, hence set theory!), a locomotive is also a PHYSICAL_OBJECT and has (not: inherits) the same properties as any other physical object, such as trash can or cupcake.
 
