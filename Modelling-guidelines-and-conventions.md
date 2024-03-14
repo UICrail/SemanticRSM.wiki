@@ -1,5 +1,5 @@
 # No rules! no rules?
-First thing: there are no modelling rules. To a large extent, modelling (i.e. representing reality using some formal language) is and remains an art. Art rests on techniques and, significantly, the greek word for "art" is "τέχνη". Using a formal language in a proper way is one technique in our case. Art also rests on conventions or traditions so as to remain accessible to some public, and of course inspiration.
+First thing: there are no modelling rules. To a large extent, modelling (i.e. representing reality using some formal language) is and remains an art. Art rests on techniques and, significantly, the greek word for "art" is "τέχνη". Using a formal language in a proper way is one technique in our case. Art also rests on conventions or traditions so as to remain accessible to some public, and of course on inspiration.
 
 Many tasks can be automated using models, e.g. data conversion or system simulation. But setting up a model is not easily automated; even IA does not go that far, as of today. Even if it went there, "elegance" is and remain important, so is "understandability". All these are human criteria that are hard to express formally.
 
