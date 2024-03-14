@@ -130,7 +130,7 @@ Several property sets may apply to a track. As a track is a physical object, we 
 
 In OOP, Multiple Inheritance is the combination of different types. It is painful at times (see the [diamond problem](https://en.wikipedia.org/wiki/Multiple_inheritance)), is well supported in some languages and much less so in others, so platform-independent models usually shun it.
 
-In RDF, multiple inheritance translates to "intersection of sets" because RDF classes are sets. And it occurs all the time, to quote Riccardo Santoro. The class of red physical objects is the subclass of (=intersection of) the class of physical objects and the class of red objects, simply. Any remaining fear?
+In RDF, multiple inheritance translates to "intersection of sets" because RDF classes are sets. And intersections are perfectly natural and occur all the time, to quote Riccardo Santoro. The class of red physical objects is the subclass of (=intersection of) the class of physical objects and the class of red objects, simply. Any remaining fear?
 
 
 
@@ -145,8 +145,6 @@ Properties length, height, width are defined with domain = the property set, ran
 In such way, any class that has "spatial dimensions..." as its superclass will be in the domain of length, height, and width properties. When those properties are needed for class X, just assert that X is a rdfs:subClass of "spatial dimensions...".
 
 Note: in UML, multiple inheritance would most likely result from using this approach to the definition of property sets - enough to make it impopular (while correct and usable). In the context of RDF, and despite apparent similarities, there is no such thing as inheritance - only memberships of elements in sets (classes are, basically, sets). A blue box-shaped container is, at the same time, a member of the set of "blue objects", a member of the set of "box-shaped objects", etc. The class of blue box-shaped containers is the intersection of the class of blue things, the class of box-shaped things, etc.
-
-Riccardo Santoro once said (in substance) "multiple inheritance is perfectly natural and happens all the time" and that is what he meant.
 
 ## IfcOwl
 <to be completed>
