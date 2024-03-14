@@ -123,7 +123,14 @@ classDiagram
     Network --> Line: aggregates
 ```
 
-Several property sets may apply to a track. As a track is a physical object, we can also state that TRACK is a subclass of PHYSICAL_OBJECT, which we can characterize with a mass and a volume (that does not sound very interesting, maybe I should choose a better example). This is also to show that "multiple inheritance", a taboo to many programmers, is perfectly natural and occurs all the time, to quote Riccardo Santoro. Multiple supersets occur all the time. The class of red physical objects is the subclass of (intersection of) the class of physical objects and the class of red objects, simply.
+Several property sets may apply to a track. As a track is a physical object, we can also state that TRACK is a subclass of PHYSICAL_OBJECT, which we can characterize with a mass and a volume (that does not sound very interesting, maybe I should choose a better example).
+
+# Looking back: Who is afraid of "multiple inheritance"?
+"Multiple inheritance", a taboo to many programmers, becomes perfectly natural from an RDF perspective.
+
+In OOP, Multiple Inheritance is the combination of different types. It is painful at times (see the [diamond problem](https://en.wikipedia.org/wiki/Multiple_inheritance)), is well supported in some languages and much less so in others, so platform-independent models usually shun it.
+
+In RDF, multiple inheritance translates to "intersection of sets" and occurs all the time, to quote Riccardo Santoro. The class of red physical objects is the subclass of (=intersection of) the class of physical objects and the class of red objects, simply.
 
 
 
