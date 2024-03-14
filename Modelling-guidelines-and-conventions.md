@@ -7,6 +7,8 @@ Of course, the syntax and semantics of the formal language must be observed. The
 
 If you need to take a break after this sententious introduction, look up ["no guru, no teacher, no method"](https://www.youtube.com/watch?v=E8Cnh7uD0b4), Van Morrison's best studio album, maybe. At least you should enjoy the title.
 
+Less recreational is the [[Tough modelling choices]] page, illustrating some cases where personal choices have to be made.
+
 # Purpose of guidelines and conventions
 We can express some guidelines (for easier production) and conventions (for easier consumption).
 
