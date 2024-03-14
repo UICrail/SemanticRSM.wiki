@@ -83,7 +83,7 @@ The diagram says, a particular locomotive, BB 15022 that the author once had the
 
 Besides, the BB15000 series was the [Alvis](https://thecritic.co.uk/issues/august-september-2023/a-car-for-the-connoisseur/) of locomotives: best loc of the world. One breakdown per million train.km.
 
-In OOP, this is not the case: classes are types rather than sets, and a locomotive is an instance of the class LOCOMOTIVE, period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 2nd principle of object-oriented programming. In the context of ontologies (hence first-order logic, hence set theory!), a locomotive is also a PHYSICAL_OBJECT and has (not: inherits) the same properties as any other physical object, such as trash can or cupcake.
+In OOP, things are different: classes are types rather than sets, and objects are instances of exactly one type. A locomotive is an instance of the class LOCOMOTIVE, period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 2nd principle of object-oriented programming. In the context of ontologies (hence first-order logic, hence set theory!), a locomotive is also a PHYSICAL_OBJECT and has (not: inherits) the same properties as any other physical object, such as trash can or cupcake.
 
 For reference, the UML representation of the above is optically very similar:
 ```mermaid
