@@ -106,16 +106,19 @@ If class TRACK is defined as a subclass of PSET_COMP, all properties applying to
 
 ```mermaid
 ---
-title: Property set "track properties relevant to rolling stock compatibility"
+title: Property set "track properties relevant to rolling stock compatibility" (RDF/
 ---
 classDiagram
     class PSet_Comp
+    class float
+    PSet_Comp --> float: track gauge
+    PSet_Comp --> float: maximum axle load
     class Track
     class Line
     class Network
-    Track --|> PSet_Comp
-    Line  --|> PSet_Comp
-    Network  --|> PSet_Comp
+    Track --> PSet_Comp: subClass of
+    Line  --> PSet_Comp: subClass of
+    Network  --> PSet_Comp: : subClass of
     Line --> Track: aggregates
     Network --> Line: aggregates
 ```
