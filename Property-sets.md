@@ -5,8 +5,8 @@ Property sets can be represented, in UML, by attributes grouped into a class. In
 
 _Warning: a Property Set should not be confused with a set of _values_ (of the same property), such as a "sample set". In loose speech, "value" is often omitted, e.g. "what is the length of that locomotive?" actually means "what is the value of the length of the locomotive?". At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values. Then, we can look up LENGTH and read that the range of LENGTH, i.e. the set of admissible values, is a non-negative real number._
 
-# For legibility and understandability
-We use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Locomotive, or "a locomotive", or "a particular locomotive", in lower case, all mean the same, namely an individual (RDF term) or element (set theoretical term) or instance (OOP term) of class LOCOMOTIVE.
+# For legibility and understandability...
+In the text, we use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Locomotive, or "a locomotive", or "a particular locomotive", in lower case, all mean the same, namely an individual (RDF term) or element (set theoretical term) or instance (OOP term) of class LOCOMOTIVE. In figures, we follow the usual conventions: Initial capital for classes, lower case for attributes or properties.
 
 Set theory, ontologies (and the RDF framework), and object-oriented programming use different terms for nearly identical concepts, as you see above, but also identical terms (class...) for different concepts. The reader will be warned only when confusions can be misleading.
 
