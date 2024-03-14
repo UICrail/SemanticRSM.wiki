@@ -32,7 +32,7 @@ As we cannot generally assume that subclasses will be contained in the same pack
 Annotation properties are disregarded by reasoners, so packaging will not be "inherited" by subclasses.
 
 ## Property sets
-Properties are often expressed together, e.g. "longitude and latitude (and possibly altitude)", or "length, width, height", or "empty mass and laden mass". Sometimes they would only become usable as a collection, such as "personal details" that include first and last name, date of birth, nationality, etc.
+Properties are often expressed together, e.g. "longitude and latitude (and possibly altitude)", or "length, width, height", or "empty mass and laden mass". Sometimes they would only become usable as a collection, such as "personal details" that include first and last name, date of birth, nationality, ...: using just first and last name does not allow reliable identification.
 
 Grouping properties into property sets is therefore an option. In UML models, property sets are commonly encoded as attributes in a class. The IFC (industry Foundation Classes) publish classes and property sets separately.
 
