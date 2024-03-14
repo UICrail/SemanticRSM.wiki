@@ -5,7 +5,7 @@ Please note that this Wiki is NOT an introduction to [RSM](https://rsm.uic.org) 
 **Quick start: [[Topology]]**
 
 # Modelling rules and conventions
-See [[Modelling rules and conventions]].
+See [[Modelling guidelines and conventions]].
 
 A transversal feature is "property set". Such property sets are sometimes used (see for instance IFC) and can be defined cleanly using basic RDFS. See [[Property sets]].
 
