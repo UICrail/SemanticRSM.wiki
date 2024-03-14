@@ -27,16 +27,19 @@ In RDF/OWL formalism, mass and volume are datatype properties. Each physical obj
 
 ```mermaid
 ---
-title: Physical_object (RDF/OWL)
+title: Physical object (RDF/OWL)
 ---
-flowchart LR
-    Physical_object-- mass -->float
-    Physical_object-- volume -->float
+classDiagram
+    class Physical_object
+    class float
+    Physical_object --> float: mass
+    Physical_object --> float: volume
 ```
 
-By defining the class PHYSICAL_OBJECT, you have simultaneously defined the property set "properties of physical objects", namely all properties, the domain of which is PHYSICAL_OBJECT. Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is conventional.
+By defining the class PHYSICAL_OBJECT, you have implicitly defined a property set "properties of physical objects", namely the set of properties, the domain of which is PHYSICAL_OBJECT. Obviously, that property set, although clearly defined, cannot be known exhaustively. Different users may be interested in the temperature of a physical object, its color, its kinetic energy, etc., so agreeing on the property set extension (its contents) is conventional.
 
 # Abstractions are useful
+
 Defining PHYSICAL_OBJECT as a superclass (superset) of, say, LOCOMOTIVE, AXLE, RAIL, DOOR, CONTAINER, ... may seem superfluous: these things have little in common. They are managed by different companies. They serve different purposes. However, what they have in common is their physical properties, all being physical objects. So it makes sense to define "mass" and "volume" once, applicable to physical objects. Any particular locomotive is a member of class LOCOMOTIVE (the set of all locomotives); if we assert that LOCOMOTIVE is a subclass of PHYSICAL_OBJECT, any particular locomotive becomes an element of superclass PHYSICAL_OBJECT too, and therefore has the properties "mass" and "volume".
 
 # Pedantic note to Object-Oriented Programmers
