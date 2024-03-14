@@ -15,16 +15,12 @@ Let us define PHYSICAL_OBJECT, the class of all physical objects: anything tangi
 
 ```mermaid
 ---
-title: Bank example
+title: Physical object (UML)
 ---
 classDiagram
-    class BankAccount
-    BankAccount : +String owner
-    BankAccount : +Bigdecimal balance
-    BankAccount : +deposit(amount)
-    BankAccount : +withdrawal(amount)
-
-
+    class Physical_object
+    Physical_object : +float mass
+    Physical_object : +float volume
 ```
 
 More precisely, mass and volume are datatype properties. Each physical object x has a property "mass" that associates object x with the _value_ of its mass. "The" value may depend on time, on observers, may be fraught with uncertainties, etc. but that is another story. For any property, the set of possible values is called "range", and the set of objects for which the property is defined is called "domain", in RDF parlance.
