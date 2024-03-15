@@ -2,4 +2,6 @@ _Blank, for the time being. About expressing properties and annotations on prope
 
 _Best overview and reference can be found in:_
 
-Buildings and Semantics: Data models and web technologies for the built environment, edited by Pieter Pauwels and Kris McGlinn, CRC Press/Balkema, 2023, especially Part I, chapter 2.
+Buildings and Semantics: Data models and web technologies for the built environment, edited by Pieter Pauwels and Kris McGlinn, CRC Press/Balkema, 2023
+
+See especially Part I, chapter 2.
