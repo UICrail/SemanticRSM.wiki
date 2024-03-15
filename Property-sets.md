@@ -83,7 +83,7 @@ classDiagram
 ```
 The diagram says, a particular locomotive, BB 15022 that the author once had the opportunity to drive, is an element of class (set) LOCOMOTIVE, and since LOCOMOTIVE is a subset of PHYSICAL_OBJECT, the same BB15022 is also an element of class (set) PHYSICAL_OBJECT.
 
-Besides, the BB15000 series was the [Alvis](https://thecritic.co.uk/issues/august-september-2023/a-car-for-the-connoisseur/) of locomotives: best loc of the world. One breakdown per million train.km.
+Besides, the BB15000 series was the [Alvis](https://thecritic.co.uk/issues/august-september-2023/a-car-for-the-connoisseur/) of locomotives: best loc of the world. One glitch per million train.km.
 
 In OOP, things are different: classes are types rather than sets, and objects are instances of exactly one type. A locomotive is an instance of the class LOCOMOTIVE, period. Locomotive however "inherits" the properties of the superclass "physical object", by virtue of the 2nd principle of object-oriented programming. In the context of ontologies (hence first-order logic, hence set theory!), a locomotive is also a PHYSICAL_OBJECT and _has_ (not: _inherits_) the same properties as any other physical object, such as trash can or cupcake.
 
