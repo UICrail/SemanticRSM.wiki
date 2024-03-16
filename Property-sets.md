@@ -159,4 +159,4 @@ In RDF, multiple inheritance translates to "intersection of sets" because RDF cl
 
 # Property sets as superclasses: why not single properties?
 
-A property set may encompass (= be the domain of) a single property. In such case, all the above boils down to the classical definition of an RDF property, and all of a sudden becomes obvious. All a property set does is, naming (providing an identifier for) all things that have all properties in the property set, rather than only referring to some "blank node" (intersection of each particular property domains).
+A property set may encompass (= be the domain of) a single property. In such case, all the above boils down to the classical definition of an RDF property, and all of a sudden becomes obvious. All a property set does is, naming (providing an identifier for) the set of all things that have all properties in the property set, rather than only referring to some "blank node" (intersection of each particular property domains).
