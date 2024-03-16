@@ -115,7 +115,9 @@ Classes are often used to embody higher-level concepts (höhere Begriffe, as the
 
 Classes, in RDF, are sets. Sets can be composed arbitrarily, such as "the set of artifacts I collected yesterday on the beach", but such a set hardly qualifies as a concept and it will be difficult to find a short, expressive name for it.
 
-In RDF and more generally in logic, it is equally valid to define a class by its _extension_ or its _intension_ (spelled with a "s"). The extension of a class is the exhaustive list of its individual elements. The intension of a class is the list of necessary and sufficient properties for being an element of the class. See [wikipedia](https://en.wikipedia.org/wiki/Extensional_and_intensional_definitions) for more details. Properties that define the intension can be called essential properties, while all others are accidental, to speak like the old Greek philosophers. For instance, color is an accidental property of locomotives.
+In RDF and more generally in logic, it is equally valid to define a class by its _extension_ or its _intension_ (spelled with a "s"). The extension of a class is the exhaustive list of its individual elements. The intension of a class is the list of necessary and sufficient criteria for being an element of the class. If these criteria are properties, these properties are sometimes called "rigid properties" as they defined the class, and therefore can be observed for each element of the class. See [wikipedia](https://en.wikipedia.org/wiki/Extensional_and_intensional_definitions) for more details.
+
+Properties that define the intension can also be called essential properties, while all others are accidental. For instance, color is an accidental property of locomotives. See also [this dedicated page](https://plato.stanford.edu/entries/essential-accidental/) for philosophical enlightenment.
 
 # Property sets as classes described by their intension
 
