@@ -139,9 +139,9 @@ classDiagram
     class Track
     class Line
     class Network
-    Track --> PSet_Comp: subClass of
-    Line  --> PSet_Comp: subClass of
-    Network  --> PSet_Comp: subClass of
+    Track --|> PSet_Comp: subClass of
+    Line  --|> PSet_Comp: subClass of
+    Network  --|> PSet_Comp: subClass of
     Line --> Track: aggregates
     Network --> Line: aggregates
 ```
