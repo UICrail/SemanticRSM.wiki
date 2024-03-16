@@ -148,7 +148,7 @@ classDiagram
 
 Several property sets may apply to a track. As a track is a physical object, we can also state that TRACK is a subclass of PHYSICAL_OBJECT, which we can characterize with a mass and a volume (that does not sound very interesting, maybe I should choose a better example).
 
-_Note: the aggregation relation between NETWORK, LINE, TRACK is only provided for demo purpose. RSM handles these quite differently.
+_Note: the aggregation relation between NETWORK, LINE, TRACK is only provided for demo purpose. RSM handles these quite differently._
 
 # Looking back: Who is afraid of "multiple inheritance"?
 "Multiple inheritance", a taboo to many programmers, becomes perfectly natural from an RDF perspective.
