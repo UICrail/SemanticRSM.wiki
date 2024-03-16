@@ -7,7 +7,7 @@ In RDF, the "natural" representation of property sets may appear counter-intuiti
 
 # Not to be confused: properties, and values of properties
 
-Property Set should not be confused with a set of _values_ (of the one or more properties), such as a "sample set". In loose speech, "value" is often omitted, e.g. "what is the length of that locomotive?" actually means "what is the value of the length of that locomotive?", and even "what is the value and the unit of the length over buffer of that locomotive?" which would be more explicit - see [[Properties and values]].
+Property Set should not be confused with a set of _values_ (of the one or more properties), such as a "sample set". In loose speech, "value" is often omitted, e.g. "what is the length of that locomotive?" actually means "what is the value of the length of that locomotive?", and even "what is the value and the unit of the length over buffer of that locomotive?" which would be more explicit - see [[Properties and their values]].
 
 At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values. Then, we can look up LENGTH and read that the range of LENGTH, i.e. the set of admissible values, is a non-negative real number.
 
