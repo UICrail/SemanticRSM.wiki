@@ -59,10 +59,10 @@ classDiagram
     class Door
     class Container
     Locomotive --> Physical_object: subClass of
-    Axle --> Physical_object: subClass of
-    Rail --> Physical_object: subClass of
-    Door --> Physical_object: subClass of
-    Container --> Physical_object: subClass of
+    Axle --|> Physical_object: subClass of
+    Rail --|> Physical_object: subClass of
+    Door --|> Physical_object: subClass of
+    Container --|> Physical_object: subClass of
 ```
 
 # Pedantic note to Object-Oriented Programmers
