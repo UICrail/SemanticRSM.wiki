@@ -8,9 +8,9 @@ Other functions, such as "conveying [electric traction] energy", may also give r
 
 ## Topology scope
 
-While topology models could be generalized to other subsystems like, precisely, "energy" (electric tractive energy supply, in full), we do not further investigate this path for the time being. This is because railways are a guided transport system, and nearly every subsystem can be put in relation with the "iron network" (tracks, etc.). Consequently, network topology is of special importance.
+While topology models could be generalized to other subsystems such as the "energy" subsystem (...electric tractive energy supply..., in full), we do not further investigate this path for the time being. This is because railways are a guided transport system, and nearly every subsystem can be put in relation with the "iron network" (tracks). Consequently, network topology is of special importance.
 
-One subsystem for which the "iron network" topology is largely irrelevant is PRM. Accessible paths in and around stations have nothing to do with rails. However, other similar models have been proposed and standardized for that purpose.
+One subsystem for which the "iron network" topology is largely irrelevant is PRM (People with Reduced Mobility). Accessible paths in and around stations have nothing to do with rails. However, other similar models have been proposed and standardized for that purpose: see for instance [IFOPT](https://en.wikipedia.org/wiki/Identification_of_Fixed_Objects_in_Public_Transport), now integral part of [TRANSMODEL](https://www.transmodel-cen.eu/).
 
 The topology model could certainly be extended to the energy subsystem. Energy network description models exist, and are at the basis of functional energy models that are out of our scope.
 
