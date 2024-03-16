@@ -5,7 +5,11 @@ Property sets can be represented, in UML, by attributes grouped into a class.
 
 In RDF, the "natural" representation of property sets may appear counter-intuitive, although it is a simple derivative of the representation of a single property.
 
-_Warning: a Property Set should not be confused with a set of _values_ (of the same property), such as a "sample set". In loose speech, "value" is often omitted, e.g. "what is the length of that locomotive?" actually means "what is the value of the length of that locomotive?". At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values. Then, we can look up LENGTH and read that the range of LENGTH, i.e. the set of admissible values, is a non-negative real number._
+# Not to be confused: properties, and values of properties
+
+Property Set should not be confused with a set of _values_ (of the same property), such as a "sample set". In loose speech, "value" is often omitted, e.g. "what is the length of that locomotive?" actually means "what is the value of the length of that locomotive?".
+
+At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values. Then, we can look up LENGTH and read that the range of LENGTH, i.e. the set of admissible values, is a non-negative real number.
 
 # For legibility and understandability...
 In the text, we use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Locomotive, or "a locomotive", or "a particular locomotive", in lower case, all mean the same, namely an individual (RDF term) or element (set theoretical term) or instance (OOP term) of class LOCOMOTIVE. In figures, we follow the usual conventions: Initial capital for classes, lower case for attributes or properties.
@@ -13,6 +17,7 @@ In the text, we use all-caps for class names: LOCOMOTIVE is the class of all loc
 Set theory, ontologies (and the RDF framework), and object-oriented programming use different terms for nearly identical concepts, as you see above, but also identical terms (class...) for different concepts. The reader will be warned only when confusions can be misleading.
 
 # The most common situation: property sets characterizing an abstraction
+
 Let us define PHYSICAL_OBJECT, the class of all physical objects: anything tangible that exists in the real world, that can be manipulated as a whole, on which a force can be exerted, that you can dump into a pond wondering whether it's gonna float, etc. Any physical object has a mass and a volume. Mass and volume can be defined as properties applying to all physical objects.
 
 ```mermaid
