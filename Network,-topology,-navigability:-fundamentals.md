@@ -2,11 +2,19 @@
 
 ## Topology definition
 
-Our context is the railway "iron" network topology. Topology is about the function "guiding the rolling stock", exclusively. This means that topology is not about other functions such as "protect rolling stock from collisions with other rolling stock" or "provide passenger services".
+"The motivating insight behind topology is that some geometric problems depend not on the exact shape of the objects involved, but rather on the way they are put together" (quoted from [Wikipedia](https://en.wikipedia.org/wiki/Topology). A railway network is such an object.
+
+Of course a railway network also has a geometry and many other characteristics. Describing all of these _together_ is not possible: at best, some synoptic views can be proposed for certain purposes, such as providing a routebook to drivers.
+
+Considering network topology independently from any other feature, and then mapping most other features to topology, is the basis of RailSystemModel (RSM) and of ARIANE, the network model by SNCF, from which RSM was originally derived.
+
+## Topology scope
+
+Our scope is the railway "iron" network topology. Topology is about the function "guiding the rolling stock", exclusively. This means that topology is not about other functions such as "protect rolling stock from collisions with other rolling stock" or "provide passenger services".
 
 Other functions, such as "conveying [electric traction] energy", may also give rise to distinct topologies: for instance, electrical networks can be represented as nodes (or junctions) and branches, and this formalism was theorised by Gustav Kirchhoff already in 1845.
 
-## Topology scope
+## Topology generalization
 
 While topology models could be generalized to other subsystems such as the "energy" subsystem (...electric tractive energy supply..., in full), we do not further investigate this path for the time being. This is because railways are a guided transport system, and nearly every subsystem can be put in relation with the "iron network" (tracks). Consequently, network topology is of special importance.
 
