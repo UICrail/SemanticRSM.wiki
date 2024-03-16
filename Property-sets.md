@@ -156,3 +156,7 @@ _Note: the aggregation relation between NETWORK, LINE, TRACK is only provided fo
 In OOP, Multiple Inheritance is the combination of different types. It is painful at times (see the [diamond problem](https://en.wikipedia.org/wiki/Multiple_inheritance)), is well supported in some languages and much less so in others, so platform-independent models usually shun it.
 
 In RDF, multiple inheritance translates to "intersection of sets" because RDF classes are sets. And intersections are "perfectly natural and occur all the time", to quote Riccardo Santoro. The class of red physical objects is the subclass of (=intersection of) the class of physical objects and the class of red objects, simply. What is wrong with that?
+
+# Property sets as superclasses: why not single properties?
+
+A property set may encompass (= be the domain of) a single property. In such case, all the above boils down to the classical definition of an RDF property, and all of a sudden becomes obvious. All a property set does is, naming (providing an identifier for) all things that have all properties in the property set, rather than only referring to some "blank node" (intersection of each particular property domains).
