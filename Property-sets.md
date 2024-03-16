@@ -58,7 +58,7 @@ classDiagram
     class Rail
     class Door
     class Container
-    Locomotive --> Physical_object: subClass of
+    Locomotive --|> Physical_object: subClass of
     Axle --|> Physical_object: subClass of
     Rail --|> Physical_object: subClass of
     Door --|> Physical_object: subClass of
@@ -76,7 +76,7 @@ classDiagram
     class Locomotive
     class Physical_object
     class BB 15022
-    Locomotive --> Physical_object: subClass of
+    Locomotive --|> Physical_object: subClass of
     BB 15022 ..> Locomotive: instance of (asserted)
     BB 15022 ..> Physical_object: instance of (inferred)
 
