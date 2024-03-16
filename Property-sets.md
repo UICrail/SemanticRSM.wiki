@@ -118,7 +118,13 @@ classDiagram
 Sorry for the pedantic note, but the assimilation of OOP with ontologies is _sometimes_ harmful. So please forget "inheritance" that does not exist in RDF, and think of RDF classes as being "sets and subsets". As soon as you say "inheritance", an error is looming.
 
 # Classes do not necessarily embody concepts
-Classes are often used to embody higher-level concepts (höhere Begriffe, as the German mathematician and logician Gottlob Frege wrote). "Felix is a cat" defines Felix as being an instance of a class of animals called CAT, while Kitty, another CAT, may look very different from Felix. An ontologist will then pompously assert that CAT is a class, and Felix and Kitty are individuals (or: elements) of class (or: set) CAT. Zoologists will immediately object that the class is not a class but a species, and that the name of the species is felis catus, under class mammalia, but that's another interesting debate.
+You may skip this boring section.
+
+Short version: classes, in RDF, are sets with no particular meaning, except for being building blocks of a framework. Users may give them a meaning. Long version: see below.
+
+Classes are often used to embody higher-level concepts (höhere Begriffe, as the German mathematician and logician Gottlob Frege wrote). "Felix is a cat" defines Felix as being an instance of a class of animals called CAT, while Kitty, another CAT, may look very different from Felix. This is a first, "natural" step towrds abstraction.
+
+An ontologist will then pompously assert that CAT is a class, and Felix and Kitty are individuals (understand: elements) of class (understand: set) CAT. Zoologists will immediately object that the class is not a class but a species, and that the name of the species is felis catus, under class mammalia. Let the battle go on.
 
 Classes, in RDF, are sets. Sets can be composed arbitrarily, such as "the set of artifacts I collected yesterday on the beach", but such a set hardly qualifies as a concept and it will be difficult to find a short, expressive name for it: the elements in the set may be pebbles, oysters, empty plastic bottles and jellyfish, but these only have in common the fact that I personally gathered them yesterday.
 
@@ -128,7 +134,7 @@ In RDF and more generally in logic, it is equally valid to define a class by its
 
 Properties that define the intension can also be called essential properties, while all others are accidental. For instance, color is an accidental property of locomotives. See also [this dedicated page](https://plato.stanford.edu/entries/essential-accidental/) for philosophical enlightenment.
 
-# Property sets as classes described by their intension
+# Property sets as classes described by their intension _(not a typo)_
 
 The "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility. The things that these properties have in common are, they all apply to TRACK and are documented in RINF.
 
