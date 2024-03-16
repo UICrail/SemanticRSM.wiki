@@ -1,7 +1,9 @@
 # Purpose
 Property sets are commonly used in IFC (Industry Foundation Classes, by buildingSMART International; see [IFC documentation](https://ifc43-docs.standards.buildingsmart.org/)). As the name suggests, a property set is a set of properties that are usually expressed together, and may apply to very different objects. Fictitious example (not in IFC): property set "spatial dimensions of box-like objects", that may comprize length, height, width.
 
-Property sets can be represented, in UML, by attributes grouped into a class. In RDF, the "natural" representation of property sets may appear counter-intuitive, although it is a simple derivative of the representation of a single property.
+Property sets can be represented, in UML, by attributes grouped into a class.
+
+In RDF, the "natural" representation of property sets may appear counter-intuitive, although it is a simple derivative of the representation of a single property.
 
 _Warning: a Property Set should not be confused with a set of _values_ (of the same property), such as a "sample set". In loose speech, "value" is often omitted, e.g. "what is the length of that locomotive?" actually means "what is the value of the length of that locomotive?". At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values. Then, we can look up LENGTH and read that the range of LENGTH, i.e. the set of admissible values, is a non-negative real number._
 
