@@ -1,5 +1,5 @@
 # Purpose
-Property sets are commonly used in IFC (Industry Foundation Classes, by buildingSMART International; see [IFC documentation](https://ifc43-docs.standards.buildingsmart.org/)). As the name suggests, a property set is a set of properties that are usually expressed together, and may apply to very different objects. Fictitious example (not in IFC): property set "spatial dimensions of box-like objects", that may comprize length, height, width.
+Property sets are commonly used in IFC (Industry Foundation Classes, by buildingSMART International; see [IFC documentation](https://ifc43-docs.standards.buildingsmart.org/)). As the name suggests, a property set is a set of properties that are usually expressed together, and may apply to very different objects. Fictitious example (not in IFC): property set "spatial dimensions of box-like objects", that may comprize length, height, width, and volume as a derived property.
 
 Property sets can be represented, in UML, by attributes grouped into a class.
 
