@@ -10,8 +10,8 @@ Bottom line, you are faced with 2^4 = 16 combinations of properties.
 Traditionally, some combinations are associated with a name, for instance:
 * no payload + powered = locomotive (EN, FR) or Lokomotive (DE);
 * passengers + powered = railcar (EN), autorail (FR) and sometimes Schienenbus (DE) if it runs on two axles, all terms using a vehicle name borrowed from road transport and implying a single carbody, then assigned to rails;
-* passengers + no power = coach, or passenger carriage, or sometimes trailer (EN), voiture or sometimes remorque (FR), Personenwagen (DE)
-* freight + no power = wagon (EN, FR), but Güterwagen (DE) and carro merci (IT), the latter actually being two compound names (vehicle + type of load)
+* passengers + no power = coach, or passenger carriage, or sometimes trailer (EN), voiture or sometimes remorque (FR), Personenwagen (DE);
+* freight + no power = wagon (EN, FR), but Güterwagen (DE) and carro merci (IT), the latter two actually being compound names (vehicle + type of load).
 
 When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. This is the mechanism dubbed "**attributes make new subclasses**" as found in [Andreas Thalhammer's publication, 2021](https://www.linkedin.com/pulse/schemaorg-blueprint-enterprise-ontology-engineering-thalhammer/). Recently, the term [folksonomy](https://en.wikipedia.org/wiki/Folksonomy) has been coined for designating taxonomies built under an informal tagging process.
 
