@@ -1,6 +1,6 @@
 Here, we collect some common modelling choices to which there is no definite answer, just hints, pre-guidelines, so to say.
 
-# Properties vs. Classes
+# Properties vs. Subclasses
 There are railway vehicles, all of class VEHICLE. Vehicles:
 * may carry passengers, freight, other payloads, or no payload at all: 2^3 = 8 possible combinations;
 * may be powered or not: 2 options that are independent of the above.
@@ -13,9 +13,9 @@ Traditionally, some combinations are associated with a name, for instance:
 * passengers + no power = coach, or passenger carriage, or sometimes trailer (EN), voiture or sometimes remorque (FR), Personenwagen (DE)
 * freight + no power = wagon
 
-When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. This is the mechanism dubbed "**attributes make new subclasses**" as found in [Andreas Thalhammer's publication, 2021](https://www.linkedin.com/pulse/schemaorg-blueprint-enterprise-ontology-engineering-thalhammer/).
+When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. This is the mechanism dubbed "**attributes make new subclasses**" as found in [Andreas Thalhammer's publication, 2021](https://www.linkedin.com/pulse/schemaorg-blueprint-enterprise-ontology-engineering-thalhammer/). Recently, the term [folksonomy](https://en.wikipedia.org/wiki/Folksonomy) has been coined for designating taxonomies built under an informal tagging process.
 
-A mechanism is not a magic recipe. When using such mechanism, some polishing of the vocabulary (such as the preferred label for each class) will be needed, as the example shows.
+A mechanism is not a magic recipe. Some polishing of the vocabulary (such as the preferred label for each class) will always be needed, as the example shows.
 
 Given the number of possible combinations, creating and naming each resulting class may add many pages to the dictionary and confuse users. Please consider that we did not even mention vehicle combinations: "multiple units", what a strange term by the way. And we also did not mention the power supply variants. For instance, SNCF went creative by calling multiple units that are both electric and diesel "amphibious", a tribute to endangered salamanders.
 
