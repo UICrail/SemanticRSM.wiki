@@ -13,7 +13,7 @@ Traditionally, some combinations are associated with a name, for instance:
 * passengers + no power = coach, or passenger carriage, or sometimes trailer (EN), voiture or sometimes remorque (FR), Personenwagen (DE);
 * freight + no power = wagon (EN, FR), but Güterwagen (DE) and carro merci (IT), the latter two actually being compound names (vehicle + type of load).
 
-When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. This is the mechanism dubbed "**attributes make new subclasses**" as found in [Andreas Thalhammer's publication, 2021](https://www.linkedin.com/pulse/schemaorg-blueprint-enterprise-ontology-engineering-thalhammer/). Recently, the term [folksonomy](https://en.wikipedia.org/wiki/Folksonomy) has been coined for designating taxonomies built under an informal tagging process.
+When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. This is the mechanism dubbed "**attributes make new subclasses**" as found in [Andreas Thalhammer's publication, 2021](https://www.linkedin.com/pulse/meta-way-upper-ontologies-data-meshes-andreas-thalhammer/). Recently, the term [folksonomy](https://en.wikipedia.org/wiki/Folksonomy) has been coined for designating taxonomies built under an informal tagging process.
 
 A mechanism is not a magic recipe. Some polishing of the vocabulary (such as the preferred label for each class) will always be needed, as the example shows.
 
