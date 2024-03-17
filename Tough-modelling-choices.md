@@ -13,7 +13,9 @@ Traditionally, some combinations are associated with a name, for instance:
 * passengers + no power = coach, or passenger carriage, or sometimes trailer (EN), voiture or sometimes remorque (FR), Personenwagen (DE)
 * freight + no power = wagon
 
-When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. Still, some polishing of the vocabulary (the preferred label for each class) will be needed, as the example shows.
+When such combinations have a name, this suggests that people (professionals, users, trainspotters) would also think in these categories. Defining classes that reflect such known combinations helps reading and using the model. This is the mechanism dubbed "attributes make new subclasses" that can be found in [Andreas Thalhammer's publication, 2021](https://www.linkedin.com/pulse/schemaorg-blueprint-enterprise-ontology-engineering-thalhammer/).
+
+A mechanism is not a magic recipe. When using such mechanism, some polishing of the vocabulary (the preferred label for each class) will be needed, as the example shows.
 
 Given the number of possible combinations, creating and naming each resulting class may add many pages to the dictionary and confuse users. Please consider that we did not even mention vehicle combinations: "multiple units", what a strange term by the way. And we also did not mention the power supply variants. For instance, SNCF went creative by calling multiple units that are both electric and diesel "amphibious", which endangered salamanders with certainly appreciate as a tribute.
 
