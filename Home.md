@@ -13,6 +13,7 @@ A transversal feature is "property set". Such property sets are sometimes used (
 "Packages" are understood,in the RDF context, as possible linked vocabularies. For the time being, all vocabulary items are in a single file.
 
 ## Available
+* [[Ports]]: about elements having ports and connections between ports. A lightweight ontology for multiple usages, incl. semantic linking with IFC Ports and their more elaborate, reified connections.
 * [[Topology]]
 * [[Location]]
 
