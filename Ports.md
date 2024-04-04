@@ -8,3 +8,7 @@ Such abstraction is ubiquitous; for instance:
 * the ARCADIA metamodel describes components having ports, with links establishing a 1-to-1 relationship between ports; this pattern is applied to behavioral components in parallel to physical components, and to functions too, in a slightly different style. See [the ARCADIA Metamodel reference](https://mbse-capella.org/resources/arcadia-reference/Arcadia%20Language%20-%20MetaModel.pdf).
 
 However, no (upper or general) ontology seems to deal with such basic notions, maybe because they are too close to a basic knowledge graph: they replace simple vertices by complex ones, consisting in ports attached to the surface of each vertex.
+
+An attempt to provide a thorough "ports" ontology was [published in 2004 by Paredis and Liang.](https://www.researchgate.net/publication/250022694_A_Port_Ontology_for_Conceptual_Design_of_Systems#fullTextFileContent).
+
+The proposed ontology is based on the above.
