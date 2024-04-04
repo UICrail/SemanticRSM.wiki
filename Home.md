@@ -13,7 +13,7 @@ A transversal feature is "property set". Such property sets are sometimes used (
 "Packages", a UML notion, are understood in the RDF context as possible linked vocabularies.
 
 ## Available
-* [[Ports]]: about elements having ports and connections between ports. A lightweight ontology for multiple usages, incl. semantic linking with IFC Ports and their more elaborate, reified connections.
+* [[Ports]]: DRAFT. About elements having ports and connections between ports. A lightweight ontology for multiple usages, incl. semantic linking with IFC Ports and their more elaborate, reified connections.
 * [[Topology]]: describes the railway network from the sole point of view of "guiding railway vehicles".
 * [[Location]]: allows to place objects on the topology.
 
