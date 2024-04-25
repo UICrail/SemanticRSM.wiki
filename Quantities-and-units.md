@@ -9,5 +9,6 @@ Surprizingly, there is no "universal standard" vocabulary for quantities and uni
 
 Hints:
 * on the geosparql github, QUDT seems to gather some support
-* check IFC and IfcOwl 
+* ERA (European Railway Agency) leans towards the adoption of QUDT
+* check IFC, esp. property set representation
 
