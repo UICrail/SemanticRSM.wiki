@@ -23,7 +23,7 @@ Use cases other than navigabilities may make such inner structure desirable, in 
 # Diagram (revised 25/4/2024; as presented 23/4/2024)
 This diagram approximates the ontology by using UML. Subproperties (if any) are indicated by diagram notes. No usage was made of more rigorous representations of RDF in UML, such as the OntoUML or ODM profiles.
 
-
+![Topology](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Topology.png)
 
 # Element parts
 ## Purpose
