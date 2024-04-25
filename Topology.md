@@ -1,21 +1,29 @@
 # Disambiguation
 In the context of RSM and RINF, "topology" should not be confused with:
-* topology as defined in IFC (itself resting on connections between node ports)
-* topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see [OGC publication](https://www.ogc.org/standard/geosparql/)
+* topology as defined in IFC (itself resting on connections between node ports), however not used by the IFC Rail extensions in IFC 4.3;
+* topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see [OGC publication](https://www.ogc.org/standard/geosparql/).
 
 # General
-The topology package re-formulates the concepts already expressed in RTM 1.0, 1.1, and RSM 1.2 and its evolutions.
+The topology package re-formulates the concepts already expressed in RTM 1.0, 1.1, and RSM 1.2 and its extensions.
 
 RSM extensions by INFRABEL were discussed. These extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature is now re-introduced.
 
 In addition, INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details.
 
-In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports (their extremities). Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). Now, nonlinear elements have an outer structure (a numbered list of ports) and an inner structure (the relations between the ports).
+In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports: their extremities. Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0).
 
-# Diagram
-This diagram approximates the ontology by using UML. Subproperties are indicated by diagram notes.
+In the present proposal, nonlinear elements have:
+* an outer structure (a numbered list of ports), but
+* **no** inner structure (no internal relations between the ports).
 
-![topology package overview](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/2401111650_Topology.png)
+The "inner structure" is however revealed by navigability relations between the ports of the non-linear element and other, surrounding elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples subject-predicate-object and does not support matrices "out of the box".
+
+Use cases other than navigabilities may make such inner structure desirable, in which case it could be introduced as an extension of the present topology representation without disturbing the basic proposal below.
+
+# Diagram (revised 25/4/2024; as presented 23/4/2024)
+This diagram approximates the ontology by using UML. Subproperties (if any) are indicated by diagram notes. No usage was made of more rigorous representations of RDF in UML, such as the OntoUML or ODM profiles.
+
+
 
 # Element parts
 ## Purpose
