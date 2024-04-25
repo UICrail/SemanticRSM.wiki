@@ -11,8 +11,8 @@ The proposed semantics are:
 
 The location introduces an indirection, yet another piece of anecdotal evidence supporting the Fundamental Theorem of Software Engineering (see [wikipedia](https://en.wikipedia.org/wiki/Fundamental_theorem_of_software_engineering)).
 
-# Diagram
-![Location package overview](https://github.com/UICrail/SemanticRSM/blob/main/illustrations/2401111650_Location.png)
+# Diagram (25/4/2024 revision; as shown 23/4)
+![Location package overview](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Location.png)
 
 Note: there is something looking like a magnificent "diamond-style multiple inheritance" case, which would cause UML modellers to shudder, but is perfectly natural in the RDF/OWL world. Except that inheritance does not exist in RDF/RDFS/OWL. There are subclasses, that's all.
 
