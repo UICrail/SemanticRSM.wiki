@@ -25,6 +25,8 @@ This diagram approximates the ontology by using UML. Subproperties (if any) are 
 
 ![Topology](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Topology.png)
 
+Note: in the ontology file topology.ttl, the attribute (datatype property) portID was dropped, as it is not useful. Implementers are welcome to add such property for their particular use case.
+
 # Element parts
 ## Purpose
 The composition mechanism in RSM 1.x allows to assemble net elements into higher-level net elements, such as station tracks (all linear elements) into a single (nonlinear) net element abstracting the station.
@@ -41,7 +43,7 @@ As in RSM 1.2 and its evolution, connexity and navigability are distinct concept
 
 **Connexity**
 * in RSM 1.2, connexity was expressed by positioned relations between net elements;
-* here, connexity is expressed by relation between net element ports. The ports convey the information that was expressed by extremities with values 0 and 1) in RSM.
+* here, connexity is expressed by relation between net element ports. The ports convey the information that was expressed by extremities with values 0 and 1 in RSM.
 
 **Navigability**
 * in RSM 1.2, navigability was expressed by an attribute of the positioned relation. It was oriented (not symmetric), but not transitive;
