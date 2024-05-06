@@ -1,4 +1,8 @@
 # Disambiguation
+Topology is one aspect of the railway network, considering the function "supporting and guiding rolling stock". Similar to mathematical topology, it is about what part of the network can be accessed by a piece of rolling stock, from any given starting point, irrespective of geometric details.
+
+As a piece of rolling stock at rest is on a piece of track, topology considers track sections as its fundamental element. Where track sections should start and end is the artful part.
+
 In the context of RSM and RINF, "topology" should not be confused with:
 * topology as defined in IFC (itself resting on connections between node ports), however not used by the IFC Rail extensions in IFC 4.3;
 * topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see [OGC publication](https://www.ogc.org/standard/geosparql/).
@@ -8,15 +12,15 @@ The topology package re-formulates the concepts already expressed in RTM 1.0, 1.
 
 RSM extensions by INFRABEL were discussed. These extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature is now re-introduced.
 
-In addition, INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details.
+In addition, INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information.
 
-In the present proposal, a more intuitive mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports: their extremities. Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0).
+In the present proposal, a more intuitive (?) and simpler mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports: their extremities. Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0).
 
 In the present proposal, nonlinear elements have:
-* an outer structure (a numbered list of ports), but
+* an outer structure (a list of ports), but
 * **no** inner structure (no internal relations between the ports).
 
-The "inner structure" is however revealed by navigability relations between the ports of the non-linear element and other, surrounding elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples subject-predicate-object and does not support matrices "out of the box".
+The "inner structure" is however _revealed_ by navigability relations between the ports of the non-linear element and other, surrounding elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples (subject-predicate-object) and does not support matrices "out of the box".
 
 Use cases other than navigabilities may make such inner structure desirable, in which case it could be introduced as an extension of the present topology representation without disturbing the basic proposal below.
 
