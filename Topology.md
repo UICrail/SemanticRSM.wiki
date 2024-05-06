@@ -5,7 +5,7 @@ As a piece of rolling stock at rest is on a piece of track, topology considers t
 
 In the context of RSM and RINF, "topology" should not be confused with:
 * topology as defined in IFC (itself resting on connections between node ports), however not used by the IFC Rail extensions in IFC 4.3;
-* topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see [OGC publication](https://www.ogc.org/standard/geosparql/).
+* topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see this [OGC publication](https://www.ogc.org/standard/geosparql/).
 
 # General
 The topology package re-formulates the concepts already expressed in RTM 1.0, 1.1, and RSM 1.2 and its extensions.
