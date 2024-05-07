@@ -12,6 +12,8 @@ The transitivity of navigableToPort is a major change, compared to RSM 1.2, wher
 
 ![Ports, connexity, navigability](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/Topology%2C%20basics.png)
 
+Please note that navigabilities are expressed in the direction of an assumed train movement, from exit port of a linear element to exit port on another linear element (the next one, or further ones by virtue of transitivity).
+
 # Connexity
 
 # Navigability
