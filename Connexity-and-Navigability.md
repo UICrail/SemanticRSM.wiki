@@ -34,5 +34,5 @@ RSM 1.2 expressed directional (non-)navigability by using a 4-valued attribute (
 
 Here we use 0..2 property instances to express these four cases. The navigabilities might be undocumented, which does not mean negated (RDF open world assumption: what is not stated is possible).
 
-Whether this is a significant issue is open for debate (see issue #11). Topology version 0.4 does not contain it.
+Whether this is a significant issue is open for debate (see issue #11). Topology version 0.4 does not express non-navigabilities.
 
