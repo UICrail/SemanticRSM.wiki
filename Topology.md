@@ -27,7 +27,7 @@ Use cases other than navigabilities may make such inner structure desirable, in 
 # Diagram (revised 7/5/2024; as presented same day)
 This diagram approximates the ontology by using UML. Subproperties (if any) are indicated by diagram notes. No usage was made of more rigorous representations of RDF in UML, such as the OntoUML or ODM profiles.
 
-![Topology diagram, 0.4](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Topology_04.png)
+![Topology diagram, 0.4](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Topology_0_4.png)
 
 Note: in the ontology file topology.ttl, the attribute (datatype property) portID was dropped, as it is not useful. Implementers are welcome to add such property for their particular use case.
 
