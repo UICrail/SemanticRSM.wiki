@@ -51,7 +51,7 @@ As in RSM 1.2 and its evolution, connexity and navigability are distinct concept
 
 **Navigability**
 * in RSM 1.2, navigability was expressed by an attribute of the positioned relation. It was oriented (not symmetric), but not transitive;
-* here, navigability is again expressed by a relation between ports (an object property), and by convention: **from exit port on a net element to exit port on the connected net element**. Again, navigability is oriented (not symmetric), but is **transitive**: standard reasoners can now perform path finding.
+* here, navigability is again expressed by a relation between ports (an object property), and by convention: **from exit port on a net element to exit port on the connected net element**. Again, navigability is oriented (not symmetric), but is **transitive**: standard reasoners (Pellet, HermiT...) can now perform path finding; custom algorithms are more easily written.
 
 See [[Connexity and Navigability]] for full explanations.
 
