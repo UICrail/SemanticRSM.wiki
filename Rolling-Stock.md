@@ -1,1 +1,1 @@
-Under preparation, esp. for FP5 TRANS4M-R
+Under preparation, esp. in consideration of FP5 TRANS4M-R project requirements.
