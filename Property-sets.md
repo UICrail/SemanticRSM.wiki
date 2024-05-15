@@ -136,7 +136,7 @@ In RDF and more generally in logic, it is equally valid to define a class by its
 
 Properties that define the intension can also be called essential properties, while all others are accidental. For instance, color is an accidental property of locomotives. See also [this dedicated page](https://plato.stanford.edu/entries/essential-accidental/) for philosophical enlightenment.
 
-# Property sets as classes described by their inten___s___ion _(not a typo)_
+# Property sets as classes described by their inten***s***ion _(not a typo)_
 
 The "list of all track properties that are relevant to rolling stock compatibility" is not a higher-level concept, nor is it a "unit of thought": it is a patiently compiled, evolving list of heterogeneous properties related to gauge, clearance, power supply, axle loads, etc. that will be used to check vehicle / track compatibility. The things that these properties have in common are, they all apply to TRACK and are documented in RINF.
 
