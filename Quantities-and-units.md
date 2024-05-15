@@ -3,7 +3,9 @@ About the **need** to explicitly deal with units in data exchange, see "Unclear 
 
 Quantities and units used to be part of RSM Base package:
 * quantity classes (length, mass...)
-* a single unit class (SimpleRSM, the Python version of RSM, defined instances for common units)
+* a single unit class
+
+SimpleRSM, the unofficial Python version of RSM, defined _instances_ for common units.
 
 Surprizingly, there is no "universal standard" vocabulary for quantities and units. There are a few initiatives <to be added>.
 
