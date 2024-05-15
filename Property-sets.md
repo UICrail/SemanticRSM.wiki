@@ -11,6 +11,8 @@ Property Set should not be confused with a set of _values_ (of the one or more p
 
 At class level, "locomotives have a length" only means "class LOCOMOTIVE is in the domain of property LENGTH" and does not say a thing about values. Then, we can look up LENGTH and read that the range of LENGTH, i.e. the set of admissible values, is a non-negative real number.
 
+We may even hope that it will be possible to look up the unit in which the length is expressed, otherwise LENGTH is meaningless to an engineer. Depending on circumstances, we may even wish to get a confidence interval, because the common assumption that "all displayed digits must be significant" is an illusion fueled by decades of pocket calculators and double precision computation.
+
 # For legibility and understandability...
 In the text, we use all-caps for class names: LOCOMOTIVE is the class of all locomotives. Locomotive, or "a locomotive", or "a particular locomotive", in lower case, all mean the same, namely an individual (RDF term) or element (set theoretical term) or instance (OOP term) of class LOCOMOTIVE. In figures, we follow the usual conventions: Initial capital for classes, camel case for attributes or properties.
 
