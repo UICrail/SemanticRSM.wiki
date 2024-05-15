@@ -9,9 +9,10 @@ The UML package "Positioning" was, from the beginning, aligned on OGC works. Giv
 Overall guidelines for handling spatial data can be found in [Spatial Data on the Web](https://www.w3.org/TR/sdw-bp/), a W3C publication.
 
 # Necessary adaptations?
-In the railway context, we particularly need
+In the railway context, we particularly need:
 * slopes (hence: altitudes)
 * linear positioning
+
 GeoSPARQL might ultimately support 6 coordinates (X,Y,Z,M,T,L), as per [issues published in version 2 milestones repository](https://github.com/opengeospatial/ogc-geosparql/milestone/3). Z stands for altitude, M for [linear] measure, and L for detail level which might be welcome in our case (facilitating the representation of networks at different levels of detail).
 
 These general orientations should make us feel comfortable in embracing GeoSPARQL as the standard for spatial data representation in the context of the CDM. However, "quick fixes" or provisional choices from our side might be needed for:
