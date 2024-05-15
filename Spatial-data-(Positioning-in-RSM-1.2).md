@@ -8,6 +8,9 @@ The UML package "Positioning" was, from the beginning, aligned on OGC works. Giv
 
 Overall guidelines for handling spatial data can be found in [Spatial Data on the Web](https://www.w3.org/TR/sdw-bp/), a W3C publication.
 
+# GeoSPARQL status
+Current version is 1.1. W3C offers a RDF data validator (SHACL file) matching that version.
+
 # Necessary adaptations?
 In the railway context, we particularly need:
 * slopes (hence: altitudes)
