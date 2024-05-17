@@ -14,13 +14,13 @@ A transversal feature is "property set". Such property sets are sometimes used (
 
 ## Available
 * [[Ports]]: DRAFT. About elements having ports and connections between ports. A lightweight ontology for multiple usages, incl. semantic linking with IFC Ports and their more elaborate, reified connections.
-* [[Topology]]: Now in version 0.1. Describes the railway network from the sole point of view of "guiding railway vehicles".
+* [[Topology]]: Now in version 0.5. Describes the railway network from the sole point of view of "guiding railway vehicles".
 * [[Location]]: SUPERSEDED; new version under preparation. allows to place objects on the topology.
 
 ## Not yet there
 * [[RinfBase]] - all the linkage to external vocabularies (currently, only geosparql)
 * [[Network]]: describes the network, referring to its backbone (topology) and entities (material or not: track, signals...) attached to it.
-* [[Linear referencing]]: equivalent to the former RSM "Positioning" package but limited to linear referencing, as geo referencing is done via geosparql and its extensions.
+* [[Linear referencing]]: equivalent to the former RSM "Positioning" package but limited to linear referencing, as geo referencing is done via geosparql and its extensions. This might change in the distant future, as GeoSPARQL seems to be heading towards a (X,Y,Z,M) coordinate representation, and beyond.
 
 ## Linked vocabularies
 * quantities and units: to be decided. See [[Quantities and units]].
