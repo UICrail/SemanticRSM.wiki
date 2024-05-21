@@ -19,5 +19,5 @@ A sub-property of geosparql:hasGeometry which is:
 By definition, default geometry is:
 > The default Geometry to be used in spatial calculations. It is usually the most detailed Geometry.
 
-The nominal geometry to evaluate linear coordinates _may_ well be something else that "the most detailed" one. We therefore introduce nominalGeometry as another subproperty of hasGeometry that is not disjoint with hasDefaultGeometry.
+The nominal geometry to evaluate linear coordinates _may_ well be something else that "the most detailed" one. More fundamentally, the geometry may be observed (using a survey) or stated (in a CAD tool), which we do not know a priori. We therefore introduce nominalGeometry as another subproperty of hasGeometry that is not disjoint with hasDefaultGeometry.
 
