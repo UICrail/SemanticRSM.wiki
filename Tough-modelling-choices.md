@@ -9,7 +9,7 @@ Bottom line, you are faced with 2^4 = 16 combinations of properties.
 
 Traditionally, some combinations are associated with a name, for instance:
 * no payload + powered = locomotive (EN, FR) or Lokomotive (DE);
-* passengers + powered = railcar (EN), autorail (FR) and sometimes Schienenbus (DE) if it runs on two axles, all terms using a vehicle name borrowed from road transport and implying a single carbody, then assigned to rails;
+* passengers + powered = railcar (EN), autorail (FR) and sometimes Schienenbus (DE) if it runs on two axles, all compound terms using a name borrowed from a road vehicle and implying a single carbody, assigned to circulation on rails;
 * passengers + no power = coach, or passenger carriage, or sometimes trailer (EN), voiture or sometimes remorque (FR), Personenwagen (DE);
 * freight + no power = wagon (EN, FR), but Güterwagen (DE) and carro merci (IT), the latter two actually being compound names (vehicle + type of load).
 
