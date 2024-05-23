@@ -1,6 +1,7 @@
 # Reference
-* ontology file: [OpenGeospatial GitHub](https://opengeospatial.github.io/ogc-geosparql/geosparql11/index.html)
-* explanations: [Spatial Data on the Web Best Practices](https://w3c.github.io/sdw/bp/)
+* GeoSPARQL 1.1 OGC standard publication: [OGC publication](https://docs.ogc.org/is/22-047r1/22-047r1.html)
+* Ontology documentation: [OpenGeospatial GitHub pyLODE page](https://opengeospatial.github.io/ogc-geosparql/geosparql11/index.html)
+* Various explanations and comments: [Spatial Data on the Web Best Practices](https://w3c.github.io/sdw/bp/)
 
 # Usage
 GeoSPARQL is used by:
