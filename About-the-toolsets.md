@@ -1,6 +1,6 @@
 # Protégé
 ## Version
-Version 5.5 was used.
+Protégé Desktop, version 5.5 was used.
 ## Reasoner
 Only Pellet seems to work satisfactorily.
 
