@@ -5,7 +5,8 @@
 
 # Usage
 GeoSPARQL is used by:
-* Topology
+* RSM Topology
+* RSM Location
 
 # Comments
 ## geo:Feature
