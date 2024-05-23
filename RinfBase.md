@@ -1,1 +1,0 @@
-This package is not currently outlined in the ERA Vocabulary. It would contain the lonesome class era:Feature, and a few other things related to the specialization of overarching concepts (from SOSA/SSN and other vocabularies).
