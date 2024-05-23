@@ -12,5 +12,6 @@ Surprizingly, there is no "universal standard" vocabulary for quantities and uni
 Hints:
 * on the geosparql github, QUDT seems to gather some support
 * ERA (European Railway Agency) leans towards the adoption of QUDT
+* When using Data[type] properties in the sense of OWL, we recommend encoding the value as a string including the numeric part and the reference to the unit, using UCUM.
 * check IFC, esp. property set representation
 
