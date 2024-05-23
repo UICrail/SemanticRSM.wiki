@@ -1,1 +1,12 @@
-under construction
+# Purpose of adapters
+
+Using "external" ontologies requires adapters, most of the time. Adapters are small vocabularies, usually consisting of a few classes and properties that allow to relate the classes and properties in the CDM with the external elements, with following added value:
+* narrowing the meaning of the external elements (by means of subclass or subproperty relationships);
+* limiting the dependencies: for instance, if SOSA/SSN is used by N different CDM vocabularies, there should be a single adapter shared by all vocabularies so external changes would require the revision of this single adapter.
+
+# Current list of adapters
+
+| External vocabulary | Concerned CDM vocabularies | Link |
+| SOSA/SSN | RSM Topology |  |
+| GeoSPARQL | RSM Topology, RSM Location | |
+
