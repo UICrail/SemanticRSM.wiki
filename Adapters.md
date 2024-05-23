@@ -9,5 +9,5 @@ Using "external" ontologies requires adapters, most of the time. Adapters are sm
 | External vocabulary | Concerned CDM vocabularies | Link |
 | ------------------- | -------------------------- | ---- |
 | SOSA/SSN            | RSM Topology               |      |
-| GeoSPARQL           | RSM Topology, RSM Location |      |
+| GeoSPARQL           | RSM Topology, RSM Location | [[GeoSPARQL and GeoSPARQL adapter]] |
 
