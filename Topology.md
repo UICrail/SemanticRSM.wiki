@@ -28,6 +28,8 @@ Use cases other than navigabilities may make such inner structure desirable, in 
 
 This diagram approximates the ontology by using UML. No usage was made of more "standard" representations of RDF in UML, such as the OntoUML or ODM profiles. PLease note that generalization links between associations (in UML parlance), reflecting super- and subproperties (in OWL parlance) are valid UML and is supported by Visual Paradigm.
 
+Class rsm:Feature is an adapter class, subclass of geo:Feature, and gives access to geometric representations if so desired. See [[GeoSPARQL-and-GeoSPARQL-adapter]].
+
 ![Topology diagram, 0.4](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png)
 
 # Element parts
