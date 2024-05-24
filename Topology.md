@@ -32,7 +32,7 @@ This diagram approximates the ontology by using UML. No usage was made of more "
 
 # Element parts
 ## Purpose
-The composition mechanism in RSM 1.x allows to assemble net elements into higher-level net elements, such as station tracks (all linear elements) into a single (nonlinear) net element abstracting the station.
+The composition mechanism in RSM 1.x allows to assemble net elements into higher-level net elements, such as station tracks (all linear elements) into a single (nonlinear) net element abstracting the station. In this diagram, type "float" stands for xsd:double.
 
 Using element parts allows to compose net elements in a way that may better match railway practice:
 
