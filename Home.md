@@ -29,7 +29,6 @@ A transversal feature is "property set". Such property sets are sometimes used (
 * quantities and units: to be decided. See [[Quantities and units]].
 
 ## To be developed
-* extend geosparql classes for taking into account vertical coordinates etc.
 * time dependency, validity dates
 * time axis package (W3C recommendations are evolving... RSM 1.x is based on 2020 update). See [W3C page](https://www.w3.org/TR/owl-time/)
 
