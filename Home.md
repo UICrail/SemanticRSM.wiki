@@ -21,7 +21,6 @@ A transversal feature is "property set". Such property sets are sometimes used (
     * [[SOSA-SSN-(observation,-sampling,-actuation)]]
 
 ## Not yet there
-* [[RinfBase]] - all the linkage to external vocabularies (currently, only geosparql)
 * [[Network]]: describes the network, referring to its backbone (topology) and entities (material or not: track, signals...) attached to it.
 * [[Linear referencing]]: equivalent to the former RSM "Positioning" package but limited to linear referencing, as geo referencing is done via geosparql and its extensions. This might change in the distant future, as GeoSPARQL seems to be heading towards a (X,Y,Z,M) coordinate representation, and beyond.
 
