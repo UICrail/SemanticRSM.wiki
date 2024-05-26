@@ -1,1 +1,30 @@
-Under preparation, esp. in consideration of FP5 TRANS4M-R project requirements.
+# Rationale
+
+Rolling stock typology is derived from the concepts encountered in various TSIs. The definitions are explicitly quoted in the annotations.
+
+Rolling stock components (wheelsets etc.) will be part of another ontology: under preparation, esp. in consideration of FP5 TRANS4M-R project requirements.
+
+Rolling stock performance characteristics (traction, braking, resistance to forward movement...) will be added when the needs are further identified.
+
+# Provided ontologies
+
+## Rolling stock typology
+
+By "typology", we refer to "types" in their traditional British meaning: locomotives, wagons, etc. are types (not to be confused with types as in "register of vehicle types", that refer to manufacturing types or series).
+
+The design of the typology rests on the fact that rolling stock types are identified according to several mutually independent **features**:
+* motored or not (2 choices, leaving power source aside)
+* nature of payload (3 choices: passengers, freight or parcels, or nothing)
+* vehicles vs. vehicle formations (2 choices)
+* driving desk or not (2 choices)
+* etc.
+
+which leaves room for approx. 24 combinations, some having a name reflecting a concept, some not. Then, there are the odd ones (On Track Machines)... Any attempt to set up a "classical" tree-like structure rests on the decision to order the features, e.g. first branching differentiating the vehicles from formations, second differentiating the motorization, third branching according to the payload.
+
+The proposed ontology (v. 0.1) tries to reflect this way of thinking by separating rolling stock (vehicles and formations) from their features. The proposal comes close to a bipartite graph, with the nodes on the left addressing composition and those on the right illustrating features. In the middle, you see the resulting classes embodying widespread concepts such as "locomotive".
+
+![Diagram: rolling stock typology, v. 0.1](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling_stock_typology_0.1.png)
+
+Notes:
+1. the diagram is "straight from Protégé desktop", using the OntoGraf plugin.
+2. the arrows representing generalizations are reversed, compared to UML conventions.
