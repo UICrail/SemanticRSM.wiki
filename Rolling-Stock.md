@@ -21,10 +21,16 @@ The design of the typology rests on the fact that rolling stock types are identi
 
 which leaves room for approx. 24 combinations, some having a name reflecting a concept, some not. Then, there are the odd ones (On Track Machines)... Any attempt to set up a "classical" tree-like structure rests on the decision to order the features, e.g. first branching differentiating the vehicles from formations, second differentiating the motorization, third branching according to the payload.
 
-The proposed ontology (v. 0.1) tries to reflect this way of thinking by separating rolling stock (vehicles and formations) from their features. The proposal comes close to a bipartite graph, with the nodes on the left addressing composition and those on the right illustrating features. In the middle, you see the resulting classes embodying widespread concepts such as "locomotive".
+The proposed ontology (v. 0.1) tries to reflect this way of thinking by separating rolling stock (vehicles and formations) from their features. The proposal is a multipartite graph, with the nodes on the left addressing composition and those on the right illustrating features. In the middle, you see the resulting classes embodying widespread concepts such as "locomotive", "trainset", etc.
+
+The list of concrete types (the classes in the middle) was deliberately kept flat, for the sake of simplicity, and also to avoid semantic errors. For instance, it would be tempting to state that _a slave locomotive is a kind of locomotive_, as the grammar suggests. In reality, a slave locomotive is a locomotive without driving desk, so the Liskov substitution principle may fail: one cannot use a slave locomotive in lieu of a (conventional) locomotive.
 
 ![Diagram: rolling stock typology, v. 0.1](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling_stock_typology_0.1.png)
 
 Notes:
 1. the diagram is "straight from Protégé desktop", using the OntoGraf plugin.
 2. the arrows representing generalizations are reversed, compared to UML conventions.
+
+Criticism:
+1. the identification of types is not quite complete; EMU/DMU distinction for instance would require 
+2. heavy use is made of conjunctions (wrongly perceived as "multiple inheritance"): a locomotive is a vehicle AND a motored device AND a device with a driving desk. However that has not been applied consistently, as "device with driving desk" (the feature that would allow to distinguish locomotives from slave locomotives) is not included, expecting to have driving desks listed in vehicle components (another vocabulary to be developed). Similarly, trainsets have their property "fixed consist" set to True, rather than being a specialization of some explicit "fixed consist" class. A matter of taste... unless there would be a better rationale.
