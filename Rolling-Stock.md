@@ -10,6 +10,8 @@ Rolling stock performance characteristics (traction, braking, resistance to forw
 
 ## Rolling stock typology
 
+Link: [https://cdm.ovh/rsm/rolling_stock/typology/](https://cdm.ovh/rsm/rolling_stock/typology/)
+
 By "typology", we refer to "types" in their traditional British meaning: locomotives, wagons, etc. are types (not to be confused with types as in "register of vehicle types", that refer to manufacturing types or series).
 
 The design of the typology rests on the fact that rolling stock types are identified according to several mutually independent **features**:
