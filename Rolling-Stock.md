@@ -36,4 +36,4 @@ Notes:
 Substantial remarks:
 1. the identification of types is not quite complete; EMU/DMU distinction for instance would require the formal description of energy sources (TBD).
 2. heavy use is made of conjunctions (wrongly perceived as "multiple inheritance"): a wagon for instance is a vehicle AND is a thing designed for carrying freight. In other cases though, a restriction of a property value identifies the class (e.g. a trainset is a formation and has a fixed consist). Characterizing a concept by subclassing or by restricting a property value (with or without subclassing) is a matter of taste that is not easy to rationalize.
-3. code implementations may interpret the conjunctions as classes (vehicle, formation) implementing interfaces (in the sense of Java or C#).
+3. code implementations may interpret the conjunctions as classes (vehicle, formation) implementing interfaces (features are in fact property sets, and may translate to interfaces in the sense of Delphi, Java, or C# programming).
