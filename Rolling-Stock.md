@@ -14,18 +14,19 @@ By "typology", we refer to "types" in their traditional British meaning: locomot
 
 The design of the typology rests on the fact that rolling stock types are identified according to several mutually independent **features**:
 * motored or not (2 choices, leaving power source aside)
-* nature of payload (3 choices: passengers, freight or parcels, or nothing)
+* nature of payload (2 types: passengers and freight, so 4 possible combinations)
 * vehicles vs. vehicle formations (2 choices)
-* driving desk or not (2 choices)
 * etc.
 
-which leaves room for approx. 24 combinations, some having a name reflecting a concept, some not. Then, there are the odd ones (On Track Machines)... Any attempt to set up a "classical" tree-like structure rests on the decision to order the features, e.g. first branching differentiating the vehicles from formations, second differentiating the motorization, third branching according to the payload.
+which leaves room for 16 combinations, some having a name reflecting a concept, some not. Then, there are the odd ones (On Track Machines)... Any attempt to set up a "classical" tree-like structure (a taxonomy) rests on the choices for ordering the features, e.g. first branching differentiating the vehicles from formations, second differentiating the motorization, third branching according to the payload.
 
-The proposed ontology (v. 0.1) tries to reflect this way of thinking by separating rolling stock (vehicles and formations) from their features. The proposal is a multipartite graph, with the nodes on the left addressing composition and those on the right illustrating features. In the middle, you see the resulting classes embodying widespread concepts such as "locomotive", "trainset", etc.
+The proposed ontology (now v. 0.6) tries to reflect this way of thinking by separating rolling stock (vehicles and formations) from their features. The proposal is essentially a multipartite graph, with the nodes on the left addressing composition and those on the right illustrating features. In the middle, you see the resulting classes embodying widespread concepts such as "locomotive", "trainset", etc.
 
-The list of concrete types (the classes in the middle) was deliberately kept flat, for the sake of simplicity, and also to avoid semantic errors. For instance, it would be tempting to state that _a slave locomotive is a kind of locomotive_, as the grammar suggests. In reality, a slave locomotive is a locomotive without driving desk, so the Liskov substitution principle may fail: one cannot use a slave locomotive in lieu of a (conventional) locomotive.
+The diagram below, while outdated (version 0.1), tells the general idea:
 
 ![Diagram: rolling stock typology, v. 0.1](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling_stock_typology_0.1.png)
+
+The list of concrete types (the classes in the middle) was deliberately kept flat, for the sake of simplicity, and also to avoid semantic errors. For instance, it would be tempting to state that _a slave locomotive is a kind of locomotive_, as the wording suggests. In reality, a slave locomotive is a locomotive without driving desk, so the "Liskov substitution principle" may fail: one cannot use a slave locomotive in lieu of a (conventional) locomotive, but only in addition.
 
 Notes:
 1. the diagram is "straight from Protégé desktop", using the OntoGraf plugin.
