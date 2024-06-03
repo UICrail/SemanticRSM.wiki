@@ -25,11 +25,7 @@ UML models use "abstract" classes to set up a taxonomy of concepts, contributing
 ## Packaging (UML) / Linked vocabularies (RDF)
 Packaging is a commodity in UML, but not part of RDF primitives. The equivalent to packaging in RDF would be the use several, linked vocabularies. The purpose would be the same as in UML modelling: high coherence (a vocabulary should have a narrow purpose); low dependency on other vocabularies. As is the case with taxonomies, the aim is to ease the understanding and usage of the vocabularies, and to facilitate their maintenance (versioning, expansion...).
 
-In the present case, which is the experimental development of the model, we prefer to keep all classes in a single vocabulary, and postpone any packaging decision (vocabulary split). The envisaged split should however be documented in some way, and reflected in the UML representation in order to prepare decision-making.
-
-As we cannot generally assume that subclasses will be contained in the same package as their superclass (from UML modelling experience), we will abstain from having packages as superclasses (in RDF). Instead, we may use an annotation property.
-
-Annotation properties are disregarded by reasoners, so packaging will not be "inherited" by subclasses.
+Therefore the domain-relevant concepts will be split into several vocabularies for easy management and versioning. These bit and pieces will then be imported in "summary" vocabularies for ease of use. Same tactics as packages and super-parckages in UML.
 
 ## Property sets
 Properties are often expressed together, e.g. "longitude and latitude (and possibly altitude)", or "length, width, height", or "empty mass and laden mass". Sometimes they would only become usable as a collection, such as "personal details" that include first and last name, date of birth, nationality, ...: using just first and last name does not allow reliable identification of a person.
