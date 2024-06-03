@@ -24,5 +24,6 @@ By definition, default geometry is:
 The nominal geometry to evaluate linear coordinates _may_ well be something else that "the most detailed" one. More fundamentally, the geometry may be observed (using a survey) or stated (in a CAD tool), which we do not know a priori. We therefore introduce nominalGeometry as another subproperty of hasGeometry that is not disjoint with hasDefaultGeometry.
 
 # Adapter
-![GeoSPARQL - RSM Topology adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/GeoSPARQL%20topology%20adapter.png)
+
+![Diagram: SOSA/SSN adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/SOSA_SSN%20topology%20adapter.png)
 
