@@ -11,4 +11,4 @@ For general information about adapters, see [[Adapters]].
 ## RSM Topology adapter
 The diagram below shows how classes rsm:Feature and rsm:Geometry (both derived from the homonymous GeoSPARQL classes) are linked with the SOSA/SSN ontology. This coupling allows to express that geometries do not come out of nowhere, but result from an observation of existing infrastructure (or, possibly, the design of a new one).
 
-![Diagram: SOSA/SSN adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/SOSA_SSN%20topology%20adapter.png)
+![Diagram: SOSA/SSN topology adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/SOSA_SSN%20topology%20adapter.png)
