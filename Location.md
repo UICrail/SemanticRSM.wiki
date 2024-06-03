@@ -13,7 +13,6 @@ The proposed semantics are:
 
 The location introduces an indirection, yet another piece of anecdotal evidence supporting the Fundamental Theorem of Software Engineering (see [wikipedia](https://en.wikipedia.org/wiki/Fundamental_theorem_of_software_engineering)).
 
-# Diagram (25/4/2024 revision; as shown 23/4)
-![Location package overview](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Location.png)
+# Diagram (3/6/2024 revision; as shown 23/4)
+![Diagram: RSM Location](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Location.png)
 
-# To do
