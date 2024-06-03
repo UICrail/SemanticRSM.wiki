@@ -62,4 +62,8 @@ Substantial remarks:
 
 The diagram below reflects (hopefully) the current version:
 
-![Diagram: rolling stock typology, v. 0.6](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling%20Stock%20Typology.png)
+![Diagram: rolling stock typology, v. 0.2](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling%20Stock%20Typology.png)
+
+## Rolling Stock Levels
+
+![Diagram: rolling stock levels, v. 0.2](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling%20stock%20level.png)
