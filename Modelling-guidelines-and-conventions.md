@@ -34,6 +34,8 @@ Annotation properties are disregarded by reasoners, so packaging will not be "in
 ## Property sets
 Properties are often expressed together, e.g. "longitude and latitude (and possibly altitude)", or "length, width, height", or "empty mass and laden mass". Sometimes they would only become usable as a collection, such as "personal details" that include first and last name, date of birth, nationality, ...: using just first and last name does not allow reliable identification of a person.
 
+Property sets often evoke an unnamed feature; for instance, "mass" and "volume" belong together as they feature a "physical body". Or "owner" and "value" may feature an "asset", in the economic sense.
+
 Grouping properties into property sets is therefore an option. In UML models, property sets are commonly encoded as attributes in a class. The IFC (industry Foundation Classes) publish classes and property sets separately.
 
 In the context of RDF, properties are first class objects that should be defined _once_ and then used by many different classes, which is a plus. Grouping properties into property sets is less intuitive, but just as simple.
