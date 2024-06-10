@@ -25,5 +25,6 @@ The nominal geometry to evaluate linear coordinates _may_ well be something else
 
 # Adapter
 
-![Diagram: SOSA/SSN adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/SOSA_SSN%20topology%20adapter.png)
+![GeoSPARQL - RSM Topology adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/GeoSPARQL%20topology%20adapter.png)
+
 
