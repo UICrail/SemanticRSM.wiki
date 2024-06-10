@@ -32,7 +32,7 @@ Class rsm:Feature is an adapter class, subclass of geo:Feature, and gives access
 
 The irreflexive characteristic of some properties is documented here for reference, but not in the ontology as it may lead to difficulties with reasoners not supporting OWL2 Full.
 
-![Topology diagram, 0.4](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png)
+![Topology diagram, 0.7](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png)
 
 # Element parts
 ## Purpose
