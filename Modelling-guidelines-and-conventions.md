@@ -55,4 +55,4 @@ Following RDF practice, but opposite current UML models of RSM, property names a
 The same holds true for attributes (UML) expressed as data properties (RDF).
 
 # Representation of floating point values in RDF
-We follow the recommendations provided in (this open access paper by Jan Martin Keil and Merle Gänßinger, published in 2022)[https://link.springer.com/chapter/10.1007/978-3-031-06981-9_10].
+We follow the recommendations provided in [this open access paper by Jan Martin Keil and Merle Gänßinger, published in 2022](https://link.springer.com/chapter/10.1007/978-3-031-06981-9_10).
