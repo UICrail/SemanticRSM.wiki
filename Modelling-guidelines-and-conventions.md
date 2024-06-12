@@ -53,3 +53,6 @@ For the sake of readability, property names should end with the range name whene
 Following RDF practice, but opposite current UML models of RSM, property names always use the singular even if the range multiplicity may exceeds 1.
 
 The same holds true for attributes (UML) expressed as data properties (RDF).
+
+# Representation of floating point values in RDF
+We follow the recommendations provided in (this open access paper by Jan Martin Keil and Merle Gänßinger, published in 2022)[https://link.springer.com/chapter/10.1007/978-3-031-06981-9_10].
