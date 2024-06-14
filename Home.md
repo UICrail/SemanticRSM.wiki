@@ -26,6 +26,8 @@ A transversal feature is "property set". Such property sets are sometimes used (
 
 ## Linked vocabularies
 * quantities and units: to be decided. See [[Quantities and units]].
+* SOSA/SSN (see: adapters, above)
+* GeoSPARQL (see: adapters, above)
 
 ## To be developed
 * time dependency, validity dates
