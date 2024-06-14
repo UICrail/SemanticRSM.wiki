@@ -12,4 +12,4 @@ However, no (upper or general) ontology seems to deal with such basic pattern, m
 
 An attempt to provide a thorough "ports" ontology was [published in 2004 by Paredis and Liang.](https://www.researchgate.net/publication/250022694_A_Port_Ontology_for_Conceptual_Design_of_Systems#fullTextFileContent).
 
-The proposed ontology is based on the above.
+The proposed ontology is based on the above. Whether it is really useful is a matter for discussion.
