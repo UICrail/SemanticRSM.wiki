@@ -30,7 +30,7 @@ This diagram approximates the ontology by using UML. No usage was made of more "
 
 Class rsm:Feature is an adapter class, subclass of geo:Feature, and gives access to geometric representations if so desired. See [[GeoSPARQL-and-GeoSPARQL-adapter]].
 
-The irreflexive characteristic of some properties is documented here for reference, but not in the ontology as it may lead to difficulties with reasoners not supporting OWL2 Full.
+Property connectedWith is irreflexive, i.e. a Port MUST NOT be connected to itself. The irreflexive characteristic of this property is documented in the diagram for reference, but not in the ontology as it may lead to difficulties with most reasoners that do not support OWL2 Full.
 
 ![Topology diagram, 0.7](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png)
 
