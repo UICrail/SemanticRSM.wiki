@@ -14,13 +14,13 @@ RSM extensions by INFRABEL were discussed. These extensions foot on RTM 1.0 RC3,
 
 In addition, INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information.
 
-In the present proposal, a more intuitive (?) and simpler mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports: their extremities. Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0).
+In the present proposal, a hopefully more intuitive and certainly simpler mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports: their extremities.
 
-In the present proposal, nonlinear elements have:
+Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). In the present proposal, nonlinear elements have:
 * an outer structure (a list of ports), but
-* **no** inner structure (no internal relations between the ports).
+* **no** inner structure (no internal relations between the ports): as previously, moving the network representation from MICRO to MESO or MACRO entails a data loss (all the internal details). But there is no information loss on navigabilities, and here is why, and how it works.
 
-The "inner structure" is however _revealed_ by navigability relations between the ports of the non-linear element and other, surrounding elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples (subject-predicate-object) and does not support matrices "out of the box".
+The "inner structure" is _revealed_ by navigability relations between the ports of the non-linear element and other, connected elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples (subject-predicate-object) and does not support matrices "out of the box".
 
 Use cases other than navigabilities may make such inner structure desirable, in which case it could be introduced as an extension of the present topology representation without disturbing the basic proposal below.
 
@@ -31,6 +31,8 @@ This diagram approximates the ontology by using UML. No usage was made of more "
 Class rsm:Feature is an adapter class, subclass of geo:Feature, and gives access to geometric representations if so desired. See [[GeoSPARQL-and-GeoSPARQL-adapter]].
 
 Property connectedWith is irreflexive, i.e. a Port MUST NOT be connected to itself. The irreflexive characteristic of this property is documented in the diagram for reference, but not in the ontology as it may lead to difficulties with most reasoners that do not support OWL2 Full.
+
+_Note: the diagram is slightly out of date, regarding the "length" attribute. See the ontology file for latest versions._
 
 ![Topology diagram, 0.7](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png)
 
