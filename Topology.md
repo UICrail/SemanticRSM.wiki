@@ -64,12 +64,13 @@ Track sections will be further designated "linear elements", as the topology mod
 
 # Edges
 
+## 
+
 Following the conceptual clarification where linear elements have two extremities, the links between track sections are actually established between their extremities. This what the RTM/RSM PositionedRelation class responsibility.
 
 In the context of SemanticRSM, we chose to represent this link by an owl:ObjectProperty labelled "connectedWith". It is a symmetric property, again matching original RTM/RSM semantics.
 
-
-
+One would expect the original association class in RSM, PositionedRelation to be matched by a reified property in SemanticRSM, i.e. an OWL class bearing the same name. That reified property could then bear the same attributes as the original (navigability, orientation). This was not our choice, essentially because our goal was direct reasoning on navigabilities, hence path finding only based on topology classes, properties, and standard reasoners.
 
 
 
