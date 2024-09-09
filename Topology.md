@@ -8,7 +8,7 @@ As a piece of rolling stock at rest is on a piece of track, topology considers t
 
 # Disambiguation
 Topology, as understood in the context of RSM and RINF micro level description, should not be confused with:
-* topology as defined in IFC (also resting on the notions of nodes, ports, and connections), however not used by the IFC Rail extensions in IFC 4.3;
+* topology as defined in IFC (resting on the notions of distribution elements, ports, and connections), however not used by the IFC Rail extensions in IFC 4.3; see [the IFC online documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcDistributionElement.htm);
 * topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see this [OGC publication](https://www.ogc.org/standard/geosparql/).
 
 # Origins and goals
