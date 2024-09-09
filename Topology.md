@@ -1,11 +1,12 @@
 # about this update
 The present page is ahead of the current version (0.7) of the SemanticRSM topology vocabulary. It was prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part, as a contribution to the RINF Topical Working Group on micro level organized by the European Agency for Railways.
 
-# Disambiguation
+# What is topology
 Topology is one aspect of the railway network, considering the function "supporting and guiding rolling stock". Similar to mathematical topology, it is about "what part of the network can be accessed by a piece of rolling stock, from any given starting point, irrespective of geometric details".
 
 As a piece of rolling stock at rest is on a piece of track, topology considers track sections as its fundamental element. Where track sections should start and end, and how they re related, is the "artful" part. Artful does not mean arbitrary, and the rationale is exposed below.
 
+# Disambiguation
 Topology, as understood in the context of RSM and RINF micro level description, should not be confused with:
 * topology as defined in IFC (itself resting on connections between node ports), however not used by the IFC Rail extensions in IFC 4.3;
 * topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see this [OGC publication](https://www.ogc.org/standard/geosparql/).
