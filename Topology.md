@@ -6,12 +6,21 @@ Topology is one aspect of the railway network, considering the function "support
 
 As a piece of rolling stock at rest is on a piece of track, topology considers track sections as its fundamental element. Where track sections should start and end, and how they re related, is the "artful" part. Artful does not mean arbitrary, and the rationale is exposed below.
 
-In the context of RSM and RINF micro level description, "topology" should not be confused with:
+Topology, as understood in the context of RSM and RINF micro level description, should not be confused with:
 * topology as defined in IFC (itself resting on connections between node ports), however not used by the IFC Rail extensions in IFC 4.3;
 * topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see this [OGC publication](https://www.ogc.org/standard/geosparql/).
 
-# General
-The topology package re-formulates the concepts already expressed in RTM 1.0, 1.1, and RSM 1.2 and its extensions.
+# Origins and goals
+
+RSM Topology is meant to remain as close as possible to the topology originally published in RailTopoModel 1.0 (UIC IRS30100, 2016), itself based on pioneering works by SNCF (ARIANE model). The introduction of semantic technologies can be seen as a smooth evolution from conceptual models encoded in UML. However, the adoption of RDF/OWL, replacing UML, invites to re-engineer the original models, rather than translating then one-to-one, thus taking advantage of the higher expressiveness of RDF/OWL as well as its support for reasoning.
+
+# Compatibility and differences
+
+The topology vocabulary revises the concepts already expressed in RTM 1.0, 1.1, and RSM 1.2 and its extensions.
+
+Primary goal is convergence of the RSM topology vocabulary (version 0.8 ff.) with the ERA Ontology 3.1.0, addressing in particular issues #39, ... of the latter.
+
+Secondary goal is the expression of formal relations between SemanticRSM and ERA Ontology (references, imports, owl:equivalentClass or owl:sameAs properties, etc.), not discussed here.
 
 RSM extensions by INFRABEL were discussed. These extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature is now re-introduced.
 
