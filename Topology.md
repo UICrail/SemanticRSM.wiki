@@ -20,11 +20,29 @@ Primary goal is convergence of the RSM topology vocabulary (version 0.8 ff.) wit
 
 Secondary goal is the expression of formal relations between SemanticRSM and ERA Ontology (references, imports, owl:equivalentClass or owl:sameAs properties, etc.), not discussed here.
 
-RSM extensions by INFRABEL were discussed. These extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature is now re-introduced.
+# Evolution factors and notable contributions
 
-In addition, INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information.
+RSM extensions and implementation by INFRABEL were discussed.
 
-In the present proposal, a hopefully more intuitive and certainly simpler mechanism is set up for that purpose, resting on the introduction of "ports". As expected, linear elements have two ports: their extremities.
+INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information. Since ERA Vocabulary establishes RINF on the sole MICRO level, the "Russian doll" setup of MICRO, MESO, MACRO levels is not illustrated in the proposed vocabulary, and kept in reserve for an extended version.
+
+INFRABEL extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature was re-introduced in SemanticRSM. This feature is not relevant to the ERA ontology and might not be useful to some other users: consequently, it was isolated from others features.
+
+# Topology: foundations
+## Micro level and linear elements
+The topological representation of railway networks conveys the idea of how vehicles _can_ run on the railway network. The MICRO level consists in looking at tracks and the way they are connected. This suggests to represent the network as a graph with edges connecting nodes. But what are edges and nodes? In graph theory, nodes and edges can be associated with about anything; for instance, nodes could be airports with edges being airline flights; nodes can have any spatial extension (despite being represented by points on schematic figures) and edges need not be material.
+
+# Nodes
+The fundamental choice of the "ARIANE / RailTopoModel / RailSystemModel / INFRABEL family of models" is to consider all "really existing" network elements as nodes. An isolated track section is a single node (as it is not connected to anything else). In a complex network, track sections are joined at switches or crossings, therefore switches and crossings define where track sections (nodes of the network) start and end, while the functionality of switches and crossings define how vehicles can move from one track section to the next.
+
+![Topology diagram, 0.8a](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/rsm_rinf_a.png)
+
+Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material (the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side)
+
+
+
+
+# Non-linear elements
 
 Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). In the present proposal, nonlinear elements have:
 * an outer structure (a list of ports), but
