@@ -1,12 +1,15 @@
 # about this update
+
 The present page is ahead of the current version (0.7) of the SemanticRSM topology vocabulary. It was prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part, as a contribution to the RINF Topical Working Group on micro level organized by the European Agency for Railways.
 
 # What is topology
+
 Topology is one aspect of the railway network, considering the function "supporting and guiding rolling stock". Similar to mathematical topology, it is about "what part of the network can be accessed by a piece of rolling stock, from any given starting point, irrespective of geometric details".
 
 As a piece of rolling stock at rest is on a piece of track, topology considers track sections as its fundamental element. Where track sections should start and end, and how they re related, is the "artful" part. Artful does not mean arbitrary, and the rationale is exposed below.
 
 # Disambiguation
+
 Topology, as understood in the context of RSM and RINF micro level description, should not be confused with:
 * topology as defined in IFC (resting on the notions of distribution elements, ports, and connections), however not used by the IFC Rail extensions in IFC 4.3; see [the IFC online documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcDistributionElement.htm);
 * topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see this [OGC publication](https://www.ogc.org/standard/geosparql/).
@@ -16,6 +19,7 @@ Topology, as understood in the context of RSM and RINF micro level description, 
 RSM Topology is meant to remain as close as possible to the topology originally published in RailTopoModel 1.0 (UIC IRS30100, 2016), itself based on pioneering works by SNCF (ARIANE model). The introduction of semantic technologies can be seen as a smooth evolution from conceptual models encoded in UML. However, the adoption of RDF/OWL, replacing UML, invites to re-engineer the original models, rather than translating then one-to-one, thus taking advantage of the higher expressiveness of RDF/OWL as well as its support for reasoning.
 
 # Goals
+
 Primary goal is convergence of the RSM topology vocabulary (version 0.8 ff.) with the ERA Ontology 3.1.0, addressing in particular issues #39, ... of the latter.
 
 Secondary goal is the expression of formal relations between SemanticRSM and ERA Ontology (references, imports, owl:equivalentClass or owl:sameAs properties, etc.), not discussed here.
@@ -29,15 +33,42 @@ INFRABEL set up an elegant and sophisticated way to represent "internal navigabi
 INFRABEL extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature was re-introduced in SemanticRSM. This feature is not relevant to the ERA ontology and might not be useful to some other users: consequently, it was isolated from others features.
 
 # Topology: foundations
+
 ## Micro level and linear elements
+
 The topological representation of railway networks conveys the idea of how vehicles _can_ run on the railway network. The MICRO level consists in looking at tracks and the way they are connected. This suggests to represent the network as a graph with edges connecting nodes. But what are edges and nodes? In graph theory, nodes and edges can be associated with about anything; for instance, nodes could be airports with edges being airline flights; nodes can have any spatial extension (despite being represented by points on schematic figures) and edges need not be material.
 
 # Nodes
+
 The fundamental choice of the "ARIANE / RailTopoModel / RailSystemModel / INFRABEL family of models" is to consider all "really existing" network elements as nodes. An isolated track section is a single node (as it is not connected to anything else). In a complex network, track sections are joined at switches or crossings, therefore switches and crossings define where track sections (nodes of the network) start and end, while the functionality of switches and crossings define how vehicles can move from one track section to the next.
 
 ![Topology diagram, 0.8a](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/rsm_rinf_a.png)
 
-Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material (the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side)
+Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material: the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side is expressed by an "edge" representing the _capability_ of a switch - or maybe a turntable.
+
+The constructive details of track-changing device do not matter. For instance, a switch permitting a speed of 30 km/h on the diverted branch may be replaced by another one, allowing 60 km/h: material construction will be affected, geometry too, but this does not change the topology.
+
+Therefore, the switch itself is not represented at topology level; only its "switching capability" is represented by graph edges.
+
+# More nodes
+
+Track sections are connected to other track sections at one of their extremities, and this is where a significant evolution took place w.r.t. RTM/RSM models.
+
+In RTM/RSM, track sections (linear elements at micro level) have two extremities that are not identified a priori, and the track sections are not oriented a priori. Imagine building a H0 scale model network: you would take track sections out of the box, and their extremities cannot be distinguished before the network gets assembled. RTM/RSM works exactly the same way: extremities of a track section (identified by "0" and "1") are designated as such by "positioned relations" pointing at ordered pairs of extremities (e.g. "extremity 0 of element X and extremity 1 of element Y), and further characterized by navigability ("a vehicle can, or cannot, travel from the first extremity in the pair to the second one").
+
+When moving to semantic technologies, it is tempting to express the concept of "extremity" separately from the concept of "track section", and express their relationship via semantic properties (a linear element has exactly two extremities; an extremity belongs to a linear element). Conceptually, we express the same realities as before in a more familiar way.
+
+Concerning the labels: we chose to use "port" instead of "extremity". While track edges and, generally, linear elements have two extremities, we also keep in mind nonlinear elements with more "ports"; calling them "extremities" would sound strange. On the other hand, the term "port" is familiar (see for instance IFC, referenced above).
+
+Track sections will be further designated "linear elements", as the topology model is abstract and does not care about linear elements being tracks or lines, etc. as long as two extremities can be identified.
+
+# Edges
+
+Following the conceptual clarification where linear elements have two extremities, the links between track sections are actually established between their extremities. This what the RTM/RSM PositionedRelation class responsibility.
+
+In the context of SemanticRSM, we chose to represent this link by an owl:ObjectProperty labelled "connectedWith". It is a symmetric property, again matching original RTM/RSM semantics.
+
+
 
 
 
