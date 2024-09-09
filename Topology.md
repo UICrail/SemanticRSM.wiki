@@ -1,3 +1,6 @@
+# about this update
+The present page is ahead of the current version (0.7) of the SemanticRSM topology vocabulary. It was prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part.
+
 # Disambiguation
 Topology is one aspect of the railway network, considering the function "supporting and guiding rolling stock". Similar to mathematical topology, it is about what part of the network can be accessed by a piece of rolling stock, from any given starting point, irrespective of geometric details.
 
