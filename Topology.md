@@ -77,8 +77,8 @@ One would expect the original association class in RSM, PositionedRelation to be
 # Non-linear elements
 
 Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). In the present proposal, nonlinear elements have:
-* an outer structure (a list of ports), but
-* **no** inner structure (no internal relations between the ports): as previously, moving the network representation from MICRO to MESO or MACRO entails a data loss (all the internal details). But there is no information loss on navigabilities, and here is why, and how it works.
+* an outer structure (a list of __at least three__ ports), but
+* __no__ inner structure (no internal relations between the ports): as previously, moving the network representation from MICRO to MESO or MACRO entails a data loss (all the internal details). But there is no information loss on navigabilities, and here is why, and how it works.
 
 The "inner structure" is _revealed_ by navigability relations between the ports of the non-linear element and other, connected elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples (subject-predicate-object) and does not support matrices "out of the box".
 
