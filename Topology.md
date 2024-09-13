@@ -114,7 +114,7 @@ As in RSM 1.2 and its evolution, connexity and navigability are distinct concept
 
 **Connexity**
 * in RSM 1.2, connexity was expressed by positioned relations between net elements;
-* here, connexity is expressed by relation between net element ports. The ports convey the information that was expressed, in RSM1.2, by extremities with values 0 and 1 in RSM.
+* here, connexity is expressed by relation between "adjacent" net element ports.
 
 **Navigability**
 * in RSM 1.2, navigability was expressed by an attribute of the positioned relation. It was oriented (not symmetric), but not transitive at MESO or MACRO levels;
