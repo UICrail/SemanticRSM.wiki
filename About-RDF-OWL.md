@@ -1,9 +1,9 @@
 # Precautions of use
 ## Understanding subproperties and their characteristics
-### Misunderstanding "inheritance"
+### Misunderstanding "inheritance", and its dire consequences
 A common misunderstanding, especially for users with an object-oriented-programming or UML background, is that "sub-" (as in subclass or subproperty) means inheritance, i.e. any individual in a subclass (or subproperty) shares the same "features" that are common to the individuals of its superclass or -property.
 
-This is not true in RDF/OWL, "not" in the sense of "not always".
+This is not true in RDF/OWL, "not" in the sense of "not always". In the following, we deal with property characteristics in the sense of OWL, and especially transitivity.
 
 ### subclasses and subpoperties in OWL
 
@@ -12,4 +12,17 @@ A case where "inheritance" is confirmed is "being in the domain of a property". 
 The same observation can be continued with properties. The extension of property p is the set of pairs (x, y) that satisfy p(x, y) or <<:x :p :y>>, these being two equivalent notations. Property p' is a subproperty of p if and only if every pair (x,y) that satisfies p'(x,y) also satisfies p(x,y).
 
 ### Property characteristics are not "inherited"
+
+This is what you may read in the RDF/OWL documentation, and here is the reason why.
+
+Assume a sequence of numbers 1, 2, 3, 4. Assume a property hasNext: hasNext(1,2), hasNext(2,3), hasNext(3,4). Property hasNext is not transitive, because although hasNext(1,2) and hasNext(2,3), it is not true that hasNext(1,3).
+
+For expressing the fact that 3 comes after 1, let us defined a property comesBefore. So comesBefore(1,3), etc. Whenever hasNext(x,y) holds, comesBefore(x,y) also holds. Consequently, hasNext is a subproperty of comesBefore.
+
+Property comesBefore is obvioulsy transitive. Subproperty hasNext is not. This is why "transitive" is called a "characteristic" of a property in OWL, not a "property of a property" (where one would expect some sort of "inheritance").
+
+### Background: OWA vs. CWA
+
+The above example is extremely simple as it uses a totally ordered sequence.
+
 
