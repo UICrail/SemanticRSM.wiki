@@ -27,5 +27,5 @@ The example above (a strictly ordered sequence of integers) is too simple, in th
 * Q(a,b) and Q(b,c), a consequence of the subproperty relationship between P and Q, and
 * Q(a,c), a consequence of Q being defined as transitive.
 
-
+Q is said to be the transitive closure of P, i.e. its extension is the extension of P, plus all new facts Q(x,y) that can be inferred from its transitive characteristic.
 
