@@ -1,4 +1,4 @@
-# Precautions of use
+# Precautions for use
 ## Understanding subproperties and their characteristics
 ### Misunderstanding "inheritance", and its dire consequences
 A common misunderstanding, especially for users with an object-oriented-programming or UML background, is that "sub-" (as in subclass or subproperty) means inheritance, i.e. any individual in a subclass (or subproperty) shares the same "features" that are common to the individuals of its superclass or -property.
