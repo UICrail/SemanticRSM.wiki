@@ -3,7 +3,7 @@
 ### Misunderstanding "inheritance", and its dire consequences
 A common misunderstanding, especially for users with an object-oriented-programming or UML background, is that "sub-" (as in subclass or subproperty) means inheritance, i.e. any individual in a subclass (or subproperty) shares the same "features" that are common to the individuals of its superclass or -property.
 
-This is not true in RDF/OWL, "not" in the sense of "not always". In the following, we deal with property characteristics in the sense of OWL, and especially transitivity.
+This is not true in RDF/OWL, "not" in the sense of "not always". In the following, we deal with property characteristics in the sense of OWL ("functional", "reverse functional", "reflexive", "irreflexive", "symmetric", "antisymmetric", "transitive"), and especially transitivity.
 
 ### Subclasses and subproperties in OWL evoke "inheritance", but this is misleading.
 
