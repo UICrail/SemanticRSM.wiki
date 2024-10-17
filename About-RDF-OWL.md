@@ -5,7 +5,9 @@ A common misunderstanding, especially for users with an object-oriented-programm
 
 This is not true in RDF/OWL, "not" in the sense of "not always". In the following, we deal with property characteristics in the sense of OWL, and especially transitivity.
 
-### subclasses and subpoperties in OWL
+### Subclasses and subproperties in OWL evoke "inheritance", but this is misleading.
+
+Fundamentally, if x is an individual of class B and B is a subclass of A, then x is an individual of class A. RDF classes are not types, but sets. In UML, the situation would be different, since an instance of B is not an instance of its superclass A. This relates to the fact that classes are types, in most object-oriented languages, with rare exceptions (Oberon, and maybe Rust, to name a more recent language, although its object orientation is less clear).
 
 A case where "inheritance" is confirmed is "being in the domain of a property". If class A is the domain of property p (with range C), and B is a subclass of A, then B is a subset of the domain of p. If some_b is an individual of B，we can state <<:some_b :p :some_c>> and this is consistent with our ontology: this statement may hold true because some_b is also an individual of A which includes B. This is consistent with our intuitive understanding of "inheritance".
 
