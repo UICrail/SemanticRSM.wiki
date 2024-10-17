@@ -1,4 +1,4 @@
-# Precautions for use
+# Precautions of use
 ## Understanding subproperties and their characteristics
 ### Misunderstanding "inheritance", and its dire consequences
 A common misunderstanding, especially for users with an object-oriented-programming or UML background, is that "sub-" (as in subclass or subproperty) means inheritance, i.e. any individual in a subclass (or subproperty) shares the same "features" that are common to the individuals of its superclass or -property.
@@ -21,8 +21,11 @@ For expressing the fact that 3 comes after 1, let us defined a property comesBef
 
 Property comesBefore is obvioulsy transitive. Subproperty hasNext is not. This is why "transitive" is called a "characteristic" of a property in OWL, not a "property of a property" (where one would expect some sort of "inheritance").
 
-### Background: OWA vs. CWA
+### No contradiction
 
-The above example is extremely simple as it uses a totally ordered sequence.
+The example above (a strictly ordered sequence of integers) is too simple, in the sense that if hasNext(a,b) and hasNext(b,c), hasNext(a,c) _never_ holds (assuming a, b, c to be distinct). A less simple, and more common, case would be a property P where there exists _at least one_ case where P(a,b) and P(b,c) and not P(a,c). P would be "not transitive". But property P can be generalized to a distinct property Q such that if P(a,b), then Q(a,b) (so P is indeed a subproperty of Q), while Q has additional property values such that if P(a,b) and P(b,c), then:
+* Q(a,b) and Q(b,c), a consequence of the subproperty relationship between P and Q, and
+* Q(a,c), a consequence of Q being defined as transitive.
+
 
 
