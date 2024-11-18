@@ -20,3 +20,6 @@ Track plans can be prepared using draw.io (a free application) and, with minimal
 ## railML 3
 Import from railML 3 is a no-brainer, given the similarity of the underlying model.
 The attention of interested parties is drawn upon the licensing conditions that may be associated with railML data and their transformation. See railML.org for more information.
+
+## CCS-TMS data model
+The CCS-TMS data model (by the System Pillar) is work in progress. The model rests on a JSON schema. Test data have been provided.
