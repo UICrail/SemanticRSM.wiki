@@ -23,3 +23,8 @@ The attention of interested parties is drawn upon the licensing conditions that 
 
 ## CCS-TMS data model
 The CCS-TMS data model (by the System Pillar) is work in progress. The model rests on a JSON schema. Test data have been provided.
+
+# Data import test application
+The test application is in the Flask folder. It can be executed on a local server.
+
+The application only provides user interfaces when import data are under explicit, suitable licensing conditions. To date (Nov. 2024), OpenStreetMap and of course your handmade sketches under draw.io may comply with this constraint.
