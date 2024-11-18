@@ -1,0 +1,10 @@
+# Import data from external sources
+## OpenStreetMap
+OpenStreetMap provides high quality geometric data concerning railway networks. Tracks seem well located: transversal positions are accurate to the meter. However, the location of switches (reference point = blade tips) is more uncertain.
+
+The OSM import code in the present repository allows to import OSM data into sRSM. At present, only track geometry is exploited, which yields:
+* linear elements
+* their connections
+* navigabilities and non-navigabilities in the case of switches (distinguishing toe and heel side thanks to geometry)
+* some navigabilities and non-navigabilities in the case of crossings.
+Crossings are assumed to have at least the capabilities of diamond crossings, i.e. can be traversed straight ahead. However, nothing will be stated about possible deviations (slip switch function), neither positively (navigable) nor negatively (non-navigable). Optionally, the user may force all crossings to be considered double-slip crossings.
