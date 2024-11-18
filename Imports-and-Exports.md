@@ -4,7 +4,15 @@ OpenStreetMap provides high quality geometric data concerning railway networks. 
 
 The OSM import code in the present repository allows to import OSM data into sRSM. At present, only track geometry is exploited, which yields:
 * linear elements
+* their geometry (linestring, length)
 * their connections
 * navigabilities and non-navigabilities in the case of switches (distinguishing toe and heel side thanks to geometry)
 * some navigabilities and non-navigabilities in the case of crossings.
 Crossings are assumed to have at least the capabilities of diamond crossings, i.e. can be traversed straight ahead. However, nothing will be stated about possible deviations (slip switch function), neither positively (navigable) nor negatively (non-navigable). Optionally, the user may force all crossings to be considered double-slip crossings.
+
+## draw.io
+Track plans can be prepared using draw.io (a free application) and, with minimal conventions, yield a track plan with
+* linear elements
+* their geometry (linestring, length)
+* their connections
+* navigabilities and non-navigabilities in the case of switches and crossings. Single- or double-slip crossings can be indicated with a conventional symbol.
