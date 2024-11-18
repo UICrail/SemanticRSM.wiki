@@ -16,3 +16,7 @@ Track plans can be prepared using draw.io (a free application) and, with minimal
 * their geometry (linestring, length)
 * their connections
 * navigabilities and non-navigabilities in the case of switches and crossings. Single- or double-slip crossings can be indicated with a conventional symbol.
+
+## railML 3
+Import from railML 3 is a no-brainer, given the similarity of the underlying model.
+The attention of interested parties is drawn upon the licensing conditions that may be associated with railML data and their transformation. See railML.org for more information.
