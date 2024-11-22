@@ -66,8 +66,6 @@ Track sections will be further designated "linear elements", as the topology mod
 
 # Edges
 
-## 
-
 Following the conceptual clarification where linear elements have two extremities, the links between track sections are actually established between their extremities. This what the RTM/RSM PositionedRelation class responsibility.
 
 In the context of SemanticRSM, we chose to represent this link by an owl:ObjectProperty labelled "connectedWith". It is a symmetric property, again matching original RTM/RSM semantics.
@@ -75,16 +73,28 @@ In the context of SemanticRSM, we chose to represent this link by an owl:ObjectP
 One would expect the original association class in RSM, PositionedRelation to be matched by a reified property in SemanticRSM, i.e. an OWL class bearing the same name. That reified property could then bear the same attributes as the original (navigability, orientation). This was not our choice, essentially because our goal was direct reasoning on navigabilities, hence path finding only based on topology classes, properties, and standard reasoners.
 
 
-
 # Non-linear elements
 
-Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0). In the present proposal, nonlinear elements have:
-* an outer structure (a list of __at least three__ ports), but
-* __no__ inner structure (no internal relations between the ports): as previously, moving the network representation from MICRO to MESO or MACRO entails a data loss (all the internal details). But there is no information loss on navigabilities, and here is why, and how it works.
+## Ports on non-linear elements
 
-The "inner structure" is _revealed_ by navigability relations between the ports of the non-linear element and other, connected elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples (subject-predicate-object) and does not support matrices "out of the box".
+Nonlinear elements in RSM used to have a single "port" (the position on the nonlinear element could only be 0).
+
+In the present proposal:
+* nonlinear elements do not exist at MICRO level. Legacy implementations should replace nonlinear elements by zero-length linear elements. This provision ensures that navigabilities, and inferences about navigabilities, will always remain correct. 
+* nonlinear elements have an outer structure (a list of __at least three__ ports), but
+* nonlinear elements _do not have any inner structure_ (no internal relations between the ports).
+
+As was previously the case, moving the network representation from MICRO to MESO or MACRO entails a data loss: all the internal details not needed at MESO level are discarded, which is the very purpose of having MESO. But there is no information loss on navigabilities, as explained below.
+
+## Navigabilities involving nonlinear elements
+
+The "inner structure" of nonlinear elements is _revealed_ by navigability relations between the ports of the non-linear element and other, connected elements. These navigabilities are of primary interest. Navigabilities can be computed directly from the "MICRO" level representation (individual track level). Since the MICRO level is of mandatory use for many applications, it is assumed to be permanently available, at least to the infrastructure manager. Consequently, there is no need to formally represent an intermediate computation stage such as "nonlinear element inner structure", in the form of a n X n matrix (assuming the nonlinear element has n ports). Encoding information in matrices should be avoided anyway, in the context of RDF, as RDF is based on the expression of binary relations in the form of triples (subject-predicate-object) and does not support matrices "out of the box".
 
 Use cases other than navigabilities may make such inner structure desirable, in which case it could be introduced as an extension of the present topology representation without disturbing the basic proposal below.
+
+## Splitting linear elements?
+
+<alternatives under development, see issue #...>
 
 # Diagram (revised 23/5/2024)
 
