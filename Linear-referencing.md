@@ -31,8 +31,6 @@ DATEX II is an XML Schema, first approved by the EC in 2014. An XML schema is no
 [DATEX II](https://datex2.eu/) is, quoting from that website:
 > [...] the reference data standard in Europe for road traffic and travel information. With Version 3, DATEX II is now at the heart of connectivity, supporting the digitalisation and exchange of road traffic and travel information.
 
-Unfortunately, that website does not (as of 24/11/2024) provide the expected documentation (error 404 on each and every link).
-
 
 
 
