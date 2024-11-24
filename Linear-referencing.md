@@ -21,7 +21,7 @@ Both capabilities are obviously required by many use cases.
 In RSM, class Linear Element is the natural candidate for supporting linear referencing. Linear elements can be associated with very different things, either material or immaterial (tunnels, catenaries, block sections, station platform edges...). This make "abstract" linear elements valuable.
 
 # Available ontologies
-No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies have terms referring to ISO 19148. These belong to the DATEX family, and are listed and briefly discussed below.
+No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These belong to the DATEX family, and are listed and briefly discussed below.
 
 ## About DATEX
 
