@@ -20,6 +20,8 @@ Both capabilities are obviously required by many use cases.
 ## Particular problem
 In RSM, class Linear Element is the natural candidate for supporting linear referencing. Linear elements can be associated with very different things, either material or immaterial (tunnels, catenaries, block sections, station platform edges...). This make "abstract" linear elements valuable.
 
+RTM 1.0 (2016) transposed linear referencing concepts into the Positioning package. Its latest revision (RSM 1.2) referred to ISO 19148:2021. The development of the "semantic" version of RSM now provides an opportunity to revise the transposition, with even tighter adherence to the 2021 revision of ISO 19148, using the expressiveness of RDF/OWL (replacing UML) to seek further conceptual clarification and, where possible, simplification.
+
 # Available ontologies
 No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These belong to the DATEX family, and are listed and briefly discussed below.
 
