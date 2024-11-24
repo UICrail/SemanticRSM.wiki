@@ -4,8 +4,7 @@ Linear referencing is understood in the sense of ISO 19148. Kilometric points ar
 
 # Definition
 **Linear referencing** is, according to ISO 19148:2021, section 3.10:
-<quote>[the] specification of a location relative to a linear element as a measurement along (and optionally offset from) that element.
-</quote>
+> [the] specification of a location relative to a linear element as a measurement along (and optionally offset from) that element.
 
 # Problem statement
 ## General problem
