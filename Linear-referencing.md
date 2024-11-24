@@ -5,19 +5,23 @@ Linear referencing is understood in the sense of ISO 19148. Kilometric points ar
 # Definition
 **Linear referencing** is, according to ISO 19148:2021, section 3.10:
 > [the] specification of a location relative to a linear element as a measurement along (and optionally offset from) that element.
+Note: the term "location" will be replaced by "position", in line with previous RTM/RSM terminology as well as ISO 19133 and section 2 of ISO 19148, Annex B. In RTM/RSM, "location" however means "location _of some net entity_ (such as a signal, a speed restriction zone, etc.)"
 
 # Problem statement
 ## General problem
 
 Linear referencing related problems are exposed in ISO 19148. We may mention two RSM capabilities that the ISO standard attempts to solve:
 1. capability to convert data from one linear referencing system to another and back (round tripping) without errors (other than rounding errors);
-2. capability to associate spatial positions (positions on earth surface) with linear positions (positions along a linear element, possibly with an offset) bidirectionally.
+2. capability to associate (spot) spatial positions (positions on earth surface) with linear positions (positions along a linear element, possibly with an offset) bidirectionally and, again, without errors other than those dependent on the precision of the referencing systems involved and on arithmetic processing.
 
 Both capabilities are obviously required by many use cases.
 
 ## Particular problem
-In RSM, class Linear Element is the natural candidate for supporting linear referencing
-
+In RSM, class Linear Element is the natural candidate for supporting linear referencing. Linear elements can be associated with very different things, either material or immaterial (tunnels, catenaries, block sections, station platform edges...). This make "abstract" linear elements valuable.
 
 # Available ontologies
+No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies have terms referring to ISO 19148. These belong to the DATEX family, and are listed and briefly discussed below.
+
+## About DATEX
+
 
