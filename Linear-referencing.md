@@ -5,7 +5,8 @@ Linear referencing is understood in the sense of ISO 19148. Kilometric points ar
 # Definition
 **Linear referencing** is, according to ISO 19148:2021, section 3.10:
 > [the] specification of a location relative to a linear element as a measurement along (and optionally offset from) that element.
-Note: the term "location" will be replaced by "position", in line with previous RTM/RSM terminology as well as ISO 19133 and section 2 of ISO 19148, Annex B. In RTM/RSM, "location" however means "location _of some net entity_ (such as a signal, a speed restriction zone, etc.)"
+
+_Note: the term "location" will be replaced by "position", in line with previous RTM/RSM terminology as well as ISO 19133 and section 2 of ISO 19148, Annex B. In RTM/RSM, "location" however means "location _of some net entity_ (such as a signal, a speed restriction zone, etc.)"_
 
 # Problem statement
 ## General problem
