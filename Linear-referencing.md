@@ -2,12 +2,23 @@
 
 Linear referencing is understood in the sense of ISO 19148. Kilometric points are one flavour of linear referencing that is widely used by railways. Curvilinear abscissa is another one.
 
+# Definition
+**Linear referencing** is, according to ISO 19148:2021, section 3.10:
+<quote>[the] specification of a location relative to a linear element as a measurement along (and optionally offset from) that element.
+</quote>
+
 # Problem statement
+## General problem
 
-Fundamental question is, does RINF need the result or the "raw data" (allowing to reconstruct KPs)?
+Linear referencing related problems are exposed in ISO 19148. We may mention two RSM capabilities that the ISO standard attempts to solve:
+1. capability to convert data from one linear referencing system to another and back (round tripping) without errors (other than rounding errors);
+2. capability to associate spatial positions (positions on earth surface) with linear positions (positions along a linear element, possibly with an offset) bidirectionally.
 
-For reference, RSM 1.2 provides the concepts allowing to reconstruct KPs and reference a train position with respect to KPs.
+Both capabilities are obviously required by many use cases.
 
-# Reference documents
-## ISO 19148 Geographic information: Linear referencing
-Available behind a paywall. Initial version 2012, current: 2021 (as of 21/1/2024).
+## Particular problem
+In RSM, class Linear Element is the natural candidate for supporting linear referencing
+
+
+# Available ontologies
+
