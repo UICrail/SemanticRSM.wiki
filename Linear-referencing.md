@@ -26,5 +26,9 @@ RTM 1.0 (2016) transposed linear referencing concepts into the Positioning packa
 No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These belong to the DATEX family, and are listed and briefly discussed below.
 
 ## About DATEX
+[DATEX II](https://datex2.eu/) is, quoting from that website:
+> [...] the reference data standard in Europe for road traffic and travel information. With Version 3, DATEX II is now at the heart of connectivity, supporting the digitalisation and exchange of road traffic and travel information.
+
+
 
 
