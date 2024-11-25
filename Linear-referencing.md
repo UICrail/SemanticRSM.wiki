@@ -31,6 +31,13 @@ DATEX II is an XML Schema, first approved by the EC in 2014. An XML schema is no
 [DATEX II](https://datex2.eu/) is, quoting from that website:
 > [...] the reference data standard in Europe for road traffic and travel information. With Version 3, DATEX II is now at the heart of connectivity, supporting the digitalisation and exchange of road traffic and travel information.
 
+## Linked Datex II (datex) - deprecated
+[Linked Datex II](https://lov.linkeddata.es/dataset/lov/vocabs/datex) (we quote) "gives URIs to all terms used within Datex II". It provides 389 classes and 1336 properties. The link to the vocabulary is however broken. A [GitHub repository from the author](https://github.com/OpenTransport/linked-datex2/blob/master/vocabulary.ttl) (Pieter Colpaert) is available, but was last updated 7 years ago. The Repository indicated that this repository is deprecated, and mentions the Linked Data mapping "adopted by the Datex standardization group itself".
+
+## Official Linked Data mapping
+The vocabularies are provided in JsonLD format under https://datex2.eu/vocab/3/...
+
+
 
 
 
