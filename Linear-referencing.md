@@ -23,7 +23,7 @@ In RSM, class Linear Element is the natural candidate for supporting linear refe
 RTM 1.0 (2016) transposed linear referencing concepts into the Positioning package. Its latest revision (RSM 1.2) referred to ISO 19148:2021. The development of the "semantic" version of RSM now provides an opportunity to revise the transposition, with even tighter adherence to the 2021 revision of ISO 19148, using the expressiveness of RDF/OWL (replacing UML) to seek further conceptual clarification and, where possible, simplification.
 
 # Available ontologies
-No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These belong to the DATEX family, and are listed and briefly discussed below.
+No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These are related to the DATEX model.
 
 ## About DATEX
 DATEX II is an XML Schema, first approved by the EC in 2014. An XML schema is not being an ontology, and cannot be expected to deliver an ontology by simple automated transformation. However it could deliver useful ontology elements (structures, terminology, and definitions).
