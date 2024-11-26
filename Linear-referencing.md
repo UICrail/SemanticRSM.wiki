@@ -26,12 +26,14 @@ RTM 1.0 (2016) transposed linear referencing concepts into the Positioning packa
 No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These are related to the DATEX model.
 
 ## About DATEX
-DATEX II is an XML Schema, first approved by the EC in 2014. An XML schema is not being an ontology, and cannot be expected to deliver an ontology by simple automated transformation. However it could deliver useful ontology elements (structures, terminology, and definitions).
+[DATEX II](https://datex2.eu/) is a CEN/TS 16157 under CEN/TC 278 (road transport and traffic telematics).
 
-[DATEX II](https://datex2.eu/) is, quoting from that website:
+DATEX II is, quoting from that website:
 > [...] the reference data standard in Europe for road traffic and travel information. With Version 3, DATEX II is now at the heart of connectivity, supporting the digitalisation and exchange of road traffic and travel information.
 
-DATEX II is currently a CEN/TS 16157 under CEN/TC 278 (road transport anf traffic telematics).
+DATEX II is published as an XML Schema, first approved by the EC in 2014. An XML schema is not being an ontology, and cannot be expected to deliver an ontology by simple automated transformation. However it could deliver useful ontology elements (structures, terminology, and definitions).
+
+DATEX II is also published as a set of UML diagrams and JSON-LD files, but the situation and the status of these variants is less clear: see below.
 
 ## Linked Datex II (datex) - deprecated
 [Linked Datex II](https://lov.linkeddata.es/dataset/lov/vocabs/datex) (we quote) "gives URIs to all terms used within Datex II". It provides 389 classes and 1336 properties. The link to the vocabulary is however broken. A [GitHub repository from the author](https://github.com/OpenTransport/linked-datex2/blob/master/vocabulary.ttl) (Pieter Colpaert) is available, but was last updated 7 years ago. The Repository indicated that this repository is deprecated, and mentions the Linked Data mapping "adopted by the Datex standardization group itself".
