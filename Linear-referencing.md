@@ -47,6 +47,11 @@ The vocabularies are provided in JsonLD format under https://datex2.eu/vocab/3/.
 
 Last released in 2023 as version 1.1 under CC BY 4.0 (_although the ttl file bears version 1.0 dated 31/3/2022; the rdf/xml file bears the same date_).
 
+# Uncertainties
+DATEX II introduces a custom model for representing uncertainties in the positions of points. Roughly, uncertainties can be defined in two ways:
+* using a set of confidence intervals (with 3 standard confidence levels) for each dimension, in the case of 3D coordinates;
+* using an ellipse (in the horizontal plane; associated confidence interval to be checked) and a different convention for height.
+
 
 
 
