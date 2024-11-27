@@ -70,6 +70,12 @@ A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI
 | Referent | ditto | ditto |
 | Location reference | same class tree, but... | dtx_srti drops LocationGroup (of limited relevance in our case: not previoulsy used, but could be) |
 
+## Missing modelling elements
+
+Following classes are available in ISO 19148, necessary for our case, but not found in the Datex ontologies:
+| Class or property | d2v3     | dtx_srti      |
+| ----------------- | :------: | :-----------: |
+| LinearReferencingMethod | not found | not found |
 
 ## Alignment with current or previous versions of RSM
 
