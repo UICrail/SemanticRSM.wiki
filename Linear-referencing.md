@@ -64,13 +64,28 @@ A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI
 
 | Class or property | general            | dtx_srti peculiarities         |
 | ----------------- | --------------- | ------------------|
-| (packaging)       | d2v3 presents a flat list of classes with some subclasses | dtx_srti introduced some superclasses for packaging |
+| (packaging)       | d2v3 presents a flat list of classes with some subclasses | dtx_srti introduced some superclasses for packaging; for our case, "LinearReferencing" |
 | Linear Element    | same definition, reference to ISO 19148, and subclasses | no labels; adds multiplicities |
+| Distance along linear element | ditto | ditto |
+| Referent | ditto | ditto |
+| Location reference | same class tree, but... | dtx_srti drops LocationGroup (of limited relevance in our case: not previoulsy used, but could be) |
 
 
+## Alignment with current or previous versions of RSM
 
+LinearElement is modelled in RSM as a subclass of GeoSPARQL Feature. It is closest to LinearElementByString, defined in Datex as "A linear element defined by a line string (class GmlLineString)". However:
+* GeoSPARQL does not impose using GML, WKT being the alternative;
+* in GeoSPARQL, the linestring is a data property of a geosparql:geometry that is itself an object property of geosparql:Feature, a superclass of rsm_topo:LinearElement.
 
-# Uncertainties
+## Conclusion
+
+dtx_stri is better structured (packages) and more complete (multiplicities).
+
+On the other hand, d2v3 is closer to being a de facto standard, while dtx_stri does not import it, copying it instead, which is a "showstopper".
+
+**Imperfect alignment between s2v3 and rsm suggest define RSM classes as subclasses of selected classes in s2v3, with multiplicities adapted to the RSM context.**
+
+# Uncertainties in values
 
 DATEX II introduces a custom model for representing uncertainties in the positions of points. Roughly, uncertainties can be defined in two ways:
 * using a set of confidence intervals (with 3 standard confidence levels) for each dimension, in the case of 3D coordinates;
