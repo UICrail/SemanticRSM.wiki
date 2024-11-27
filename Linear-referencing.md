@@ -63,6 +63,7 @@ A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI
 * matches are shown i the table below:
 
 | Class or property | d2v3 | dtx_srti |
+| ----------------- | --------------- | ------------------|
 | Linear Element    | same definition, reference to ISO 19148, and subclasses |
 
 
