@@ -28,6 +28,20 @@ OWL allows to restrict the members of an enumeration in the following way:
 
 `:Blue rdf:type owl:NamedIndividual .`
 
+Such representation closes the member list, which may be desirable. Downside is, the use of nominals can impact reasoner performance negatively.
+
+If the enumeration members are strings or numbers, owl:Datatype may be used:
+
+`:ColorValue rdf:type rdfs:Datatype ;`
+
+`    owl:equivalentDatatype [ `
+
+`        rdf:type rdfs:Datatype ;`
+
+`        owl:oneOf ( "red"^^xsd:string "green"^^xsd:string "blue"^^xsd:string )`
+
+`    ] .`
+
 ### About 3., labels
 
 Prefixing the labels with the enum class name is heavy and should be avoided when the context provides enough clarity to the human reader.
