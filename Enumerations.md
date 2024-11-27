@@ -20,7 +20,7 @@ OWL allows to restrict the members of an enumeration in the following way:
 
 `:Color rdf:type owl:Class ;`
 
-       `owl:oneOf ( :Red :Green :Blue ) .`
+`       owl:oneOf ( :Red :Green :Blue ) .`
 
 `:Red rdf:type owl:NamedIndividual .`
 
