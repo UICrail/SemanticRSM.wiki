@@ -18,14 +18,17 @@ Linear referencing related problems are exposed in ISO 19148. We may mention two
 Both capabilities are obviously required by many use cases.
 
 ## Particular problem
+
 In RSM, class Linear Element is the natural candidate for supporting linear referencing. Linear elements can be associated with very different things, either material or immaterial (tunnels, catenaries, block sections, station platform edges...). This make "abstract" linear elements valuable.
 
 RTM 1.0 (2016) transposed linear referencing concepts into the Positioning package. Its latest revision (RSM 1.2) referred to ISO 19148:2021. The development of the "semantic" version of RSM now provides an opportunity to revise the transposition, with even tighter adherence to the 2021 revision of ISO 19148, using the expressiveness of RDF/OWL (replacing UML) to seek further conceptual clarification and, where possible, simplification.
 
 # Available ontologies
+
 No ontology seems to implement ISO 19148 in full. [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) does not return any vocabulary when searching for "19148". However, some vocabularies include terms explicitly referring to ISO 19148. These are related to the DATEX model.
 
 ## About DATEX
+
 [DATEX II](https://datex2.eu/) is a CEN/TS 16157 under CEN/TC 278 (road transport and traffic telematics).
 
 DATEX II is, quoting from that website:
@@ -36,18 +39,36 @@ DATEX II is published as an XML Schema, first approved by the EC in 2014. An XML
 DATEX II is also published as a set of UML diagrams and JSON-LD files, but the situation and the status of these variants could be confusing, hence the explanations below.
 
 ## Linked Datex II (datex) - deprecated
+
 [Linked Datex II](https://lov.linkeddata.es/dataset/lov/vocabs/datex) (we quote) "gives URIs to all terms used within Datex II". It provides 389 classes and 1336 properties. The link to the vocabulary is however broken. A [GitHub repository from the author](https://github.com/OpenTransport/linked-datex2/blob/master/vocabulary.ttl) (Pieter Colpaert) is available, but was last updated 7 years ago. The Repository indicated that this repository is deprecated, and mentions the Linked Data mapping "adopted by the Datex standardization group itself".
 
 ## DATEX Official Linked Data mapping
+
 The vocabularies are provided in JsonLD format under https://datex2.eu/vocab/3/...
 
+These vocabularies are not listed on Linked Open Vocabularies.
+
 ## SRTI DATEX II
+
 [SRTI Datex II](https://cef.uv.es/lodroadtran18/def/transporte/dtx_srti/#hasLinearElement) is (we quote) 
 > An RDF/OWL vocabulary to represent SRTI DATEX II profile (according the Commission Delegated Regulation (EU) No 886/2013) within the European LOD-RoadTran18 action "Supporting the cross-border use of Road Traffic Data with Linked Open Data based on DATEX II (LOD-RoadTran18)" (Agreement No: INEA/CEF/ICT/A2018/1803421, Action No: 2018-EU-IA-0088). The vocabulary is used for mapping between DATEX II vers. 3 and LOD formats.
 
 Last released in 2023 as version 1.1 under CC BY 4.0 (_although the ttl file bears version 1.0 dated 31/3/2022; the rdf/xml file bears the same date_).
 
+## Datex II v.3 vs. SRTI Datex
+
+A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI Datex (dtx_stri) is shown below:
+* for the scope of our intended usage (Linear Referencing), dtx_srti is a superset of d2v3.
+* dtx_srti however does not import d2v3 vocabularies, nor refer to d2v3 via prefixes.
+* matches are shown i the table below:
+
+| Class or property | d2v3 | dtx_srti |
+| Linear Element    | same definition, reference to ISO 19148, and subclasses |
+
+
+
 # Uncertainties
+
 DATEX II introduces a custom model for representing uncertainties in the positions of points. Roughly, uncertainties can be defined in two ways:
 * using a set of confidence intervals (with 3 standard confidence levels) for each dimension, in the case of 3D coordinates;
 * using an ellipse (in the horizontal plane; associated confidence interval to be checked) and a different convention for height.
