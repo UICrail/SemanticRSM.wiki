@@ -91,6 +91,8 @@ DATEX II introduces a custom model for representing uncertainties in the positio
 * using a set of confidence intervals (with 3 standard confidence levels) for each dimension, in the case of 3D coordinates;
 * using an ellipse (in the horizontal plane; associated confidence interval to be checked) and a different convention for height.
 
+This crucial aspect 
+
 
 
 
