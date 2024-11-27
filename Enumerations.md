@@ -19,10 +19,13 @@ We would encourage to use schema:Enumeration for the sake of clarity (no need to
 OWL allows to restrict the members of an enumeration in the following way:
 
 `:Color rdf:type owl:Class ;`
+
        `owl:oneOf ( :Red :Green :Blue ) .`
 
 `:Red rdf:type owl:NamedIndividual .`
+
 `:Green rdf:type owl:NamedIndividual .`
+
 `:Blue rdf:type owl:NamedIndividual .`
 
 ### About 3., labels
