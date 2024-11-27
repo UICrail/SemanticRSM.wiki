@@ -62,9 +62,10 @@ A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI
 * dtx_srti however does not import d2v3 vocabularies, nor refer to d2v3 via prefixes.
 * matches are shown i the table below:
 
-| Class or property | d2v3 | dtx_srti |
+| Class or property | general            | dtx_srti peculiarities         |
 | ----------------- | --------------- | ------------------|
-| Linear Element    | same definition, reference to ISO 19148, and subclasses |
+| Linear Element    | same definition, reference to ISO 19148, and subclasses | no labels; adds multiplicities |
+
 
 
 
