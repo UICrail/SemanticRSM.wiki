@@ -30,7 +30,7 @@ OWL allows to restrict the members of an enumeration in the following way:
 
 Such representation closes the member list, which may be desirable. Downside is, the use of nominals can impact reasoner performance negatively.
 
-If the enumeration members are strings or numbers, owl:Datatype may be used:
+If the enumeration members are strings or numbers, owl:equivalentDatatype may be used:
 
 `:ColorValue rdf:type rdfs:Datatype ;`
 
