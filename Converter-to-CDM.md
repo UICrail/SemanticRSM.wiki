@@ -17,3 +17,12 @@ OSM import allows to inherit track geometry created by OpenStreetMap contributor
 1. Create a Python virtual environment and the required libraries (`requirements.txt`).
 1. Start the web interface by calling `python __init__.py`
 1. This will start a webserver on http://localhost:8000
+
+# Quick usage guide
+
+Two modes of operation:
+* [drawIO to RDF](http://localhost:8000/drawio_to_rdf)
+* [OSM to RDF](http://localhost:8000/osm_to_rdf)
+
+The interface in either case allows to upload a file, the processing will generate a file in the `output` folder.
+
