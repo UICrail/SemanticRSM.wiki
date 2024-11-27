@@ -64,6 +64,7 @@ A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI
 
 | Class or property | general            | dtx_srti peculiarities         |
 | ----------------- | --------------- | ------------------|
+| (packaging)       | d2v3 presents a flat list of classes with some subclasses | dtx_srti introduced some superclasses for packaging |
 | Linear Element    | same definition, reference to ISO 19148, and subclasses | no labels; adds multiplicities |
 
 
