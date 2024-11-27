@@ -85,11 +85,11 @@ LinearElement is modelled in RSM as a subclass of GeoSPARQL Feature. It is close
 
 ## Conclusion
 
-dtx_stri is better structured (packages) and more complete (multiplicities).
+dtx_stri is better structured (packages...) and more complete (multiplicities...).
 
-On the other hand, d2v3 is closer to being a de facto standard, while dtx_stri does not import it, copying it instead, which is a "showstopper".
+On the other hand, d2v3 is closer to being a de facto standard. Unfortunately, dtx_stri does not import it or reference it, and contains many identical elements, so its maintainability is compromised. This pleads for using s2v3.
 
-**Imperfect alignment between s2v3 and rsm suggest define RSM classes as subclasses of selected classes in s2v3, with multiplicities adapted to the RSM context.**
+**Imperfect alignment between s2v3 and rsm suggest define RSM classes as subclasses of selected classes in s2v3, with multiplicities adapted to the RSM context. When subclassing is not possible, SKOS properties to formally express similarities will be used. SKOS properties cannot be exploited directly for data aggregation, but will provide hints for developers or data managers.**
 
 Moreover, some classes found in ISO 19148 but not in the available ontologies will have to be created.
 
