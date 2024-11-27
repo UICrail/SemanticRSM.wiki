@@ -91,6 +91,8 @@ On the other hand, d2v3 is closer to being a de facto standard, while dtx_stri d
 
 **Imperfect alignment between s2v3 and rsm suggest define RSM classes as subclasses of selected classes in s2v3, with multiplicities adapted to the RSM context.**
 
+Moreover, some classes found in ISO 19148 but not in the available ontologies will have to be created.
+
 # Uncertainties in values
 
 DATEX II introduces a custom model for representing uncertainties in the positions of points. Roughly, uncertainties can be defined in two ways:
