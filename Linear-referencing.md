@@ -76,8 +76,13 @@ A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI
 
 Following classes are available in ISO 19148, necessary for our case, but not found in the Datex ontologies:
 | Class or property | d2v3     | dtx_srti      |
-| ----------------- | :------: | :-----------: |
+| :---------------- | :------: | :-----------: |
 | LinearReferencingMethod | not found | not found |
+
+**Explanation**: d2v3 does not use the class diagrams proposed in ISO 19148 "as is", but performs some simplifications. Concerning Linear Referencing Method, it is mentioned in a note (package PointAlongLinearElement) but the three different variants of LRM (absolute, relative, interpolative) are implemented via three concrete classes, namely DistanceFromLinearElementStart (for absolute), DistanceFromLinearElementReferent (for relative), PercentageDistanceAlongLinearElement (for interpolative). These classes also settle other possible choices, e.g. using metre as distance unit, not using scaling, etc. These classes are derived from the abstract DistanceAlongLinearElement class.
+
+Given the sometimes "baroque" linear referencing of legacy infrastructure, we cannot limit ourselves to those simplified classes.
+
 
 ## Alignment with current or previous versions of RSM
 
