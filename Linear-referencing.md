@@ -6,6 +6,8 @@ In RSM, geographic referencing (on the surface of the earth), linear referencing
 
 This does not mean that _data_ based on any of these referencing systems have equal _value_ or relevance. Linear referencing is and shall remain important in a guided transport system where inaccuracies on the geographic coordinates may lead to picking the wrong track or the wring platform edge. Also, the remaining distance to the end of a movement authority or to a point to be protected is always expressed along some "Linear Element" in the sense of ISO 19148.
 
+_Note: as opposed to RSM LinearElement which is limited **by convention** to a stretch from a junction to the next, a Linear Element in the sense of ISO 19148 may intersect any number of other linear elements. Otherwise both are quite similar._
+
 # Definition
 **Linear referencing** is, according to ISO 19148:2021, section 3.10:
 > [the] specification of a location relative to a linear element as a measurement along (and optionally offset from) that element.
