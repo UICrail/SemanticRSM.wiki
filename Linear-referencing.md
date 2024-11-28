@@ -38,6 +38,8 @@ DATEX II is published as an XML Schema, first approved by the EC in 2014. An XML
 
 DATEX II is also published as a set of UML diagrams and JSON-LD files, but the situation and the status of these variants could be confusing, hence the explanations below.
 
+The easiest overview on DATEX II is available as an [Enterprise Architect-generated site](https://docs.datex2.eu/v3.4/_static/data/v3.4/umlmodel/html/index.htm).
+
 ## Linked Datex II (datex) - deprecated
 
 [Linked Datex II](https://lov.linkeddata.es/dataset/lov/vocabs/datex) (we quote) "gives URIs to all terms used within Datex II". It provides 389 classes and 1336 properties. The link to the vocabulary is however broken. A [GitHub repository from the author](https://github.com/OpenTransport/linked-datex2/blob/master/vocabulary.ttl) (Pieter Colpaert) is available, but was last updated 7 years ago. The Repository indicated that this repository is deprecated, and mentions the Linked Data mapping "adopted by the Datex standardization group itself".
