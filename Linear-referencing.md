@@ -90,9 +90,21 @@ Given the sometimes "baroque" linear referencing of legacy railway infrastructur
 
 ## Alignment with current or previous versions of RSM
 
+### Linear Element
+
 LinearElement is modelled in RSM as a subclass of GeoSPARQL Feature. It is closest to LinearElementByString, defined in Datex as "A linear element defined by a line string (class GmlLineString)". However:
 * GeoSPARQL does not impose using GML, WKT being the alternative;
 * in GeoSPARQL, the linestring is a data property of a geosparql:geometry that is itself an object property of geosparql:Feature, a superclass of rsm_topo:LinearElement.
+
+### Linear Referencing System
+
+ISO 19148 defines Linear Referencing System:
+1. as a package, i.e. a set of UML classes and types (and, consequently relations); see ISO 19148:2021 Fig. 14;
+2. quoting from the definition in section 3.12, "set of linear referencing methods and the policies, records and procedures for implementing them".
+
+srti_datex has a superclass LinearReferencing acting as a package for classes such as PointAlongLinearElement that themselves can be considered subclasses of ISO 19148 PositionExpression, the "heart" of the Linear Referencing package (as it refers to a Linear Element, a distance expression, and a linear referencing method).
+
+d2v3 does not define Linear Referencing [System], as it has no "superclasses as packages" like srti_datex
 
 ## Conclusion
 
