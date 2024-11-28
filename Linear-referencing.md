@@ -103,7 +103,7 @@ ISO 19148 defines Linear Referencing System:
 
 srti_datex has a superclass LinearReferencing acting as a package for classes such as PointAlongLinearElement that themselves can be considered subclasses of ISO 19148 PositionExpression, the "heart" of the Linear Referencing package (as it refers to a Linear Element, a distance expression, and a linear referencing method).
 
-d2v3 does not define Linear Referencing [System], as it has no "superclasses as packages" like srti_datex
+d2v3 does not define Linear Referencing [System], as it has no "superclasses as packages" like dtx_stri.
 
 ## Conclusion
 
@@ -111,7 +111,7 @@ dtx_stri is better structured (packages...), better annotated (labels and commen
 
 On the other hand, d2v3 is closer to being a de facto standard. Unfortunately, dtx_stri does not import it or reference it (expect for isDefinedBy annotations), and contains many identical elements, so its maintainability is compromised. This pleads for using s2v3.
 
-**Imperfect alignment between s2v3 and rsm suggest define RSM classes as subclasses of selected classes in s2v3, with multiplicities adapted to the RSM context. When subclassing is not possible, SKOS properties to formally express similarities will be used. SKOS properties cannot be exploited directly for data aggregation, but will provide hints for developers or data managers.**
+**Imperfect alignment between d2v3 and rsm suggest define RSM classes as subclasses of selected classes in d2v3, with multiplicities adapted to the RSM context. When subclassing is not possible, SKOS properties to formally express similarities will be used. SKOS properties cannot be exploited directly for data aggregation, but will provide hints for developers or data managers.**
 
 Moreover, some classes found in ISO 19148 but not in the available ontologies will have to be created.
 
