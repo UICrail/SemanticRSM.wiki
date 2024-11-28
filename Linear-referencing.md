@@ -101,7 +101,7 @@ ISO 19148 defines Linear Referencing System:
 1. as a package, i.e. a set of UML classes and types (and, consequently relations); see ISO 19148:2021 Fig. 14;
 2. quoting from the definition in section 3.12, "set of linear referencing methods and the policies, records and procedures for implementing them".
 
-srti_datex has a superclass LinearReferencing acting as a package for classes such as PointAlongLinearElement that themselves can be considered subclasses of ISO 19148 PositionExpression, the "heart" of the Linear Referencing package (as it refers to a Linear Element, a distance expression, and a linear referencing method).
+dtx_srti has a superclass LinearReferencing acting as a package for classes such as PointAlongLinearElement that themselves can be considered subclasses of ISO 19148 PositionExpression, the "heart" of the Linear Referencing package (as it refers to a Linear Element, a distance expression, and a linear referencing method).
 
 d2v3 does not define Linear Referencing [System], as it has no "superclasses as packages" like dtx_stri.
 
@@ -109,7 +109,7 @@ d2v3 does not define Linear Referencing [System], as it has no "superclasses as 
 
 dtx_stri is better structured (packages...), better annotated (labels and comments), and more complete (multiplicities...).
 
-On the other hand, d2v3 is closer to being a de facto standard. Unfortunately, dtx_stri does not import it or reference it (expect for isDefinedBy annotations), and contains many identical elements, so its maintainability is compromised. This pleads for using s2v3.
+On the other hand, d2v3 is closer to being a de facto standard. Unfortunately, dtx_stri does not import it or reference it (expect for isDefinedBy _annotations_), and contains many identical elements, so its maintainability is compromised. This pleads for using s2v3.
 
 **Imperfect alignment between d2v3 and rsm suggest define RSM classes as subclasses of selected classes in d2v3, with multiplicities adapted to the RSM context. When subclassing is not possible, SKOS properties to formally express similarities will be used. SKOS properties cannot be exploited directly for data aggregation, but will provide hints for developers or data managers.**
 
