@@ -81,7 +81,7 @@ Following classes are available in ISO 19148, necessary for our case, but not fo
 
 **Explanation**: d2v3 does not use the class diagrams proposed in ISO 19148 "as is", but performs some simplifications. Concerning Linear Referencing Method, it is mentioned in a note (package PointAlongLinearElement) but the three different variants of LRM (absolute, relative, interpolative) are implemented via three concrete classes, namely DistanceFromLinearElementStart (for absolute), DistanceFromLinearElementReferent (for relative), PercentageDistanceAlongLinearElement (for interpolative). These classes also settle other possible choices, e.g. using metre as distance unit, not using scaling, etc. These classes are derived from the abstract DistanceAlongLinearElement class.
 
-Given the sometimes "baroque" linear referencing of legacy infrastructure, we cannot limit ourselves to those simplified classes.
+Given the sometimes "baroque" linear referencing of legacy railway infrastructure, we cannot limit ourselves to those simplified classes.
 
 
 ## Alignment with current or previous versions of RSM
@@ -106,7 +106,7 @@ DATEX II introduces a custom model for representing uncertainties in the positio
 * using a set of confidence intervals (with 3 standard confidence levels) for each dimension, in the case of 3D coordinates;
 * using an ellipse (in the horizontal plane; associated confidence interval to be checked) and a different convention for height.
 
-This crucial aspect 
+This crucial aspect is dealt with in wiki page <add internal link>.
 
 
 
