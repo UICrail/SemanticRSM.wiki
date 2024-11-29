@@ -63,18 +63,19 @@ These vocabularies are not listed on Linked Open Vocabularies.
 
 Last released in 2023 as version 1.1 under CC BY 4.0 (_although the ttl file bears version 1.0 dated 31/3/2022; the rdf/xml file bears the same date_).
 
-## Datex II v.3 vs. SRTI Datex
+## ISO 19148:2021 vs. Datex II v.3 vs. SRTI Datex
 
-A direct comparison between Datex II v.3 voabularies (abbreviated d2v3) and SRTI Datex (dtx_stri) is shown below:
+A direct comparison between Datex II v.3 vocabularies (abbreviated d2v3) and SRTI Datex (dtx_stri) is shown below:
 * for the scope of our intended usage (Linear Referencing), dtx_srti is a superset of d2v3.
 * dtx_srti however does not import d2v3 vocabularies, nor refer to d2v3 via prefixes.
-* matches are shown i the table below:
+* matches are shown in the table below; the matches are often approximative:
 
-| Class or property | general            | dtx_srti peculiarities         |
+| ISO Class or property | d2v3            | dtx_srti peculiarities         |
 | ----------------- | --------------- | ------------------|
 | (packaging)       | d2v3 presents a flat list of classes with some subclasses | dtx_srti introduced some superclasses for packaging; for our case, "LinearReferencing" |
 | Linear Element    | same definition, reference to ISO 19148, and subclasses | no labels; adds multiplicities |
-| Distance along linear element | ditto | ditto |
+| Position Expression | PointAlongLinearElement |   |
+| Distance along linear element | same definition, reference to ISO 19148, and subclasses | no labels; adds multiplicities |
 | Referent | ditto | ditto |
 | Location reference | same class tree, but... | dtx_srti drops LocationGroup (of limited relevance in our case: not previoulsy used, but could be) |
 
