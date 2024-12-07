@@ -21,8 +21,9 @@ Topology provides the foundations for uniform and unambiguous localisation of as
 
 # Disambiguation
 
-Topology, as understood in the context of RSM and RINF micro level description, should not be confused with:
-* topology as defined in IFC (resting on the notions of distribution elements, ports, and connections), however not used by the IFC Rail extensions in IFC 4.3; see [the IFC online documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcDistributionElement.htm);
+Topology, as understood in the context of RSM (and RINF), should not be confused with:
+
+* topology as defined in IFC (resting on the notions of distribution elements, ports, and connections), however not used by the IFC Rail extensions in IFC 4.3; see [the IFC online documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcDistributionElement.htm); note that the concepts are close and, in particular, the "distribution elements and ports" paradigm helped clarify the original RTM/RSM topology;
 * topology as defined in OGC GeoSPARQL requirements, 2012, which expresses interactions between geometry elements: see this [OGC publication](https://www.ogc.org/standard/geosparql/).
 
 # Origins
