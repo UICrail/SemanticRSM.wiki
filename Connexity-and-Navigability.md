@@ -1,7 +1,10 @@
 # Foreword
 The content of this page is copied from a presentation, lacking time, and may need to be adjusted.
 
+For a thorough presentation of the RSM Topology in its RDF/OWL form, see the Topology page
+
 # Definitions
+
 **relationToPort** is the top OWL object property that related a port to another (distinct) port.
 
 This property is by itself meaningless, other than its two subproperties:
@@ -30,9 +33,10 @@ The following example uses a fictitious network; all integer numbers are port nu
 As shown, internal navigabilities "inside" non-linear element are _**not**_ described by pairing ports of the non-linear elements: this would not work in general. The reader is invited to sketch out a counterexample ;)
 
 ## Expressing non-navigability?
+
 RSM 1.2 expressed directional (non-)navigability by using a 4-valued attribute (None, AB, BA, Both). In UML, "AB" implies "not BA" (and conversely, "BA" implies "not AB"), and "None" implies neither AB nor BA: this is a result of the role multiplicity (exactly 1).
 
 Here we use 0..2 property instances to express these four cases. The navigabilities might be undocumented, which does not mean negated (RDF open world assumption: what is not stated is possible).
 
-Whether this is a significant issue is open for debate (see issue #11). Topology version 0.4 does not express non-navigabilities. In subsequent versions, it does.
+Whether this is a significant issue is open for debate (see issue #11). Topology version 0.4 did not express non-navigabilities. In subsequent versions of Topology, non-navigability is included. In any case, using an explicit non-navigability property or not is a matter of convention rather than modeling.
 
