@@ -30,19 +30,13 @@ Topology, as understood in the context of RSM (and RINF), should not be confused
 
 RSM Topology is meant to remain as close as possible to the topology originally published in RailTopoModel 1.0 (UIC IRS30100, 2016), itself based on pioneering works by SNCF (ARIANE model). The introduction of semantic technologies can be seen as a smooth evolution from conceptual models encoded in UML. However, the adoption of RDF/OWL, replacing UML, invites to re-engineer the original models, rather than translating then one-to-one, thus taking advantage of the higher expressiveness of RDF/OWL as well as its support for reasoning.
 
-# Goals
-
-Primary goal is convergence of the RSM topology vocabulary (version 0.8 ff.) with the ERA Ontology 3.1.0, addressing in particular issues #39, ... of the latter.
-
-Secondary goal is the expression of formal relations between SemanticRSM and ERA Ontology (references, imports, owl:equivalentClass or owl:sameAs properties, etc.), not discussed here.
-
 # Evolution factors and notable contributions
 
-RSM extensions and implementation by INFRABEL were discussed.
+RTM 1.0, 1.1 and RSM extensions and implementation were discussed with INFRABEL experts late 2023.
 
-INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information. Since ERA Vocabulary establishes RINF on the sole MICRO level, the "Russian doll" setup of MICRO, MESO, MACRO levels is not illustrated in the proposed vocabulary, and kept in reserve for an extended version.
+INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information.
 
-INFRABEL extensions foot on RTM 1.0 RC3, which contained a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature was re-introduced in SemanticRSM. This feature is not relevant to the ERA ontology and might not be useful to some other users: consequently, it was isolated from others features.
+INFRABEL extensions foot on RTM 1.0rc3, the latter containing a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature was re-introduced in SemanticRSM. This feature is not relevant to the ERA ontology and might not be useful to some other users: consequently, it is cleanly isolated from others features, although part of the same vocabulary.
 
 # Topology: foundations
 
