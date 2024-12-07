@@ -1,8 +1,6 @@
-# about this update
+# About this update
 
-The present page is ahead of the current version (0.7) of the SemanticRSM topology vocabulary. It was prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part, as a contribution to the RINF Topical Working Group on micro level organized by the European Agency for Railways.
-
-WOK IN PROGRESS - will be completed before Sept. 15, 2024
+The present page reflects version 1.0rc1 of the SemanticRSM topology vocabulary. It was first prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part (topology version 0.8 at the time), as a contribution to the RINF Topical Working Group on micro level organized by the European Agency for Railways: see [the corresponding ERA Ontology 3.1.0 GitHub repository](https://github.com/Interoperable-data/ERA-Ontology-3.1.0/pull/109).
 
 # What is topology
 
