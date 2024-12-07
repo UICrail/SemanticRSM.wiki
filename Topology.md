@@ -8,7 +8,16 @@ Version 0.8 was not fundamentally changed, but a few classes were added to allow
 
 Topology is one aspect of the railway network, considering the function "supporting and guiding rolling stock". Similar to mathematical topology, it is about "what part of the network can be accessed by a piece of rolling stock, from any given starting point, irrespective of geometric details".
 
-As a piece of rolling stock at rest is on a piece of track, topology considers track sections as its fundamental element. Where track sections should start and end, and how they re related, is the "artful" part. Artful does not mean arbitrary, and the rationale is exposed below.
+As a piece of rolling stock at rest is on a piece of track, topology considers track sections as its fundamental element. Where track sections should start and end, and how they are related, is the "artful" part. Artful does not mean arbitrary, and the rationale is exposed below.
+
+# What topology can do for you
+
+Topology _alone_ allows to:
+
+* Search for possible train paths on a network (leaving technical compatibility aside);
+* Search for shortest paths: see the Prolog sample code in the Prolog folder of the repository.
+
+Topology provides the foundations for uniform and unambiguous localisation of assets: infrastructure assets, either material (tracks, tunnels, balises...) or immaterial (speed restriction zones, fouling points, radio coverage areas...), and moving assets (vehicles, train consists).
 
 # Disambiguation
 
