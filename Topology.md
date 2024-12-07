@@ -2,6 +2,8 @@
 
 The present page reflects version 1.0rc1 of the SemanticRSM topology vocabulary. It was first prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part (topology version 0.8 at the time), as a contribution to the RINF Topical Working Group on micro level organized by the European Agency for Railways: see [the corresponding ERA Ontology 3.1.0 GitHub repository](https://github.com/Interoperable-data/ERA-Ontology-3.1.0/pull/109).
 
+Version 0.8 was not fundamentally changed, but a few classes were added to allow handling changes in topology (by having connections and navigabilities as classes, opening the possibility to making them temporal objects). The former connexity and navigability properties are kept, leaving the choice to use them directly (as in versions 0.1-0.8) or to derive them from the new connection and navigability objects (using property chains, an OWL2 feature).
+
 # What is topology
 
 Topology is one aspect of the railway network, considering the function "supporting and guiding rolling stock". Similar to mathematical topology, it is about "what part of the network can be accessed by a piece of rolling stock, from any given starting point, irrespective of geometric details".
