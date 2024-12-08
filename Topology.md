@@ -48,7 +48,7 @@ The topological representation of railway networks conveys the idea of how vehic
 
 The fundamental choice of the "ARIANE / RailTopoModel / RailSystemModel / INFRABEL family of models" is to consider all "really existing" network elements as nodes. An isolated track section is a single node (as it is not connected to anything else). In a complex network, track sections are joined at switches or crossings, therefore switches and crossings define where track sections (nodes of the network) start and end, while the functionality of switches and crossings define how vehicles can move from one track section to the next.
 
-![Topology diagram, 0.8a](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/rsm_rinf_a.png)
+![Micro level nodes](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/241208%20Topology%20illustrations%20-%20Micro%20nodes.png)
 
 Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material: the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side is expressed by an "edge" representing the _capability_ of a switch - or maybe a turntable, a crossing, etc.
 
