@@ -42,7 +42,7 @@ INFRABEL extensions foot on RTM 1.0rc3, the latter containing a feature that was
 
 ## Micro level and linear elements
 
-The topological representation of railway networks conveys the idea of how vehicles _can_ run on the railway network. The MICRO level consists in looking at tracks and the way they are connected. This suggests to represent the network as a graph with edges connecting nodes. But what are edges and nodes? In graph theory, nodes and edges can be associated with about anything; for instance, nodes could be airports with edges being airline flights; nodes can have any spatial extension (despite being represented by points on schematic figures) and edges need not be material.
+The topological representation of railway networks conveys the idea of how vehicles _can_ run on the railway network. The MICRO level looks at tracks and the way they are connected. This suggests to represent the network as a graph with edges connecting nodes. But what are edges and nodes? In graph theory, nodes and edges can be associated with about anything, they are a structure without meaning. For instance, nodes could be airports with edges being airline flights; nodes can have any spatial extension (despite being _represented_ by points on schematic figures), edges need not be linear (e.g. couplers between wagons can be considered "edges"), and neither nodes nor edges need not denote anything material.
 
 # Nodes
 
@@ -50,7 +50,7 @@ The fundamental choice of the "ARIANE / RailTopoModel / RailSystemModel / INFRAB
 
 ![Topology diagram, 0.8a](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/rsm_rinf_a.png)
 
-Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material: the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side is expressed by an "edge" representing the _capability_ of a switch - or maybe a turntable.
+Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material: the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side is expressed by an "edge" representing the _capability_ of a switch - or maybe a turntable, a crossing, etc.
 
 The constructive details of track-changing device do not matter. For instance, a switch permitting a speed of 30 km/h on the diverted branch may be replaced by another one, allowing 60 km/h: material construction will be affected, geometry too, but this does not change the topology.
 
