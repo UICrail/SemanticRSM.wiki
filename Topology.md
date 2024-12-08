@@ -96,13 +96,11 @@ The "inner structure" of nonlinear elements is _revealed_ by navigability relati
 
 Use cases other than navigabilities may make such inner structure desirable, in which case it could be introduced as an extension of the present topology representation without disturbing the basic proposal below.
 
-## Splitting linear elements?
+# Diagram (SemanticRSM 1.0rc1 version)
 
-<alternatives under development, see issue #...>
+## Approximating RDF/OWL with UML diagrams
 
-# Diagram (revised 23/5/2024)
-
-This diagram approximates the ontology by using UML. No usage was made of more "standard" representations of RDF in UML, such as the OntoUML or ODM profiles. PLease note that generalization links between associations (in UML parlance), reflecting super- and subproperties (in OWL parlance) are valid UML and is supported by Visual Paradigm.
+We approximate the ontology by using UML class diagrams. No usage was made of more rigorous and "standard", but less familiar, representations of RDF in UML, using UML profiles such as OntoUML or ODM profiles. This is because we do not seek automated transformation from UML to OWL, such transformations not being supported satifactorily by software vendors. Please note that generalization links between associations (in UML parlance), reflecting super- and subproperties (in OWL parlance) are valid UML and is supported, inter alia, by Visual Paradigm.
 
 Class rsm:Feature is an adapter class, subclass of geo:Feature, and gives access to geometric representations if so desired. See [[GeoSPARQL-and-GeoSPARQL-adapter]].
 
