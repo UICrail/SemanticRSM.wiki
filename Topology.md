@@ -46,7 +46,7 @@ The topological representation of railway networks conveys the idea of how vehic
 
 # Nodes
 
-The fundamental choice of the "ARIANE / RailTopoModel / RailSystemModel / INFRABEL family of models" is to consider all "really existing" network elements as nodes. An isolated track section is a single node (as it is not connected to anything else). In a complex network, track sections are joined at switches or crossings, therefore switches and crossings define where track sections (nodes of the network) start and end, while the functionality of switches and crossings define how vehicles can move from one track section to the next.
+The fundamental choice of the "ARIANE (SNCF) / RailTopoModel / RailSystemModel / RTM (INFRABEL) family of models" is to consider all "really existing" network elements as nodes. An isolated track section is a single node (as it is not connected to anything else). In a complex network, track sections are joined at switches or crossings, therefore switches and crossings define where track sections (nodes of the network) start and end, while the functionality of switches and crossings define how vehicles can move from one track section to the next.
 
 ![Micro level nodes](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/241208%20Topology%20illustrations%20-%20Micro%20nodes.png)
 
