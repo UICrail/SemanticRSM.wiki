@@ -52,21 +52,21 @@ The fundamental choice of the "ARIANE / RailTopoModel / RailSystemModel / INFRAB
 
 Similar to the "airports and flights" graph, network nodes have a spatial extension (a continuous stretch of track) - while edges are not material: the ability to travel from an incoming track, on the toe side of a switch, to either the through or the diverted track on heel side is expressed by an "edge" representing the _capability_ of a switch - or maybe a turntable, a crossing, etc.
 
-The constructive details of track-changing device do not matter. For instance, a switch permitting a speed of 30 km/h on the diverted branch may be replaced by another one, allowing 60 km/h: material construction will be affected, geometry too, but this does not change the topology.
+The constructive details of track-changing device do not matter here. For instance, a switch permitting a speed of 30 km/h on the diverted branch may be replaced by another one, allowing 60 km/h: material construction will be affected, geometry too, but this does not change the topology.
 
-Therefore, the switch itself is not represented at topology level; only its "switching capability" is represented by graph edges.
+Therefore, the switch itself is not represented by any node at topology level; only its "switching capability" is represented by graph edges.
 
 # More nodes
 
-Track sections are connected to other track sections at one of their extremities, and this is where a significant evolution took place w.r.t. RTM/RSM models.
+Track sections are connected to other track sections at one of their extremities, and this is where a significant evolution took place w.r.t. earlier RTM/RSM models (to be precise, from RTM 1.0 until and including RSM 1.2).
 
-In RTM/RSM, track sections (linear elements at micro level) have two extremities that are not identified a priori, and the track sections are not oriented a priori. Imagine building a H0 scale model network: you would take track sections out of the box, and their extremities cannot be distinguished before the network gets assembled. RTM/RSM works exactly the same way: extremities of a track section (identified by "0" and "1") are designated as such by "positioned relations" pointing at ordered pairs of extremities (e.g. "extremity 0 of element X and extremity 1 of element Y), and further characterized by navigability ("a vehicle can, or cannot, travel from the first extremity in the pair to the second one").
+In RTM/RSM, track sections (= linear elements at micro level) have two extremities that are not identified a priori, and the track sections are not oriented a priori. Imagine building a H0 scale model network: you would take track sections out of the box, and their extremities cannot be distinguished before the network gets assembled. RTM/RSM works exactly the same way: extremities of a track section (identified by "0" and "1") are designated as such by "positioned relations" pointing at ordered pairs of extremities (e.g. "extremity 0 of element X and extremity 1 of element Y), and further characterized by navigability ("a vehicle can, or cannot, travel from the first extremity in the pair to the second one").
 
-When moving to semantic technologies, it is tempting to express the concept of "extremity" separately from the concept of "track section", and express their relationship via semantic properties (a linear element has exactly two extremities; an extremity belongs to a linear element). Conceptually, we express the same realities as before in a more familiar way.
+When moving to semantic technologies, it is tempting to express the concept of "extremity" separately from the concept of "track section", and express their relationship via semantic properties, i.e. something we can express in plain language ("a linear element has exactly two extremities"; "an extremity belongs to a linear element"). We express the same realities as before (in RTM/RSM UML diagrams), but in a more familiar way.
 
-Concerning the labels: we chose to use "port" instead of "extremity". While track edges and, generally, linear elements have two extremities, we also keep in mind nonlinear elements with more "ports"; calling them "extremities" would sound strange. On the other hand, the term "port" is familiar (see for instance IFC, referenced above).
+Concerning the labels: we chose to use "port" instead of "extremity". While track edges and, generally, linear elements have two extremities, we also keep in mind nonlinear elements with more "ports". Non-linear elements could be viewed as polygons, and polygons have vertices which nobody would call "extremities". On the other hand, the term "port" more familiar than "vertex" and will convey the proper meaning to most ears. IFC also uses the term "port" for a similar concept, hence the choice.
 
-Track sections will be further designated "linear elements", as the topology model is abstract and does not care about linear elements being tracks or lines, etc. as long as two extremities can be identified.
+Track sections will be further designated "linear elements", as the topology model is abstract and does not care about linear elements being tracks (MICRO level) or lines or corridors (MACRO level), etc. as long as two "extremities" or "ports" can be identified.
 
 # Edges
 
