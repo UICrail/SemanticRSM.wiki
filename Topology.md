@@ -106,9 +106,7 @@ Class rsm:Feature is an adapter class, subclass of geo:Feature, and gives access
 
 Property connectedWith is irreflexive, i.e. a Port MUST NOT be connected to itself. The irreflexive characteristic of this property is documented in the diagram for reference, but not in the ontology as it may lead to difficulties with most reasoners that do not support OWL2 Full.
 
-_Note: the diagram is slightly out of date, regarding the "length" attribute. See the ontology file for latest versions._
-
-![Topology diagram, 0.7](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png)
+![Topology diagram, 1.0rc1](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Topology-10rc1.png)
 
 # Element parts
 ## Purpose
