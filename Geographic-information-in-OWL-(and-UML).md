@@ -3,6 +3,7 @@
 * ISO 19103:2024 Geographic information - Conceptual schema language
   * [proposed ontology form of 2005 edition](https://lov.linkeddata.es/dataset/lov/vocabs/basic)
 * ISO 19107:2019 Geographic information - Spatial schema
+  * [proposed ontology form of 2003 edition](https://lov.linkeddata.es/dataset/lov/vocabs/gm)
 * ISO 19148:2021 Geographic information - Linear referencing
   * transposed (not 1:1) into Datex II ontologies (2 versions available)
 * [INSPIRE guidelines for the RDF encoding of spatial data](https://inspire-eu-rdf.github.io/inspire-rdf-guidelines/)
