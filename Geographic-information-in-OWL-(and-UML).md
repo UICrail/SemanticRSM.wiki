@@ -1,9 +1,11 @@
 # References
 
 * ISO 19103:2024 Geographic information - Conceptual schema language
-  * [proposed ontology form of 2005 edition](https://lov.linkeddata.es/dataset/lov/vocabs/basic)
+  * [proposed ontology form of 2005 edition](https://lov.linkeddata.es/dataset/lov/vocabs/basic) - SUPERSEDED
+  * [ontology, based on 2015 version, on ISO TC/211 public GitHub](https://github.com/ISO-TC211/ontologies/tree/main/iso19103/2015)
 * ISO 19107:2019 Geographic information - Spatial schema
   * [proposed ontology form of 2003 edition](https://lov.linkeddata.es/dataset/lov/vocabs/gm)
+  * [ontology, based on 2003 version, on ISO TC/211 public GitHub](https://github.com/ISO-TC211/ontologies/tree/main/iso19107/2003)
 * ISO 19148:2021 Geographic information - Linear referencing
   * transposed (not 1:1) into Datex II ontologies (2 versions available)
 * [ISO TC/211 GitHub: Ontologies](https://github.com/ISO-TC211/ontologies)
