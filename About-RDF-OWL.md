@@ -1,7 +1,7 @@
 # Precautions for use
 ## Representing enumerations
 
-<many options; to be detailed>
+See page: [https://github.com/UICrail/SemanticRSM/wiki/Enumerations]
 
 ## Functional properties vs. restrictions
 
