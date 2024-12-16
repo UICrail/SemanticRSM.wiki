@@ -10,4 +10,5 @@ Using "external" ontologies requires adapters, most of the time. Adapters are sm
 | ------------------- | -------------------------- | ---- |
 | SOSA/SSN            | RSM Topology               | [[SOSA SSN (observation, sampling, actuation)]] |
 | GeoSPARQL           | RSM Topology, RSM Location | [[GeoSPARQL and GeoSPARQL adapter]] |
+| ISO 19148           | RSM Localisation           | in preparation |
 
