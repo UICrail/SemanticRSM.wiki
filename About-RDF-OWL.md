@@ -1,4 +1,16 @@
 # Precautions for use
+## Representing enumerations
+
+<many options; to be detailed>
+
+## Functional properties vs. restrictions
+
+A property (data-, or object-) is functional means that, for each individual X in its domain, it has at most one object (i.e. there can be at most one instance of the property with subject X).
+
+This characteristic is independent of context.
+
+It is equivalent to a 0..1 multiplicity restriction applying to the whole domain. Multiplicity restrictions can however be more specific (e.g. exactly one) or apply to only a part of the domain (e.g. a particular class or subclass in the domain).
+
 ## Understanding subproperties and their characteristics
 ### Misunderstanding "inheritance", and its dire consequences
 A common misunderstanding, especially for users with an object-oriented-programming or UML background, is that "sub-" (as in subclass or subproperty) means inheritance, i.e. any individual in a subclass (or subproperty) shares the same "features" that are common to the individuals of its superclass or -property.
