@@ -1,6 +1,7 @@
 # References
 
 * ISO 19103:2024 Geographic information - Conceptual schema language
+  * original UML 2.5.1
   * [proposed ontology form of 2005 edition](https://lov.linkeddata.es/dataset/lov/vocabs/basic) - SUPERSEDED
   * [ontology, based on 2015 edition, on ISO TC/211 public GitHub](https://github.com/ISO-TC211/ontologies/tree/main/iso19103/2015)
 * ISO 19107:2019 Geographic information - Spatial schema
