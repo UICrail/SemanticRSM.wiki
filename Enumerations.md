@@ -7,6 +7,7 @@
 3. label the members with, or without, prefixing the label by the class name (to avoid confusions in the eyes of human readers)
 4. URIs of members can be prefixed by the class identifier : <base_URI>/<enum class name>#<enum class member name> in order to avoid collisions
 5. leave the members of the enumeration as an unordered collection, or assign them an order and (possibly) a ranking number
+6. define the enumeration as an individual of class skos:Collection, and its items as individuals of class skos:Member
 
 ## Discussion
 
@@ -53,6 +54,16 @@ Avoiding the risk of naming collisions is desirable in any case.
 ### About 5., ordering or numbering of members
 
 Ordering or numbering of members, which is possible in UML but not strictly needed in our case, would require a more complex representation.
+
+### About 6., using skos:Collection and skos:Member
+
+Example: StandardUnitsCollection in ISO 19103 Measure Types ontology.
+
+StandardUnitsCollection is a skos:Collection; StandardUnits is a skos:ConceptScheme; metre (for example) is a skos:Concept and an individual of StandardUnits with the annotation skos:inScheme :StandardUnits (suggesting that it also could be part of other schemes). Finally, StandardUnitsCollection has annotations such as skos:member skos:metre, this establishing the link between the units collection and the units.
+
+Please note that skos:ConceptScheme and skos:Collection are disjoint. For more information, see (the original skos documentation)[https://www.w3.org/TR/skos-reference/#collections].
+
+
 
 
 
