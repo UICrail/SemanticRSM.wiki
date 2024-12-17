@@ -27,4 +27,7 @@ The nominal geometry to evaluate linear coordinates _may_ well be something else
 
 ![GeoSPARQL - RSM Topology adapter](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/GeoSPARQL%20topology%20adapter.png)
 
+# See also
+
+[[https://github.com/UICrail/SemanticRSM/wiki/Geographic-information-in-OWL-(and-UML)]]
 
