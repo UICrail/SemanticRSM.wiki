@@ -59,7 +59,7 @@ Ordering or numbering of members, which is possible in UML but not strictly need
 
 Example: StandardUnitsCollection in ISO 19103 Measure Types ontology.
 
-StandardUnitsCollection is a skos:Collection; StandardUnits is a skos:ConceptScheme; metre (for example) is a skos:Concept and an individual of StandardUnits with the annotation skos:inScheme :StandardUnits (suggesting that it also could be part of other schemes). Finally, StandardUnitsCollection has annotations such as skos:member skos:metre, this establishing the link between the units collection and the units.
+StandardUnitsCollection is a skos:Collection; StandardUnits is a skos:ConceptScheme; metre (for example) is a skos:Concept and an individual of StandardUnits with the annotation skos:inScheme :StandardUnits (suggesting that it could also be part of other schemes). Finally, StandardUnitsCollection has annotations such as skos:member skos:metre, thus establishing the link between the units collection and the units.
 
 Please note that skos:ConceptScheme and skos:Collection are disjoint. For more information, see (the original skos documentation)[https://www.w3.org/TR/skos-reference/#collections].
 
