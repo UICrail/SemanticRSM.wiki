@@ -29,5 +29,5 @@ The nominal geometry to evaluate linear coordinates _may_ well be something else
 
 # See also
 
-[[https://github.com/UICrail/SemanticRSM/wiki/Geographic-information-in-OWL-(and-UML)]]
+[Geographic information in OWL (and UML)](https://github.com/UICrail/SemanticRSM/wiki/Geographic-information-in-OWL-(and-UML))
 
