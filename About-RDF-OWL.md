@@ -3,6 +3,20 @@
 
 See page: [Enumerations](https://github.com/UICrail/SemanticRSM/wiki/Enumerations).
 
+## Representing lists and sequences
+
+Sequence is understood as an ordered list.
+
+The historic rdf:Seq construct should be (and actually, is) avoided for several reasons:
+* difficulties in querying, as there are as many distinct properties rdf:_<n> as there are elements in the sequence;
+* the order is suggested by rdf;_1, rdf:_2, ... rather than enforced;
+* no explicit indication of termination.
+
+RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which is robust and well-understood. Example:
+`:myList rdf:first :item1 ;
+        rdf:rest [ rdf:first :item2 ;
+                   rdf:rest rdf:nil ] .`
+
 ## Functional properties vs. restrictions
 
 A property (data-, or object-) is functional means that, for each individual X in its domain, it has at most one object (i.e. there can be at most one instance of the property with subject X).
