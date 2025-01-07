@@ -13,6 +13,7 @@ The historic rdf:Seq construct should be (and actually, is) avoided for several 
 * no explicit indication of termination.
 
 RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which is robust and well-understood. Example:
+
 `:myList rdf:first :item1 ;
 
         rdf:rest [ rdf:first :item2 ;
