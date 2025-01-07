@@ -15,6 +15,7 @@ The historic rdf:Seq construct should be (and actually, is) avoided for several 
 RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which has none of the issues quoted above and is well-understood. Example of a closed, 2-element list:
 
 ```
+:myList a rdf:List ;
 :myList rdf:first :item1 ;
         rdf:rest [ rdf:first :item2 ;
                    rdf:rest rdf:nil ] .
