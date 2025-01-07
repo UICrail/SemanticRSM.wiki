@@ -8,7 +8,7 @@ See page: [Enumerations](https://github.com/UICrail/SemanticRSM/wiki/Enumeration
 Sequence is understood as an ordered list.
 
 The historic rdf:Seq construct should be (and actually, is) avoided for several reasons:
-* the order is suggested by rdf;_1, rdf:_2, ... rather than enforced;
+* the order is suggested by rdf:_1, rdf:_2, ... rather than enforced;
 * writing queries is tricky, as there are as many distinct properties rdf:_n as there are elements in the sequence;
 * sequences cannot be closed explicitly.
 
