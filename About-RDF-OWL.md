@@ -8,11 +8,11 @@ See page: [Enumerations](https://github.com/UICrail/SemanticRSM/wiki/Enumeration
 Sequence is understood as an ordered list.
 
 The historic rdf:Seq construct should be (and actually, is) avoided for several reasons:
-* difficulties in querying, as there are as many distinct properties rdf:_<n> as there are elements in the sequence;
 * the order is suggested by rdf;_1, rdf:_2, ... rather than enforced;
-* no explicit indication of termination.
+* writing queries is tricky, as there are as many distinct properties rdf:_n as there are elements in the sequence;
+* sequences cannot be closed explicitly.
 
-RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which has none of the issues quoted above and is well-understood. Example:
+RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which has none of the issues quoted above and is well-understood. Example of a closed, 2-element list:
 
 ```
 :myList rdf:first :item1 ;
