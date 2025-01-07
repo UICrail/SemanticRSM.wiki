@@ -12,13 +12,15 @@ The historic rdf:Seq construct should be (and actually, is) avoided for several 
 * the order is suggested by rdf;_1, rdf:_2, ... rather than enforced;
 * no explicit indication of termination.
 
-RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which is robust and well-understood. Example:
+RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which has none of the issues quoted above and is well-understood. Example:
 
 ```
 :myList rdf:first :item1 ;
         rdf:rest [ rdf:first :item2 ;
                    rdf:rest rdf:nil ] .
 ```
+
+Dedicated ontologies, also resting on linked lists, can be used; see for instance the IfcOwl case. 
 
 ## Functional properties vs. restrictions
 
