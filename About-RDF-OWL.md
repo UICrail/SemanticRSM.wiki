@@ -16,9 +16,7 @@ RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list
 
 `
 :myList rdf:first :item1 ;
-
         rdf:rest [ rdf:first :item2 ;
-
                    rdf:rest rdf:nil ] .
 `
 
