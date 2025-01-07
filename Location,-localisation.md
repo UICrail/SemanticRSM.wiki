@@ -13,6 +13,8 @@ The proposed semantics are:
 
 The location introduces an indirection, yet another piece of anecdotal evidence supporting the Fundamental Theorem of Software Engineering (see [wikipedia](https://en.wikipedia.org/wiki/Fundamental_theorem_of_software_engineering)).
 
+Localisation is the operation consisting in linking some location with topology, geographic positioning, or linear positioning. Localisation logically lends its name to the package.
+
 # Diagram (3/6/2024 revision; as shown 23/4)
 ![Diagram: RSM Location](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Location.png)
 
