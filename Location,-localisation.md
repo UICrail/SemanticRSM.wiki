@@ -37,6 +37,12 @@ In the simplest case, a location is expressed as a collection of topology elemen
 * the order of the included net elements may be relevant, especially in the case of linear locations (mapped to a sequence of linear elements);
 * being able to close the list (with a conventional "null" element) provides certainty about the data being complete.
 
+Concerning the representation of such lists in OWL, see [About RDF OWL](https://github.com/UICrail/SemanticRSM/wiki/About-RDF-OWL). In the present case, we chose to use the List ontology published by Pauwels and Terkaj as a component of IfcOwl. This is because we do not need to represent the list as a container (with a particular identity and properties...); it suffices to represent the sequence of net elements as a linked list: a chain of items (individuals of class ListedElement), with each item pointing to a net element as contents, and to the next item in the sequence.
+
+In the case of an area location, the order of net elements in the linked list is arbitrary: the user may adopt whatever convention he/she would find useful, or leave it to the data processing. The added value of having a list is limited to it being closed by a last, "null" element.
+
+In the case of a linear location, all net elements involved are necessarily linear. The order in the list reflects the sequence of linear elements that would be traversed by a travelling vehicle (leaving navigability issues aside) from the first element to the last. This implies that all linear elements be connected, and also that 
+
 
 
 
