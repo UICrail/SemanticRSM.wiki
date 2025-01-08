@@ -16,7 +16,9 @@ The location introduces an indirection, yet another piece of anecdotal evidence 
 Localisation is the operation consisting in linking some location with topology, geographic positioning, or linear positioning. Localisation logically lends its name to the package.
 
 # Diagram
-(Graffoo diagram to be inserted)
+Simplified ontology diagram:
+
+[Localisation, simplified](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250108%20localisation.png)
 
 This is a simplified representation of the Localisation package.
 
