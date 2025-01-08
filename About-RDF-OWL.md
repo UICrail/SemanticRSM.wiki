@@ -26,6 +26,7 @@ RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list
         rdf:rest [ rdf:first :item2 ;
                    rdf:rest rdf:nil ] .
 ```
+However, rdf:List is used in RDF serialisation of OWL. Using rdf:List also for domain knowledge description is discouraged, since it may result in breaching the chosen OWL profile (e.g. resulting in OWL2 Full instead of OWL2 DL, with undesirable consequences on processing time).
 
 ## List ontology
 
