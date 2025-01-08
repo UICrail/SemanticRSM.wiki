@@ -30,9 +30,15 @@ However, rdf:List is used in RDF serialisation of OWL. Using rdf:List also for d
 
 ## List ontology
 
-A List ontology is published by Pieter Pauwels and Walter Terkaj under [this link](https://pi.pauwel.be/evoc/list_W3ID/20151211/index.html).
+A List ontology is published by Pieter Pauwels and Walter Terkaj under [this link](https://pi.pauwel.be/evoc/list_W3ID/20151211/index.html). It is based on previous works by Drummond & al., 2006.
 
-While also relying on the linked list paradigm, the List ontology does not represent a List as a container of linked items (see rdf:List, above). It reverses the perspective by giving direct access to list items, and attaching contents to the items.
+While also relying on the linked list paradigm, the List ontology does not represent a List as a container of linked items (unlike rdf:List, above). It reverses the perspective by giving direct access to list items, and attaching contents to the items.
+
+This ontology is used by IfcOwl and therefore has our preference, as long as there is no strong need for a "container".
+
+## CO ontology.
+
+(to be completed)
 
 # Functional properties vs. restrictions
 
