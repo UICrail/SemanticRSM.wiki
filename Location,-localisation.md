@@ -33,4 +33,10 @@ Please note that the same domain object can have several locations, according to
 The Localisation vocabulary allows to express the location of spatial objects with respect to the network topology, _if relevant_.
 If the network topology is irrelevant (example: the location of a downtown ticket vendor), there is not need to refer to it, as GeoSPARQL will express the geographic positioning using some standard serialization (WKT, GML...). You may even envisage a postal address, using other ontologies such as foaf.
 
+In the simplest case, a location is expressed as a collection of topology elements (individuals of class NetElement). This could be expressed with an ordinary object property, with domain = BaseLocation and range = NetElement. We however chose to express this collection as a closed, ordered list, because:
+* the order of the included net elements may be relevant, especially in the case of linear locations (mapped to a sequence of linear elements);
+* being able to close the list (with a conventional "null" element) provides certainty about the data being complete.
+
+
+
 
