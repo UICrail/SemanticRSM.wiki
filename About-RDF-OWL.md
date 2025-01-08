@@ -7,21 +7,29 @@ See page: [Enumerations](https://github.com/UICrail/SemanticRSM/wiki/Enumeration
 
 Sequence is understood as an ordered list.
 
+### rdf:Seq
+
 The historic rdf:Seq construct should be (and actually, is) avoided for several reasons:
 * the order is suggested by rdf:_1, rdf:_2, ... rather than enforced;
 * writing queries is tricky, as there are as many distinct properties rdf:_n as there are elements in the sequence;
 * sequences cannot be closed explicitly.
 
-RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which has none of the issues quoted above and is well-understood. Example of a closed, 2-element list:
+### rdf:List
+
+RDF collections (using rdf:first, rdf:rest, and rdf:nil) rest on the linked list paradigm, which has none of the issues quoted above and is well-understood (see for instance LISP cons, car, cdr). Here is an example of a closed, 2-element list:
 
 ```
 :myList a rdf:List ;
-:myList rdf:first :item1 ;
+        rdf:first :item1 ;
         rdf:rest [ rdf:first :item2 ;
                    rdf:rest rdf:nil ] .
 ```
 
-Dedicated ontologies, also resting on linked lists, can be used; see for instance the IfcOwl case. 
+### List ontology
+
+A List ontology is published by Pieter Pauwels and Walter Terkaj under [this link](https://pi.pauwel.be/evoc/list_W3ID/20151211/index.html).
+
+While also relying on the linked list paradigm, the List ontology does not represent a List as a container of linked items (see rdf:List, above). It reverses the perspective by giving direct access to list items, and attaching contents to the items.
 
 ## Functional properties vs. restrictions
 
