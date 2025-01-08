@@ -18,7 +18,7 @@ Localisation is the operation consisting in linking some location with topology,
 # Diagram
 Simplified ontology diagram:
 
-[Localisation, simplified](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250108%20localisation.png)
+![Simplified Localisation ontology diagram](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250108%20localisation.png)
 
 This is a simplified representation of the Localisation package.
 
