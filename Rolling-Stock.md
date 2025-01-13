@@ -67,3 +67,10 @@ The diagram below reflects (hopefully) the current version:
 ## Rolling Stock Levels
 
 ![Diagram: rolling stock levels, v. 0.2](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/Rolling%20stock%20level.png)
+
+## Rolling stock consist ("topology")
+
+About order and orientation of vehicles and formations.
+
+The narrative is illustrated by the following picture:
+![Rolling stock consist, explained](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250113_vehicle_and_formation.drawio.png)
