@@ -74,3 +74,7 @@ About order and orientation of vehicles and formations.
 
 The narrative is illustrated by the following picture:
 ![Rolling stock consist, explained](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250113_vehicle_and_formation.drawio.png)
+
+The proposed ontology can be illustrated (and simplified) as follows:
+<img width="1049" alt="image" src="https://github.com/user-attachments/assets/6be9cc2b-1dc3-401f-9694-8a7651180070" />
+
