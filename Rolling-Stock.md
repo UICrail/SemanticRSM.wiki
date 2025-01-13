@@ -80,3 +80,7 @@ The proposed ontology can be illustrated (and simplified) as follows:
 
 In short: any rolling stock has two distinct extremities. Rolling stock is partitioned into vehicles and formations (disjoint classes, it's either or). A formation is made of rolling stock (i.e. zero or more vehicles, and zero or more other formations). It has some rolling stock at its head, itself possibly followed by other rolling stock.
 
+The complete diagram, using the GRAPHOL graphic language for OWL ontology representation, is as follows:
+<img width="1472" alt="image" src="https://github.com/user-attachments/assets/8b5828ea-0977-4a08-ab96-c60bc9f6e91c" />
+
+
