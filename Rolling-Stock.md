@@ -76,5 +76,7 @@ The narrative is illustrated by the following picture:
 ![Rolling stock consist, explained](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250113_vehicle_and_formation.drawio.png)
 
 The proposed ontology can be illustrated (and simplified) as follows:
-<img width="1049" alt="image" src="https://github.com/user-attachments/assets/6be9cc2b-1dc3-401f-9694-8a7651180070" />
+<img width="1055" alt="image" src="https://github.com/user-attachments/assets/8db53b5c-018f-4165-86a5-3b137ee02548" />
+
+In short: any rolling stock has two distinct extremities. Rolling stock is partitioned into vehicles and formations (disjoint classes, it's either or). A formation is made of rolling stock (i.e. zero or more vehicles, and zero or more other formations). It has some rolling stock at its head, itself possibly followed by other rolling stock.
 
