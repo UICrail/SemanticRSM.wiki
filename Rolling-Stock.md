@@ -81,7 +81,7 @@ The proposed ontology can be illustrated (and simplified) as follows:
 In short: any rolling stock has two distinct extremities. Rolling stock is partitioned into vehicles and formations (disjoint classes, it's either or). A formation is made of rolling stock (i.e. zero or more vehicles, and zero or more other formations). It has some rolling stock at its head, itself possibly followed by other rolling stock (a formation or a vehicle), etc. Each following, listed rolling stock is coupled with the preceding at a given extremity (not shown on this simplified diagram). 
 
 The complete diagram, using the GRAPHOL graphic language for OWL ontology representation, is as follows:
-<img width="983" alt="image" src="https://github.com/user-attachments/assets/33887952-a2aa-470e-a44e-8da2fc6705b1" />
+<img width="989" alt="image" src="https://github.com/user-attachments/assets/d7911137-8b94-4cbd-a9fe-9b14c866282e" />
 
 The added value of the simple "composite pattern" (using the includesRollingStock property, on the left) is disputable. It allows to disregard the ordering and orientation of rolling stock, e.g. for asset management purpose or operation planning. Also, it does not enforce any unicity condition, unlike the pattern involving ListedRollingStock.
 
