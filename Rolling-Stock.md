@@ -1,12 +1,12 @@
 # Rationale
 The rolling stock ontologies intends to represent various __aspects__ of railway rolling stock, independently of each other:
-1. train composition (coarse) : vehicles, vehicle rakes, trainsets... => defined under "rolling stock typology"
-2. train composition (detailed) : sequence and orientation of vehicles in a formation => in preparation
+1. rolling stock typology : vehicles, vehicle rakes, trainsets... => defined under "rolling stock typology"
+2. train composition (detailed) : sequence and orientation of vehicles in a formation => "rolling stock consist" proposal, detailed below
 3. rolling stock components : axles, wheels, couplers, brake pads... => in preparation
-4. typology : locomotive, coach, wagon, EMU,... => defined under "rolling stock typology" 
-5. payloads : passengers, freight, containers... => referenced under "rolling stock typology", to be defined (as property sets) in another vocabulary
-6. performance settings : effort vs. speed curves (traction and braking), resistance to forward movement, mass and rotating mass inertia ... => in preparation
-7. geometry : "the left axle box of 2nd axle of wagon number 12345678 is 346m from the front of this running train and 45cm above top of rail", of interest for en route diagnosis => in preparation
+4. payloads : passengers, freight, containers... => referenced under "rolling stock typology", to be defined (as property sets) in another vocabulary
+5. performance settings : effort vs. speed curves (traction and braking), resistance to forward movement, mass and rotating mass inertia ... => in preparation
+6. geometry : "the left axle box of 2nd axle of wagon number 12345678 is 346m from the front of this running train and 45cm above top of rail", of interest for en route diagnosis => in preparation
+7. adapters for ERA-TV and EVR are needed.
 
 The list of aspects can be expanded. Further analysis of use cases will show whether this is necessary.
 
