@@ -75,6 +75,12 @@ About order and orientation of vehicles and formations.
 The narrative is illustrated by the following picture:
 ![Rolling stock consist, explained](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250113_vehicle_and_formation.drawio.png)
 
+<img width="711" alt="image" src="https://github.com/user-attachments/assets/388b6e26-04cc-4088-89d7-95683c3b90f2" />
+
+Notes:
+- this is an object model (a sample trainset); vehicle and formation names (A, B, C … T, X) are arbitrary and alphabetic order is irrelevant
+- Vehicle order and orientation are seen from a technical point of view. Running direction is another thing.
+
 The proposed ontology can be illustrated (and simplified) as follows:
 <img width="1055" alt="image" src="https://github.com/user-attachments/assets/8db53b5c-018f-4165-86a5-3b137ee02548" />
 
