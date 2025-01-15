@@ -11,11 +11,11 @@ The rolling stock ontologies intends to represent various __aspects__ of railway
 The list of aspects can be expanded. Further analysis of use cases will show whether this is necessary.
 
 The above aspects are made available at various business __levels__:
-1. operations planning : "train IC94 is composed of three first-class, one dining, and seven second-class coaches, hauled by an electric locomotive"
-2. manufacturing : "to serve ICxx trains, these are manufacturer Y catalogue entries (rolling stock types, in the sense of EU law): ..."
-3. fleet inventory : reflecting actual vehicles or trainsets with a "chassis number" and/or an EVN.
+1. **operations planning** (functional level): "train IC94 is composed of three first-class, one dining, and seven second-class coaches, hauled by an electric locomotive"
+2. **manufacturing** (technical level): "to serve ICxx trains, these are manufacturer Y catalogue entries (rolling stock types, in the sense of EU law): ..."
+3. **fleet inventory** (physical level): reflecting actual vehicles or trainsets with a "chassis number" and/or an EVN.
 
-These "levels" and their relationships are illustrated in the "rolling stock level" vocabulary.
+These "levels" and their relationships are illustrated in the "rolling stock level" vocabulary. They would deserve a generalization.
 
 # Design goals
 * each aspect and level shall be pairwise independent from others, as far as possible;
