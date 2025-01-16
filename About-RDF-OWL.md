@@ -38,7 +38,7 @@ This ontology is used by IfcOwl and therefore has our preference, as long as the
 
 ## CO ontology.
 
-(to be completed)
+(a more general list ontology, also based on Drummond's seminal works - to be completed)
 
 # Functional properties vs. restrictions
 
