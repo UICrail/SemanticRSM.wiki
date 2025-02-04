@@ -1,0 +1,4 @@
+# Rationale for this version
+This version results from the drafting of the localisation package, and amends 1.0rc1 accordingly. Main changes:
+* The composite pattern, allowing to build topology elements by aggregating other topology elements or part of linear elements, is suppressed. It is replaced by references to locations on other elements or parts of elements, using the notions of linear or area location in the localisation package.
+* The "hasPort" property, renamed "port", now has two subproperties "port 0", "port 1" to allow a distinction of ports that is not dependent on lexical conventions: such conventions can of course be kept, but they are not accessible to reasoners.
