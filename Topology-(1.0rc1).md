@@ -1,3 +1,5 @@
+Note: for the latest update, see the Topology 1.0rc2 page.
+
 # About this update
 
 The present page reflects version 1.0rc1 of the SemanticRSM topology vocabulary. It was first prepared for the purpose of documenting the proposed update (September 2024) of the ERA Vocabulary topology part (topology version 0.8 at the time), as a contribution to the RINF Topical Working Group on micro level organized by the European Agency for Railways: see [the corresponding ERA Ontology 3.1.0 GitHub repository](https://github.com/Interoperable-data/ERA-Ontology-3.1.0/pull/109).
