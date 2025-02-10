@@ -14,8 +14,8 @@ A transversal feature is "property set". Such property sets are sometimes used (
 
 ## Available
 * [[Ports]]: DRAFT. About elements having ports and connections between ports. A lightweight ontology for multiple usages, incl. semantic linking with IFC Ports and their more elaborate, reified connections.
-* [[Topology]]: Now version 1.0rc1. Describes the railway network from the sole point of view of "guiding railway vehicles".
-* [[Location]]: SUPERSEDED; new version under preparation. allows to place objects on the topology.
+* [[Topology (1.0rc1)]]: Now version 1.0rc1; [[Topology (1.0rc2)]] is under preparation. Describes the railway network from the sole point of view of "guiding railway vehicles".
+* [[Location, localisation]]: SUPERSEDED; new version (0.4) under preparation. allows to place objects on the topology.
 * [[Adapters]]:
     * [[GeoSPARQL and GeoSPARQL adapter]]
     * [[SOSA-SSN-(observation,-sampling,-actuation)]]
