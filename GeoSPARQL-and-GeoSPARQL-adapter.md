@@ -3,6 +3,9 @@
 * Ontology documentation: [OpenGeospatial GitHub pyLODE page](https://opengeospatial.github.io/ogc-geosparql/geosparql11/index.html)
 * Various explanations and comments: [Spatial Data on the Web Best Practices](https://w3c.github.io/sdw/bp/)
 
+# Link
+[GeoSPARQL adapter: RDF Turtle file](https://cdm.ovh/rsm/adapters/geosparql_apater/geosparql_adapter.ttl)
+
 # Usage
 GeoSPARQL is used by:
 * RSM Topology
