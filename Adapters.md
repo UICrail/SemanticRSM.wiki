@@ -10,6 +10,6 @@ Using "external" ontologies requires adapters, most of the time. Adapters are sm
 | ------------------- | -------------------------- | ---- |
 | SOSA/SSN            | RSM Topology               | [[SOSA SSN (observation, sampling, actuation)]] |
 | GeoSPARQL           | RSM Topology, RSM Location | [[GeoSPARQL and GeoSPARQL adapter]] |
-| ISO 19148           | RSM Localisation           | in preparation |
+| ISO 19148           | RSM Localisation           | most likely, IFC classes based on ISO 19148 shall be used |
 | IfcOwl              | RSM geometry           | [[IFC adapter]] |
 
