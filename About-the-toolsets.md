@@ -5,10 +5,10 @@ From February 2025, ontology edition was moved to the graphical environment EDDY
 ## Version
 Protégé Desktop, version 5.5 was used.
 ## Reasoner
-The reasoners are those included as Protégé plugins. Only Pellet seems to work satisfactorily.
+The reasoners are those included as Protégé plugins. Only Pellet seems to work fully satisfactorily.
 
-HermiT chokes on user-defined data types.
+HermiT chokes on _some_ user-defined data types, such as floating point data type restrictions, despite it being an OWL2 DL reasoner, like Pellet.
 
 # PROLOG
 Currently using SWI PROLOG.
-VS Code + New VSC PROLOG plugin work satosfactorily.
+VS Code + New VSC PROLOG plugin work satisfactorily.
