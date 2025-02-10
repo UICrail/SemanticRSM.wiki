@@ -26,7 +26,7 @@ A transversal feature is "property set". Such property sets are sometimes used (
 * [[Linear referencing]]: equivalent to the former RSM "Positioning" package but limited to linear referencing (ISO 19148), as geo referencing is done via geosparql and its extensions. This might change in the distant future, as GeoSPARQL seems to be heading towards a (X,Y,Z,M) coordinate representation, and beyond. We consider using some available ontology transposing ISO 19148, despite losses or distortion, such as Datex (several variants are available) of IfcOwl (RDF/OWL version of IFC).
 
 ## Linked vocabularies
-* quantities and units: to be decided. See [[Quantities and units]].
+* quantities and units: to be decided... or not, by providing multiple options, including QUDT. See [[Quantities and units]].
 * SOSA/SSN (see: adapters, above)
 * GeoSPARQL (see: adapters, above)
 
