@@ -19,6 +19,7 @@ A transversal feature is "property set". Such property sets are sometimes used (
 * [[Adapters]]:
     * [[GeoSPARQL and GeoSPARQL adapter]]
     * [[SOSA-SSN-(observation,-sampling,-actuation)]]
+    * [[IFC adapter]]
 
 ## Not yet there
 * [[Network]]: describes the network, referring to its backbone (topology) and entities (material or not: track, signals...) attached to it.
