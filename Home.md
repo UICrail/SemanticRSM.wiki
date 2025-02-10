@@ -23,7 +23,7 @@ A transversal feature is "property set". Such property sets are sometimes used (
 
 ## Not yet there
 * [[Network]]: describes the network, referring to its backbone (topology) and entities (material or not: track, signals...) attached to it.
-* [[Linear referencing]]: equivalent to the former RSM "Positioning" package but limited to linear referencing, as geo referencing is done via geosparql and its extensions. This might change in the distant future, as GeoSPARQL seems to be heading towards a (X,Y,Z,M) coordinate representation, and beyond.
+* [[Linear referencing]]: equivalent to the former RSM "Positioning" package but limited to linear referencing (ISO 19148), as geo referencing is done via geosparql and its extensions. This might change in the distant future, as GeoSPARQL seems to be heading towards a (X,Y,Z,M) coordinate representation, and beyond. We consider using some available ontology transposing ISO 19148, despite losses or distortion, such as Datex (several variants are available) of IfcOwl (RDF/OWL version of IFC).
 
 ## Linked vocabularies
 * quantities and units: to be decided. See [[Quantities and units]].
