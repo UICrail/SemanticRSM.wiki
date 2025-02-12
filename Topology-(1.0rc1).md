@@ -39,7 +39,7 @@ RTM 1.0, 1.1 and RSM extensions and implementation were discussed with INFRABEL 
 
 INFRABEL set up an elegant and sophisticated way to represent "internal navigabilities" inside non-linear elements (representing stations, yards, ...); this feature allows to represent the MESO or MACRO levels of the network without storing all MICRO level details, while preserving navigability information.
 
-INFRABEL extensions foot on RTM 1.0rc3, the latter containing a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature was re-introduced in SemanticRSM. This feature is not relevant to the ERA ontology and might not be useful to some other users: consequently, it is cleanly isolated from others features, although part of the same vocabulary.
+INFRABEL extensions foot on RTM 1.0rc3 (ca. 2015), the latter containing a feature that was later dropped: the possibility to compose net elements from _parts of_ linear elements. This feature was re-introduced in SemanticRSM. This feature is not relevant to the ERA ontology and might not be useful to some other users: consequently, it is cleanly isolated from others features, although part of the same vocabulary.
 
 # Topology: foundations
 
