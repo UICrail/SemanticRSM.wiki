@@ -71,6 +71,13 @@ This diagram is added for illustration only:
 
 <img width="920" alt="image" src="https://github.com/user-attachments/assets/add7200f-06f9-422a-828d-56bc2c80fb75" />
 
+# Next steps?
+
+1 - using intrinsic coordinates in a more explicit way (formal references to GeoSPARQL and to ISO 19148, possibly via IFC or DATEX classes). This would entail the replacement of two data properties (startsAt, endsAt) by complex object properties. Whether this is worthwhile is debatable.
+2 - Offsets were only lateral in earlier versions (up to RSM 1.2), and are now generalized to tangential and vertical, effectively defining a 3-axis local coordinate system. Explicitly defining a local cartesian coordinate system would be a conceptual simplification and could make use of IFC classes.
+3 – OWL profiles relevance: compliance with OWL2-RL ensures tractability in polynomial time (≠OWL2-DL: exponential time). The downside is some limitations (e.g. cardinalities or data sub-types), many of which can be expressed as SHACL shapes.
+4 – OWL profile compliance checks: EDDY and TopBraid Composer can check against OWL2-RL. Looking for a convenient tool for OWL2-DL.
+
 
 
 
