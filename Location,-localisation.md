@@ -81,6 +81,8 @@ This diagram is added for illustration only:
 
 4. OWL profile compliance checks: EDDY and TopBraid Composer can check against OWL2-RL. Looking for a convenient tool for OWL2-DL.
 
+5. Blind spot? everything is being examined as projections on a horizontal plane, except of course vertical offsets. Are there any realistic use cases where the effect of profiles on odometry (“distance along”) would become relevant?
+
 
 
 
