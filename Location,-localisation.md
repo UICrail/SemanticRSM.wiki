@@ -51,6 +51,27 @@ Finally, spot locations typically refer to one linear element: it suffices to pr
 
 As was the case in RTM/RS/1.2, a spot location can refer to more than one net element (think of a signal addressing converging tracks).
 
+## Offsets, sides, application directions
+
+As of version 0.4:
+
+<img width="1499" alt="image" src="https://github.com/user-attachments/assets/bb921113-bf5a-4700-9765-ecec5486251a" />
+
+## Defining composite net elements
+
+From topology 1.0rc2 on, composition of net elements to create other net elements no longer uses an ad hoc composite pattern, but instead uses the composition mechanism provided by the Localisation package.
+
+As of version 0.4:
+
+<img width="1303" alt="image" src="https://github.com/user-attachments/assets/da378193-7c30-4608-b377-279aa1151fe3" />
+
+## About the OWL List ontology
+
+This diagram is added for illustration only:
+
+<img width="920" alt="image" src="https://github.com/user-attachments/assets/add7200f-06f9-422a-828d-56bc2c80fb75" />
+
+
 
 
 
