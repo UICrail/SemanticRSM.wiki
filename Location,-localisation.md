@@ -1,12 +1,22 @@
 # Purpose
-Localisation is the operation consisting in linking some location (the portion of space consumed by a network entity, or any other spatial entity) with topology, geographic positioning, or linear positioning. Localisation logically lends its name to the package.
+Localisation is the operation consisting in linking some location (the portion of space consumed by a network entity, or any other spatial entity) with topology, under consideration of geographic positioning and linear positioning. Localisation logically lends its name to the package.
 
-# Diagram
-Simplified ontology diagram:
+# Diagrams
 
-![Simplified Localisation ontology diagram](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/illustrations/250108%20localisation.png)
+The localisation vocabulary can be represented in three diagrams.
 
-This is a simplified representation of the Localisation package.
+## Localisation core
+
+This diagram defines what a location is with respect to topology elements, and breaks locations down into three disjoint classes:
+* Spot locations, mapped to a point on or near topology elements;
+* Linear locations, mapped to a sequence of contiguous linear elements, or parts thereof;
+* Area locations, mapped to a "bag" (unordered set) of topology elements of any nature.
+
+As of version 0.4:
+
+<img width="1577" alt="image" src="https://github.com/user-attachments/assets/8394d645-a1bc-41f4-9991-733425d0a473" />
+
+Note: the diagram uses the Graphol representation of OWL2, which is somewhat similar to the UML ODM profile.
 
 Locations are "places on earth" associated with spatial objects, also called "Features" in GeoSPARQL, hence the geo:Feature superclass.
 
