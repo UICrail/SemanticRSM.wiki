@@ -12,7 +12,7 @@ This diagram defines what a location is with respect to topology elements, and b
 * Linear locations, mapped to a sequence of contiguous linear elements, or parts thereof;
 * Area locations, mapped to a "bag" (unordered set) of topology elements of any nature.
 
-As of version 0.4:
+As of localisation version 0.4:
 
 <img width="1577" alt="image" src="https://github.com/user-attachments/assets/8394d645-a1bc-41f4-9991-733425d0a473" />
 
