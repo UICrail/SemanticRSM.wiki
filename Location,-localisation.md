@@ -77,7 +77,7 @@ Shortly:
 * By contrast, any OWLList individual can have a content of any type.
 * while hasNext points to the immediately following individual, isFollowedBy points to all downstream individuals (by transitivity).
 
-In practice, referring to a list (as a whole) consists in referring to its first element.
+In practice, referring to a list (as a whole) consists in referring to its first element. This is why the properties elementList and linearElementList, pointing to at most one list, appear to be functional properties (represented by a double-edged diamond) in the first diagram above.
 
 
 # Next steps?
