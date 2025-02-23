@@ -16,7 +16,7 @@ As of localisation version 0.4:
 
 <img width="1577" alt="image" src="https://github.com/user-attachments/assets/8394d645-a1bc-41f4-9991-733425d0a473" />
 
-Note: the diagram uses the Graphol representation of OWL2, which is somewhat similar to the UML ODM profile. In particular, properties are represented by diamonds, and are linked to their domain via a white square and to their range via a black square. The black, flattened hexagons usually signal disjoint unions.
+Note: the diagram uses the Graphol representation of OWL2, which is somewhat similar to the UML ODM profile. In particular, properties are represented by diamonds, and are linked to their domain via a white square and to their range via a black square. The black, flattened hexagons usually signal disjoint unions. For instance, class BaseLocation is equivalent (double arrow) to the disjoint union of LinearLocation and NonlinearLocation.
 
 Locations are "places on earth" associated with spatial objects, also called "Features" in GeoSPARQL, hence the geo:Feature superclass.
 
