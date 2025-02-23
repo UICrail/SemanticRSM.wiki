@@ -71,6 +71,13 @@ This diagram is added for illustration only:
 
 <img width="920" alt="image" src="https://github.com/user-attachments/assets/add7200f-06f9-422a-828d-56bc2c80fb75" />
 
+Shortly:
+* every instance of OWLList has one next OWLList (forming a chain) or EmptyList (terminating the chain).
+* An EmptyList instance is only there to signal that the end of the list is reached, and it has no next element and no contents.
+* By contrast, any OWLList individual can have a content of any type.
+* while hasNext points to the immediately following individual, isFollowedBy points to all downstream individuals (by transitivity).
+
+
 # Next steps?
 
 1. using intrinsic coordinates in a more explicit way (formal references to GeoSPARQL and to ISO 19148, possibly via IFC or DATEX classes). This would entail the replacement of two data properties (startsAt, endsAt) by complex object properties. Whether this is worthwhile is debatable.
