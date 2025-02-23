@@ -77,6 +77,8 @@ Shortly:
 * By contrast, any OWLList individual can have a content of any type.
 * while hasNext points to the immediately following individual, isFollowedBy points to all downstream individuals (by transitivity).
 
+In practice, referring to a list (as a whole) consists in referring to its first element.
+
 
 # Next steps?
 
