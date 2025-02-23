@@ -16,13 +16,13 @@ As of localisation version 0.4:
 
 <img width="1577" alt="image" src="https://github.com/user-attachments/assets/8394d645-a1bc-41f4-9991-733425d0a473" />
 
-Note: the diagram uses the Graphol representation of OWL2, which is somewhat similar to the UML ODM profile. In particular,
-* object properties are represented by diamonds, and are linked to their domain via a white square and to their range via a black square.
-* similarly, data properties are represented by small circles.
-* double edges on properties means "functional property" (at most one value).
-* thick black edges on object properties means "inverse functional".
-* combined double edged and thick black edged diamond means "functional and inverse-functional".
-* The black, flattened hexagons usually signal disjoint unions. For instance, class BaseLocation is equivalent (double arrow) to the disjoint union of LinearLocation and NonlinearLocation.
+_Note: the diagram uses the Graphol representation of OWL2, which is somewhat similar to the UML ODM profile. In particular,_
+_* object properties are represented by diamonds, and are linked to their domain via a white square and to their range via a black square._
+_* similarly, data properties are represented by small circles._
+_* double edges on properties means "functional property" (at most one value)._
+_* thick black edges on object properties means "inverse functional"._
+_* combined double edged and thick black edged diamond means "functional and inverse-functional"._
+_* The black, flattened hexagons usually signal disjoint unions. For instance, class BaseLocation is equivalent (double arrow) to the disjoint union of LinearLocation and NonlinearLocation._
 
 Locations are "places on earth" associated with spatial objects, also called "Features" in GeoSPARQL, hence the geo:Feature superclass.
 
