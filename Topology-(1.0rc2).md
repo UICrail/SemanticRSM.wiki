@@ -27,7 +27,7 @@ As previously, net elements have ports for communicating with other net elements
   * for connexity as well as navigability, we distinguish elementary properties (what needs to be input) from their transitive closure (what a reasoner, such as HermiT or Pellet, would infer);
   * for navigabilities to be transitive (regardless of the network representation level), it **must** be expressed **"from exit to exit"**. This is how the direction of travel is taken into account.
 
-Simplest example: suppose we have the following track layout:
+Simplest example: suppose we have the following track layout, consisting of two linear elements A and B such as track segments:
 
 **portA0------Linear Element A------portA1** [abutted to] **portB0------ Linear Element B------portB1**
 
