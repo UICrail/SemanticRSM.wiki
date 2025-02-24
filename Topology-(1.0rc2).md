@@ -59,5 +59,9 @@ Note: in some cases, inverse properties are superfluous. For instance, propertie
 
 # Property chains
 
+Property leadsTo is "syntactic sugar", allowing to determine whether there is a navigable path from a net element to another one, not bothering about the direction to take and not mentioning ports at all.
+
+Note: leadsTo (transitive) is not the transitive closure of leadsTo. If it were, reversing travel direction could not be excluded.
+
 <img width="942" alt="image" src="https://github.com/user-attachments/assets/7678bae4-caaa-462f-98c8-8c88370fc665" />
 
