@@ -2,3 +2,5 @@
 This version results from the drafting of the localisation package, and amends 1.0rc1 accordingly. Main changes:
 * The composite pattern, allowing to build topology elements by aggregating other topology elements or part of linear elements, is suppressed. It is replaced by references to locations on other elements or parts of elements, using the notions of linear or area location in the localisation package.
 * The "hasPort" property, renamed "port", now has two subproperties "port 0", "port 1" to allow a distinction of ports that is not dependent on lexical conventions: such conventions can of course be kept, but they are not accessible to reasoners.
+  * port0 and port1 are used on linear element and allow to orient them; orientation is needed for localisation ("where on the linear element...").
+  * port0 can also be used on any non-linear element as a reference from which users can number the other ports, using any convention (e.g. clockwise, etc.). As there is no identified use case for consistent numbering of ports, no solution is provided here, except of course port0 as a starting port.
