@@ -24,7 +24,7 @@ As previously, net elements have ports for communicating with other net elements
 * connexity: expresses that two net elements are adjacent, abutted to each other (e.g. two track segments), or similar. In some cases, adjacency is not required: think of a turntable or a transfer table. We assume connexity to be symmetric (until somebody comes up with a counter-example).
 * navigability: expresses the ability for any rolling stock using the network to travel from port A to port B without reversing direction. Navigabilities are not symmetric (think of sprung switches and their modern avatars using sensors and actuators).
 * connexity and navigability are always transitive (if PortA with PortB and PortB with PortC, then portA with PortC). Two important precautions are:
-  * for connexity as well as navigability, we distinguish elementary properties (what needs to be input) from their transitive closure (what a reasoner, such as HermiT or Pellet, would infer);
+  * for connexity as well as navigability, we distinguish elementary properties (what needs to be input) from their transitive closure (what a reasoner, such as HermiT or Pellet, would infer). This is a common precaution when using transitive properties (see also SKOS vocabulary for instance).
   * for navigabilities to be transitive (regardless of the network representation level), it **must** be expressed **"from exit to exit"**. This is how the direction of travel is taken into account.
 
 Simplest example: suppose we have the following track layout, consisting of two linear elements A and B such as track segments:
