@@ -36,6 +36,9 @@ Here the connexity property :portA1 :connectedWith :portB0 suffices (as it is sy
 Concerning navigabilities, you should express the following:
 * left to right: :portA1 :navigableTo :portB1 (not B0), and
 * right to left: :portB0 :navigableTo :portA0 (not A1)
+So a vehicle moving from left to right will leave element A through port A1, reach element B wia the connected port B0, and navigability tells that it can travel on B until B1.
+
+Imagine that we replace linear element B by non-linear element B': similarly, entering B via B0 could be following by travelling internally until we reach another port B'1, B'2... if there is a corresponding navigability.
 
 # Why such precautions?
 
