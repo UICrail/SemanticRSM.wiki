@@ -16,7 +16,30 @@ In addition, there is one enhancement:
 
 # Topology: main diagram
 
-The diagram uses the Graphol language as implemented in the EDDY ontology editor (see under tooling).
+The diagram uses the Graphol language as implemented in the EDDY ontology editor (see under tooling). Foreign classes or properties are in light brown. Most used classes and properties are in green.
 
 <img width="1363" alt="image" src="https://github.com/user-attachments/assets/91e0d3f1-fd61-47c3-93d0-50c0f6142661" />
 
+As previously, net elements have ports for communicating with other net elements. The properties linking ports are immaterial, in the sense that they do not generally correspond to artefacts such as "a stretch of track". Such links are:
+* connexity: expresses that two net elements are adjacent, abutted to each other (e.g. two track segments), or similar. In some cases, adjacency is not required: think of a turntable or a transfer table. We assume connexity to be symmetric (until somebody comes up with a counter-example).
+* navigability: expresses the ability for any rolling stock using the network to travel from port A to port B without reversing direction. Navigabilities are not symmetric (think of sprung switches and their modern avatars using sensors and actuators).
+* connexity and navigability are always transitive (if PortA with PortB and PortB with PortC, then portA with PortC). Two important precautions are:
+  * for connexity as well as navigability, we distinguish elementary properties (what needs to be input) from their transitive closure (what a reasoner, such as HermiT or Pellet, would infer);
+  * for navigabilities to be transitive (regardless of the network representation level), it **must** be expressed **"from exit to exit"**. This is how the direction of travel is taken into account.
+
+Simplest example: suppose we have the following track layout:
+
+**portA0------Linear Element A------portA1** [abutted to] **portB0------ Linear Element B------portB1**
+
+Here the connexity property :portA1 :connectedWith :portB0 suffices (as it is symmetric, you will infer that B0 is also connected with A1).
+
+Concerning navigabilities, you should express the following:
+* left to right: :portA1 :navigableTo :portB1 (not B0), and
+* right to left: :portB0 :navigableTo :portA0 (not A1)
+
+Note: the criticism _"navigabilities are an external constraint that you wrongly import into infrastructure description"_ is unfounded. The author heard it only once in ten years, but let us take time to refute it because it might reveal some fundamental misunderstanding:
+* infrastructure and the topology describing one aspect of infrastructure is, in general, not directional. Tracks can be run in both directions (although there may be a "normal" direction in revenue service, on double-track lines); signalling and train detection systems can be reversed although that is not, again, the general case.
+* rolling stock can generally reverse direction (in the case of freight train consists, that would often imply moving the locomotive to the other end).
+* operating tracks, rolling stock, signalling in one direction or the other sometimes requires special precautions (operating rules and procedures), sometimes not.
+* **network topology does not import any of these partial constraints**. Such constraints will have to be expressed elsewhere, when relevant (e.g. in _rolling stock_ topology modelling).
+* train operations however avoids travel direction reversal like the plague, fundamentally because of travel time hit and, above all, of huge capacity loss. This is a railway **system-wide requirement**. A parallel with highways comes to mind (highways and trucks have no "natural orientation", but no normal trip can include a reversal of direction).
