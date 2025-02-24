@@ -48,3 +48,16 @@ The caution around the modelling of navigabilities may seem excessive. The criti
 * operating tracks, rolling stock, signalling in one direction or the other sometimes requires special precautions (operating rules and procedures), sometimes not.
 * **network topology does not import any of these partial constraints**. Such constraints will have to be expressed elsewhere, when relevant (e.g. in _rolling stock_ topology modelling).
 * train operations however avoids travel direction reversal like the plague, fundamentally because of travel time hit and, above all, of huge capacity loss. This is a railway **system-wide requirement**. A parallel with highways comes to mind (highways and trucks have no "natural orientation", but no normal trip can include a reversal of direction).
+
+# Inverse properties
+
+Inverse properties are defined on another diagram, for clarity sake.
+
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/4c02ba07-a9b9-47cc-ac17-2002382f4d99" />
+
+Note: in some cases, inverse properties are superfluous. For instance, properties port, port0, port1 share the same inverse property, namely onElement.
+
+# Property chains
+
+<img width="942" alt="image" src="https://github.com/user-attachments/assets/7678bae4-caaa-462f-98c8-8c88370fc665" />
+
