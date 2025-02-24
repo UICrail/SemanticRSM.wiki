@@ -37,7 +37,9 @@ Concerning navigabilities, you should express the following:
 * left to right: :portA1 :navigableTo :portB1 (not B0), and
 * right to left: :portB0 :navigableTo :portA0 (not A1)
 
-Note: the criticism _"navigabilities are an external constraint that you wrongly import into infrastructure description"_ is unfounded. The author heard it only once in ten years, but let us take time to refute it because it might reveal some fundamental misunderstanding:
+# Why such precautions?
+
+The caution around the modelling of navigabilities may seem excessive. The criticism _"navigabilities are an external constraint that you wrongly import into infrastructure description"_ is however unfounded. The author heard it only once in ten years, but let us take time to refute it because it might reveal some fundamental misunderstanding:
 * infrastructure and the topology describing one aspect of infrastructure is, in general, not directional. Tracks can be run in both directions (although there may be a "normal" direction in revenue service, on double-track lines); signalling and train detection systems can be reversed although that is not, again, the general case.
 * rolling stock can generally reverse direction (in the case of freight train consists, that would often imply moving the locomotive to the other end).
 * operating tracks, rolling stock, signalling in one direction or the other sometimes requires special precautions (operating rules and procedures), sometimes not.
