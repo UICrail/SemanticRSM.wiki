@@ -18,4 +18,5 @@ In addition, there is one enhancement:
 
 The diagram uses the Graphol language as implemented in the EDDY ontology editor (see under tooling).
 
-<img width="1392" alt="image" src="https://github.com/user-attachments/assets/56ecd5bf-7e9f-42b7-89b8-380c5041388a" />
+<img width="1363" alt="image" src="https://github.com/user-attachments/assets/91e0d3f1-fd61-47c3-93d0-50c0f6142661" />
+
