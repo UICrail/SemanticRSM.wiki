@@ -24,3 +24,10 @@ The current version of IFC, as of April 2025, is IFC4X3_ADD2, not only includes 
 
 # Precautions
 The use cases requiring linear geometry and those (also) requiring 3D geometry are very different, and the complexities of 3D geometry representation should not unduly contaminate the linear geometry representation.
+
+# Proposals
+## Linear Geometry
+(reserved)
+
+## 3D Geometry
+3D geometry of vehicles and formations can be represented using IFC. Level of detail is not limited by IFC, but should be agreed upon. Use cases should be grouped by classes sharing a common, conventional level of detail, in order to limit the modeling and the application development efforts.
