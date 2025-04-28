@@ -14,3 +14,6 @@ A common question is, given a wagon on a track with some load on it, does it enc
 Purpose is not to mimick all CAD functionality, for which suitable data exchange formats already exist. Specifically, we seek to be able to represent rolling stock (formations as well as vehicles) on a really existing track (not necessarily flat and straight, where track cant can significantly influence rolling stock geometry). The level of detail and accuracy of such representation depends on use cases, and is not postulated a priori.
 
 # Means
+IFC (Industry Foundation Classes) is, since the Shit2Rail LinX4Rail project (2020-2023), a part of the Conceptual Data Model, a federation of models intended for use in the railway domain. IFC was initially intended for building information modelling (civil works and construction), which is relevant to the majority of railway assets.
+
+The current version of IFC, as of April 2025, is IFC4X3_ADD2, not only includes 3D geometry capabilities but also track alignment representation (layout, profile, cant). IFC thus appears to be suitable for supporting both capabilities.
